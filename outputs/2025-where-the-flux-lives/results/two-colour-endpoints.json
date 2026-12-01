@@ -1,0 +1,94 @@
+{
+  "dimensions": [
+    4,
+    2,
+    2,
+    5
+  ],
+  "equal_mass": [
+    {
+      "R": 1,
+      "T": 1,
+      "masses": [
+        0.25,
+        0.25
+      ],
+      "charged": [
+        0.002646037301588319,
+        0.00023347440093056222
+      ],
+      "neutral": [
+        0.002646037301588318,
+        0.0002334744009305622
+      ],
+      "singlet": [
+        -0.0015157969442262664,
+        0.0005864165600770787
+      ],
+      "singlet_reconstruction_relative_residual": 6.704148372548711e-16,
+      "relative_fiveplet_difference": 3.266872606076381e-16,
+      "ordered_squared_over_singlet_squared": 0.25000000000000044,
+      "all_string_components_relative_residual": 9.40235073598671e-16,
+      "singlet_string_amplitude": [
+        0.04754729783597314,
+        -0.0035324339821234344
+      ]
+    },
+    {
+      "R": 2,
+      "T": 2,
+      "masses": [
+        0.25,
+        0.25
+      ],
+      "charged": [
+        0.00015739400814425149,
+        1.0758164423133184e-06
+      ],
+      "neutral": [
+        0.00015739400814425135,
+        1.075816442313349e-06
+      ],
+      "singlet": [
+        -0.0003232059923405867,
+        4.449018198635045e-05
+      ],
+      "singlet_reconstruction_relative_residual": 3.4816729892973445e-16,
+      "relative_fiveplet_difference": 8.825631935138843e-16,
+      "ordered_squared_over_singlet_squared": 0.25000000000000044,
+      "all_string_components_relative_residual": 6.855171530838338e-16,
+      "singlet_string_amplitude": [
+        0.017880198257928158,
+        0.0007604723301833561
+      ]
+    }
+  ],
+  "unequal_mass": {
+    "R": 1,
+    "T": 1,
+    "masses": [
+      0.25,
+      0.85
+    ],
+    "charged": [
+      0.002069568922386065,
+      0.00016063853481873542
+    ],
+    "neutral": [
+      0.0020740266276881177,
+      0.00017934150152614084
+    ],
+    "singlet": [
+      -0.0011048105380239157,
+      0.0004191679549685402
+    ],
+    "singlet_reconstruction_relative_residual": 0.24676426887637354,
+    "relative_fiveplet_difference": 0.009235840385367802,
+    "ordered_squared_over_singlet_squared": 0.3167462732965078,
+    "all_string_components_relative_residual": 0.12584075543937773,
+    "singlet_string_amplitude": [
+      0.04226326500011686,
+      -0.0028311863810271416
+    ]
+  }
+}
