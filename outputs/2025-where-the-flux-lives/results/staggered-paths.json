@@ -1,0 +1,38 @@
+[
+  {
+    "links": 1,
+    "off_diagonal_coefficient": 0.5773502691896257,
+    "closed_form": 0.5773502691896258,
+    "relative_error": 2.220446049250313e-16,
+    "intermediate_masks": 0,
+    "largest_cartan_block": 0,
+    "max_linear_solve_residual": 0.0
+  },
+  {
+    "links": 3,
+    "off_diagonal_coefficient": 0.0811898816047911,
+    "closed_form": 0.08118988160479113,
+    "relative_error": 3.3306690738754696e-16,
+    "intermediate_masks": 3,
+    "largest_cartan_block": 93,
+    "max_linear_solve_residual": 2.8576114088871287e-16
+  },
+  {
+    "links": 5,
+    "off_diagonal_coefficient": 0.002854331775168439,
+    "closed_form": 0.002854331775168439,
+    "relative_error": 0.0,
+    "intermediate_masks": 11,
+    "largest_cartan_block": 639,
+    "max_linear_solve_residual": 5.884574784985105e-16
+  },
+  {
+    "links": 7,
+    "off_diagonal_coefficient": 4.4598933987006884e-05,
+    "closed_form": 4.4598933987006864e-05,
+    "relative_error": 4.440892098500626e-16,
+    "intermediate_masks": 32,
+    "largest_cartan_block": 4653,
+    "max_linear_solve_residual": 3.7347754446853366e-16
+  }
+]
