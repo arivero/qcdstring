@@ -57,6 +57,11 @@ on the contractible circle. Its limitation is the same as ours here: the
 Kaluza-Klein states sit at the glueball scale, so the geometry describes
 a cousin of Yang-Mills rather than Yang-Mills itself.
 
+## Contemporary follow-up
+
+The [contemporary wrapped-fivebrane calculation](wrapped-fivebrane-spectrum.md) predicts two polarized levels on a finite electric tube and compares them with bulk tensor thresholds in the same angular representations. [PDF](wrapped-fivebrane-spectrum.pdf)
+
 ## References
+
 GopakumarVafa1998, Vafa2000, AMV2001, Acharya2000, AtiyahWitten2001,
 AcharyaGukov2004, KlebanovStrassler2000, MaldacenaNunez2000.
