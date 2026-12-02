@@ -2,6 +2,8 @@
 
 **Date of founding: 6 November 1974.**
 
+**Contemporary paper, 2 December 2026.** *String breaking by a staggered Dirac sea at every odd separation* derives the resonant coefficient in a full open colour Hamiltonian. It also computes how the centre moves with hopping and how the splitting responds to redistributing the electric energy while the bare string energy is kept fixed. [Manuscript](outputs/contemporary-staggered-string-breaking/paper.md) · [PDF](outputs/contemporary-staggered-string-breaking/paper.pdf)
+
 Working premise of this repository: the relativistic string of the dual
 resonance model is the chromoelectric flux tube of the strong
 interactions. Its tension is set by the Regge slope, alpha' ~ 0.9 GeV^-2,
