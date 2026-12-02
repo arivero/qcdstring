@@ -6,7 +6,7 @@ date: 2 December 2026
 
 ## Abstract
 
-A static fundamental charge and its conjugate on an open $1+1$ dimensional $SU(3)$ lattice admit both a string state and a pair of individually screened states. We compute their resonant conversion matrix element from the full one-species staggered Hamiltonian. For $R=2k+1$ bonds with one-bond fundamental electric cost $d=4K/3$ and hopping energy $t$, the minimum splitting is $2|t|(|t|/2d)^{2k}/[\sqrt3(k!)^2]$ to leading order at every fixed separation. The squared factorial comes from summing all Pauli-allowed orders of nearest-neighbour hopping with their actual intermediate electric energies. The sum reduces to an integral over independent differences of neighboring hop times. We also obtain the quadratic displacement of the resonance, the Wilson-line spectral weights across it and the scale of Euclidean time needed to resolve it. Direct diagonalizations on one and three bonds and colour resolvents on five and seven bonds test independent parts of the derivation. At three bonds the minimum static splitting is $1.29904\times10^{-6}K$ at $t/K=0.02$, while the lowest source-free excitation in the same box is $5.33320K$. We relate these distinct observables to source normalization, mass derivatives and the measurement of string breaking in theories with more than one screening channel.
+A static fundamental charge and its conjugate on an open $1+1$ dimensional $SU(3)$ lattice admit both a string state and a pair of individually screened states. We compute their resonant conversion matrix element from the full one-species staggered Hamiltonian. For $R=2k+1$ bonds with one-bond fundamental electric cost $d=4K/3$ and hopping energy $t$, the minimum splitting is $2|t|(|t|/2d)^{2k}/[\sqrt3(k!)^2]$ to leading order at every fixed separation. The squared factorial comes from summing all Pauli-allowed orders of nearest-neighbour hopping with their actual intermediate electric energies. The sum reduces to an integral over independent differences of neighboring hop times. We also obtain the quadratic displacement of the resonance, the Wilson-line spectral weights across it and the scale of Euclidean time needed to resolve it. Direct diagonalizations on one and three bonds and colour resolvents on five and seven bonds test independent parts of the derivation. At three bonds the minimum static splitting is $1.29904\times10^{-6}K$ at $t/K=0.02$, while the lowest source-free excitation in the same box is $5.33320K$. With two degenerate staggered flavours the per-flavour amplitude acquires a factor of $\sqrt2$ in the singlet channel. A triplet invisible to the Wilson line lies between the mixed singlets. Independent two-flavour colour calculations reproduce the quadratic resonance shifts and demonstrate how mass splitting restores the central level’s Wilson weight. We relate these distinct observables to source normalization, mass derivatives and the measurement of string breaking in theories with more than one screening channel.
 
 ## 1. Which energy measures string breaking?
 
@@ -14,9 +14,9 @@ Prepare two infinitely heavy colour sources on an interval and ask which configu
 
 There is an established strong-coupling account of this phenomenon. The lattice model of Drummond constructs transfer amplitudes for a string and two static mesons and explains how either component of a Wilson loop can become difficult to see. The parameter for a light-quark path is a Euclidean hopping parameter and the off-diagonal entry involves a path spanning the separation. Kogut and Susskind give a Hamiltonian formulation in which the electric Casimir sets the unperturbed spectrum and matter hops in continuous time. In the latter formulation each permissible ordering of the hops has a distinct intermediate energy denominator. It is the coefficient of this continuous-time expansion, with a specified staggered sea, that we calculate. A numerical equality between a dimensionless transfer-matrix parameter and a Hamiltonian hopping energy would require an explicit temporal-spacing limit. [Drummond, strong-coupling mixing and Wilson amplitudes](https://arxiv.org/abs/hep-lat/9805012) · [Kogut and Susskind, *Hamiltonian formulation of Wilson's lattice gauge theories*](https://doi.org/10.1103/PhysRevD.11.395)
 
-Our physical input is deliberately specific. Space has a left and a right end with zero exterior electric flux. There is a single species of fermion in the fundamental representation. The light-quark number is initially that of the filled staggered sea. The heavy sources have prescribed charges at fixed sites. There is no magnetic plaquette in one spatial dimension. Changing the separation changes the number of sites, so for a given separation we tune the staggered mass to follow the local energy minimum. This provides a continuous detuning variable even on a very short chain. The resulting resonance is well defined without fitting a potential or defining the position of a break inside the tube.
+Our physical input is deliberately specific. Space has a left and a right end with zero exterior electric flux. We start with a single species of fermion in the fundamental representation and introduce a second dynamical species in Section 11. The light-quark number is initially that of the filled staggered sea. The heavy sources have prescribed charges at fixed sites. There is no magnetic plaquette in one spatial dimension. Changing the separation changes the number of sites, so for a given separation we tune the staggered mass to follow the local energy minimum. This provides a continuous detuning variable even on a very short chain. The resulting resonance is well defined without fitting a potential or defining the position of a break inside the tube.
 
-In four-dimensional simulations a mass and a lattice action are usually fixed and the physical separation is varied. Spectral analyses in two-flavour QCD and in $2+1$-flavour QCD resolve the mixing of the string with one or more two-hadron levels. They motivate using a source matrix rather than identifying a string by the energy of the ground state alone. They also show that changing the sea content can introduce an additional nearby threshold. Our coefficient belongs to the single-flavour chain. Comparison with those measurements will be made at the level of observables, source sectors and what can be inferred from finite spectra. [Bali et al., two-flavour calculation](https://arxiv.org/abs/hep-lat/0505012) · [Bulava et al., string breaking with light and strange quarks](https://arxiv.org/abs/1902.04006) · [Mass dependence in $2+1$-flavour QCD](https://arxiv.org/abs/2403.00754)
+In four-dimensional simulations a mass and a lattice action are usually fixed and the physical separation is varied. Spectral analyses in two-flavour QCD and in $2+1$-flavour QCD resolve the mixing of the string with one or more two-hadron levels. They motivate using a source matrix rather than identifying a string by the energy of the ground state alone. They also show that changing the sea content can introduce an additional nearby threshold. The single-flavour coefficient and its two-flavour extension both belong to the finite Hamiltonian specified here. Comparison with those measurements will be made at the level of observables, source sectors and what can be inferred from finite spectra. [Bali et al., two-flavour calculation](https://arxiv.org/abs/hep-lat/0505012) · [Bulava et al., string breaking with light and strange quarks](https://arxiv.org/abs/1902.04006) · [Mass dependence in $2+1$-flavour QCD](https://arxiv.org/abs/2403.00754)
 
 Two features of the calculation are worth explaining at the outset. First, the power of $t$ follows from the integer current that must cross each spatial cut. The coefficient contains more information: the sea is full on alternating sites, so a hop into an initially occupied site can occur only after a hole has been made there. Summing over the compatible orders produces two factors of $k!$ in the denominator. Second, the location of the minimum and its width have different orders in $t$. At three bonds the centre moves quadratically while the width is cubic. At larger separations the distinction becomes even more pronounced. A computation which only diagonalizes at the bare crossing can report the diagonal self-energy difference as the supposed tunnelling signal.
 
@@ -321,7 +321,155 @@ The logarithmic response with fixed hopping can be read locally from partial sum
 
 There are two useful consistency checks on (16). Scaling every $d_i$ by $s$ at fixed hopping changes the answer by $s^{1-R}$, as required for $R-1$ virtual denominators. Reversing the path interchanges the left and right partial sums and leaves their product invariant at odd $R$. The independent subset recurrence of Section 4 can use the exact rational prefix excess above instead of assuming its factorization. It gives $1/3861$ for $(2,1,3,5,4)$ and $1/3141600$ for $(4,2,1,3,7,5,2)$. These nonsymmetric examples test the orientation of the alternating product as well as its dimensions. Approaching a vanishing partial sum would invalidate a fixed isolation margin and bring other flux configurations into the low-energy analysis. Equation (16) assumes strictly positive fixed costs before the hopping is taken small.
 
-## 11. Relating a finite resonance to measured channels
+## 11. Two staggered flavours and the gap visible to the Wilson line
+
+### The source sector and the shortest path
+
+Add two canonical light species $f=1,2$ with a common hopping $t$. In (1) replace $q_x^a$ by $\sum_f c^\dagger_{xf}T^ac_{xf}$, sum the hopping over $f$, and assign mass energy
+$$
+ \sum_{f=1}^2 m_f\!\left[\sum_{x\ {\rm even}}(3-n_{xf})
+                    +\sum_{x\ {\rm odd}}n_{xf}\right],\qquad b_f=2m_f>0.
+$$
+Keep the same endpoints, zero exterior flux and $R=2k+1$. The sea $|v_2\rangle$ has six filled colour–flavour modes at each even site and none at odd sites. In the static half-filled problem define the string $s=F|v_2\rangle$ and the four normalized screened states
+$$
+ |h_{fg}\rangle=\tfrac13\sum_{ij}|i,\bar j\rangle
+                       c^\dagger_{Rjg}c_{0if}|v_2\rangle .        \tag{17}
+$$
+The hole has flavour $f$ and the particle flavour $g$. Their bare energies are $m_f+m_g$, while the string costs $Rd$. The sea and Wilson insertion preserve both flavour numbers. Their neutral block can reach $s,h_{11},h_{22}$. The screened states $h_{12},h_{21}$ carry opposite nonzero relative flavour. At $b_1=b_2=Rd$, all five span the bare lowest band if only the total light number is fixed. With zero pairs the sea has one static singlet. With one pair, energy $Rd$ requires zero field on every cut and unique local screening for each choice of flavours. A nontrivial cut costs at least $d$; two pairs already cost at least $2Rd$. Thus there is a complementary gap at fixed $R$. The estimates below presume that this isolation persists in the mass window used. Very light spectator matter can bring other configurations into that window.
+
+A minimal path from $s$ to $h_{ff}$ carries one net quark of flavour $f$ to the right across *every* cut. The unperturbed resolvent preserves the local occupation of each species. At order $R$ only the active flavour can hop, and each bond is crossed exactly once. The spectator stays in its local singlet sea. The occupation restrictions, cut projection and colour numerator of Sections 3–4 therefore apply to the individual amplitude. For a crossed subset $I$ its intermediate energy is $(R-|I|)d+p(I)b_f$, with $p(I)$ the excess of crossed odd bonds over crossed even bonds. At the active resonance $b_f=Rd$ the same ordering integral gives, up to a common basis phase,
+$$
+ a_R=\frac{t}{\sqrt3(k!)^2}\left(\frac{t}{2d}\right)^{2k}.        \tag{18}
+$$
+For an isolated active crossing the leading entry is $a_R+O_R(|t|^{R+2}/K^{R+1})$. A quadratic shift of its own centre has only a relative $O_R(t^2/K^2)$ effect on the minimal coefficient. Additional spectator hops require a round trip. There is no independent flavour choice for each traversed bond.
+
+At fixed spectral parameter $E$ the leading Feshbach entry for a detuned flavour instead contains
+$$
+ v_f^{\rm F}(E)=\frac{t^R}{\sqrt3}
+     \sum_\pi\prod_{j=1}^{R-1}
+       [E-(R-j)d-p(I_j(\pi))b_f]^{-1}.                           \tag{19}
+$$
+For example, on three bonds it is $2t^3/\{\sqrt3[E-(2d+b_f)][E-(d+2b_f)]\}$. At $E=3d$ this equals $t^3/[\sqrt3(b_f-d)^2]$ wherever the denominators are defined. Both flavours have the coefficient (18) in a common near-degenerate regime. In a separated crossing its value for the resonant flavour does not fix that of the detuned spectator.
+
+### Equal masses and the meaning of the gap
+
+At equal masses the screened quartet transforms as $\bar{\mathbf 2}\otimes\mathbf 2=\mathbf1\oplus\mathbf3$. The normalized trace $h_\Sigma=(h_{11}+h_{22})/\sqrt2$ is the singlet. The other diagonal combination $h_{T,0}=(h_{11}-h_{22})/\sqrt2$ and the two flavour-charged states form the triplet. The interacting vacuum continuously connected to the isolated bare vacuum is a flavour singlet. A Wilson line on that vacuum cannot create a triplet, to any order for which these symmetry and vacuum hypotheses hold. Triplet levels can still mix with other triplets. At nonzero hopping a normalized physical screened insertion uses its measured Gram norm; the bare vectors in (17) are orthonormal only at zero hopping.
+
+The equal individual amplitudes add coherently into the trace, giving $G=\sqrt2\,|a_R|$ to leading order, with exactly vanishing singlet-to-triplet entry. For $N_f$ equal canonical species the same trace normalization gives $\sqrt{N_f}$ at this order. The older two-flavour transfer model of Drummond and the normalized operators of Bali et al. already contain this enhancement and the flavour selection. The result contributed by the present microscopic calculation is the amplitude to which the factor applies, together with the sea-dependent displacement of its resonance. [Drummond, Sec. 5](https://arxiv.org/abs/hep-lat/9808014) · [Bali et al., Secs. II C and III D](https://arxiv.org/abs/hep-lat/0505012)
+
+Define the conversion gap by minimizing the difference between the two low **singlet** levels. Its value at fixed odd $R$ is
+$$
+ \Delta_\Sigma(R)=\frac{2\sqrt{2/3}\,|t|}{(k!)^2}
+                   \left(\frac{|t|}{2d}\right)^{2k}
+       +O_R(|t|^{2k+3}/K^{2k+2}).                                \tag{20}
+$$
+The ratio to the independently dressed one-flavour theory holds at leading order; its virtual sea differs. To see the experimental distinction, write $U$ for the dressed string diagonal, $E_h$ for the screened diagonal and $\delta=E_h-U$. At $R\ge3$ the triplet has $E_T=E_h$ at the accuracy needed for the leading width. The singlets have $E_\pm=(U+E_h)/2\pm\sqrt{\delta^2/4+G^2}$. At the centre the lowest adjacent spacing in the neutral block is $E_T-E_-=G$ to leading order, while the Wilson-visible spacing is $E_+-E_-=2G$. In this two-level scaling window the adjacent spacing $\delta/2+\sqrt{\delta^2/4+G^2}$ is increasing in $\delta$ at fixed $G$. Minimizing it does not locate the singlet minimum. The ground-state Wilson weight tends to $(1+\delta/\sqrt{\delta^2+4G^2})/2$; the triplet's exact zero residue survives dressing. This separates a pole that is missing by symmetry from an upper singlet that becomes hard to resolve at finite Euclidean time.
+
+### What the second sea changes at quadratic order
+
+For $R=2k+1\ge3$ write the positive inverse-energy string shift for *one* species at nearby mass $b$ as
+$$
+ S_R(b)=(k+1)\!\left[\frac1{3(b-d)}+\frac8{3(b-d+3K)}\right]
+              +k\!\left[\frac1b+\frac2{b-d+10K/3}\right].
+$$
+The representation projectors and their squared norms are those leading to (8). Including both species in an occupation-compatible, orthonormal effective Hamiltonian gives, through order $t^2$,
+$$
+ \begin{split}
+ U&=Rd-t^2[S_R(b_1)+S_R(b_2)],\\
+ E_f&=b_f-t^2\left[\frac{3R-2}{b_f+d}+\frac{3R}{b_g+d}\right],
+                         \quad g\ne f,\\
+ E_{12}=E_{21}&=\frac{b_1+b_2}{2}
+      -(3R-1)t^2\left[\frac1{b_1+d}+\frac1{b_2+d}\right].
+ \end{split}                                                     \tag{21}
+$$
+Each diagonal has an $O_R(t^4/K^3)$ remainder for fixed mass ratios and complementary isolation. In $h_{ff}$ the two end bonds each have active hopping norm squared two and the other bonds have three. The spectator has three on every bond. In $h_{12}$ each species loses one allowed hop at one boundary. Starting from a screened state, a forward excitation creates one additional pair and one fundamental or conjugate cut. These facts give all three mass denominators and identify which part of the one-flavour shift survives. A direct transformation $h_{11}\to h_{22}$ requires one flavour to cross the entire chain in each direction; its complementary entry starts no earlier than $t^{2R}$. Transitions through the retained string are already included when the singlet block is diagonalized. Double counting them would move the triplet incorrectly.
+
+For equal masses set the dressed diagonals equal to quadratic order. The singlet minimum then occurs at
+$$
+ b_{\Sigma,*}=Rd+t^2\left[\frac{6R-2}{(R+1)d}-2S_R(Rd)\right]
+                      +O_R(t^4/K^3).                              \tag{22}
+$$
+The coefficient equals twice the one-flavour coefficient in (9) plus $2/[(R+1)d]$. On three bonds it gives
+$$
+ b_{\Sigma,*}=3d-\frac{28}{51}\frac{t^2}{K}+O(t^4/K^3),\qquad
+ \Delta_\Sigma(3)=\frac{|t|^3}{\sqrt6\,d^2}+O(|t|^5/K^4).
+ \tag{23}
+$$
+Here $KS_3(3d)=181/102$ and the two-flavour screened coefficient is $3/K$. For $R\ge5$ a residual $O(t^4)$ error in the centre can exceed the conversion gap. Measuring such a width requires a more accurate centre than (22) alone supplies.
+
+### Unequal masses and mixing of the neutral screened states
+
+In the neutral charge block the orthonormal low matrix now has the form
+$$
+ H_{\rm red}=\begin{pmatrix}
+ U&v_1&v_2\\ v_1^*&E_1&\kappa\\ v_2^*&\kappa^*&E_2
+ \end{pmatrix}.                                                   \tag{24}
+$$
+The flavour-charged $h_{12},h_{21}$ are still inaccessible to the line by exact flavour-number conservation. In a real convention let $G^2=v_1^2+v_2^2$. The two diagonal screened combinations parallel to $(v_1,v_2)$ and $(v_2,-v_1)$ have a mutual matrix element $[v_1v_2(E_1-E_2)+\kappa(v_2^2-v_1^2)]/G^2$. The second combination has zero *direct* coupling to the string; it is a dark eigenstate only if the screened block also preserves its line. For $v_1=v_2=v$, $\kappa=0$ and $E_{1,2}=U\pm\eta$, the three energies relative to $U$ are $0,\pm\sqrt{2v^2+\eta^2}$. Their Wilson weights in the ideal local matrix are
+$$
+ Z_{\rm middle}=\frac{\eta^2}{2v^2+\eta^2},\qquad
+ Z_{\rm outer}=\frac{v^2}{2v^2+\eta^2}\ \text{on each outer level}.
+ \tag{25}
+$$
+Thus the mass splitting needed to see the central state is set by the tiny mixing energy. This scaling example holds near the common centre and uses couplings at that centre.
+
+For a well-separated $f$ crossing at fixed $b_g$, with $R\ge3$ and all complementary denominators separated, the local width is $2|a_R|$ to leading order. The diagonal-equality position through $t^2$ is
+$$
+ b_{f,*}=Rd+t^2\left[\frac{3R-2}{(R+1)d}+\frac{3R}{b_g+d}
+                        -S_R(Rd)-S_R(b_g)\right]+O_R(t^4/K^3).
+$$
+Holding the splitting fixed and then taking $t\to0$ resolves the two crossings individually. When the splitting is of order $|a_R|$, (24) must be retained. In the approximation $\kappa=0$ the spectral equation is
+$(E-U)(E-E_1)(E-E_2)-|v_1|^2(E-E_2)-|v_2|^2(E-E_1)=0$.
+Eliminating a remote screened channel changes the effective string diagonal by $|v_g|^2/(E-E_g)$. For $E_1<E_2$, scanning $U$ at fixed other entries gives the approximate centres $U_{c,1}=E_1+|v_2|^2/(E_2-E_1)$ and $U_{c,2}=E_2-|v_1|^2/(E_2-E_1)$. This spectator repulsion is of order $t^{2R}$ at fixed separation of thresholds. For $R\ge3$, larger uncalculated diagonal terms can intervene. At $R=1$ spectator repulsion is already quadratic. Formula (19) specifies the detuned convention when comparing energy-dependent entries. The residue formula for a simple eigenvalue of an energy-independent matrix is given in Section 12.
+
+### One bond: the exceptional exchange of screened flavours
+
+The end bonds coincide at $R=1$. At equal masses the complementary string intermediates are two octets, each of squared norm $8/3$ and excess $3K$ at $b=d$. The string shift is $-16t^2/(9K)$. On $h_{ff}$ a forward hop of the active flavour has norm squared $4/3$ and a spectator hop has three. A reverse hop returns to the *retained* string and must be excluded from a complementary resolvent.
+
+There is a common intermediate with one pair of each species. Write $A_{f,ij}=c^\dagger_{Rjf}c_{0if}$ and $T_f=\sum_i A_{f,ii}$. In the filled-empty sea of flavour $f$ one has $\langle A_{f,ij}^\dagger T_f\rangle=\delta_{ij}$. Bilinears of distinct species commute. Therefore $\langle T_2h_{11}|T_1h_{22}\rangle=\sum_{ij}\delta_{ij}/9=1/3$. The intermediate energy is $X=b_1+b_2+d$. At the degenerate bare centre the neutral screened block is consequently
+$$
+ bI-\frac{t^2}{6d}\begin{pmatrix}13&1\\1&13\end{pmatrix}
+       +O(t^4/K^3).                                                \tag{26}
+$$
+This gives $E_\Sigma=b-7t^2/(4K)$ and $E_T=b-3t^2/(2K)$ at the stated order. The charged triplets have squared norm four into the two-pair intermediate and the same quadratic triplet shift. The direct string coupling is independent of mass at first order, so its mass derivative cannot alter the centre at quadratic order:
+$$
+ \begin{split}
+ b_{\Sigma,*}(1)&=d-\frac{t^2}{36K}+O(t^4/K^3),\qquad
+ \Delta_\Sigma(1)=2\sqrt{2/3}\,|t|+O(|t|^3/K^2),\\
+ E_T-E_-&=\sqrt{2/3}\,|t|+\frac{t^2}{4K}+O(|t|^3/K^2)
+                 \quad\text{at }b_{\Sigma,*}.
+ \end{split}                                                      \tag{27}
+$$
+
+The unequal-mass one-bond coefficients also display the difference between two effective-Hamiltonian conventions. In the Feshbach description with $P$ spanning $s,h_{11},h_{22}$ and $Q=1-P$, the complementary contributions through second order are
+$$
+ \begin{split}
+ (H_{\rm F})_{ss}&=d+\tfrac83 t^2\sum_f(E-b_f-3K)^{-1},\\
+ (H_{\rm F})_{ff}&=b_f+t^2\left[\frac{4/3}{E-2b_f-d}+\frac3{E-X}\right],\\
+ (H_{\rm F})_{12}&=\frac{t^2}{3(E-X)},\qquad
+ (H_{\rm F})_{sf}=t/\sqrt3+O(t^3/K^2).
+ \end{split}
+$$
+For an orthonormal Hermitian second-order block the string denominator for species $f$ uses $E=d$, and the $ff$ entry uses $E=b_f$. The $12$ entry uses the symmetric average, giving $\kappa=-t^2[(b_1+d)^{-1}+(b_2+d)^{-1}]/6$. The charged diagonal is $(b_1+b_2)/2-2t^2[(b_1+d)^{-1}+(b_2+d)^{-1}]$ at this order. The omitted even-entry terms at fixed complementary gaps begin at order $t^4$. In an energy-dependent reduction the physical norm is $\langle P\psi|1-\partial_E H_{\rm F}(E)|P\psi\rangle$. Pole residues require this factor and the actual source on the interacting vacuum.
+
+### Independent microscopic checks
+
+A Fock-space calculation builds the two colour triplets of every physical site with canonical fermion signs. It sums the prefix Casimir after **both** flavours on a site, excludes all retained states before inverting a complementary block, and includes every accessible global colour singlet for the chosen site occupations. On one bond the full neutral colour-singlet space has 44 dimensions, of which 18 are also flavour singlets. The latter are selected by the kernel of the isospin-raising operator at zero third component. We tune the minimum by equating the two singlet mass derivatives, then read the triplet energy independently in the complete neutral block. The Wilson insertion is applied to the separately diagonalized source-free vacuum at each mass.
+
+| $t/K$ | $K(b_{\Sigma,*}-d)/t^2$ | $\Delta_\Sigma/\lvert t\rvert$ | $K[E_T-(E_-+E_+)/2]/t^2$ |
+|---:|---:|---:|---:|
+| 0.040 | −0.02761400 | 1.63310341 | 0.25018070 |
+| 0.020 | −0.02773674 | 1.63302075 | 0.25004523 |
+| 0.010 | −0.02776751 | 1.63300006 | 0.25001131 |
+| 0.005 | −0.02777521 | 1.63299489 | 0.25000283 |
+| Small-hopping limit | $-1/36$ | $2\sqrt{2/3}$ | $1/4$ |
+
+At $t/K=0.005$ the middle Wilson weight for equal masses is below $10^{-20}$. Shifting $b_1,b_2$ in opposite directions from the centre by $\eta=\sqrt{2/3}\,t$ gives the measured weights $(0.25128946,0.49999189,0.24871842)$ in energy order, approaching $(1/4,1/2,1/4)$ from (25). On three bonds we compute coefficients rather than subtract nearly degenerate eigenenergies. In units $K=1$, the unrestricted hopping and colour-resolvent product $PVR_QVR_QVP$ gives $0.081189881605$ per flavour, zero in the triplet, and $0.229639663386$ for the cubic singlet-gap coefficient. Here $V$ is the hopping divided by $t$ and $R_Q=Q(Rd-H_0)^{-1}Q$ on the complement. The independent quadratic matrix reproduces (21) and (23); on one and three bonds its largest absolute discrepancy from the analytic coefficients is below $3\times10^{-12}$, also with $(b_1,b_2)=(Rd-0.09K,Rd+0.17K)$. These calculations test the small boxes and the normalization of the two sources. The all-odd coefficient follows from the path argument. [Colour-Fock calculation](two_flavour.py)
+
+The singlet normalization and the possibility of unseen nonsinglet channels appear in earlier transfer and correlation-matrix treatments. In four-dimensional staggered-fermion simulations the number of sea flavours and the valence tastes require an additional identification; the present Hamiltonian explicitly has two canonical species. In the three-channel QCD fit a convention that calls the collective light coupling $g_1$ corresponds to $g_1=\sqrt2g_l$ if $g_l$ denotes the single-flavour entry. Neither convention supplies the microscopic coefficient (18) or the shifts (22) and (27). [Bernard et al., Appendix B.4.c](https://arxiv.org/abs/hep-lat/0103012) · [Bulava et al., light and strange channels](https://arxiv.org/abs/1902.04006) · [Mass dependence and light-flavour normalization](https://arxiv.org/abs/2403.00754v2)
+
+
+## 12. Relating a finite resonance to measured channels
 
 ### The two-channel comparison
 
@@ -354,7 +502,7 @@ $$
 $$
 For one screened state this reduces to the two-level limit of (12) with the appropriate detuning axis. Two close screened thresholds can share the spectral weight and invalidate a fit with a single $w$. The gauge operator that creates $S$ and the slope associated with changing $u$ must both be specified to use the formula. Varying the sea masses in the microscopic theory generally changes the diagonal thresholds and the two couplings too. The full Feynman–Hellmann derivative then includes these changes and can be compared to an independently measured mass insertion.
 
-For the three QCD levels in the 2024 analysis of Bulava et al., the mixed operator basis includes light and strange screened configurations. The source normalization gives a multiplicity factor in the isoscalar light coupling. The chain considered here has one sea species and has no such light flavour multiplicity. A change to two or more staggered flavours would enlarge the screening space at $t=0$ and could leave exact flavour combinations decoupled from a flavour-singlet line. In that case the first task is to project the degenerate low space onto its exact symmetry sectors and identify which vector the physical line prepares. Only then can one ask whether a factorial-squared residue reappears in one of the resulting channels. [Three-channel QCD measurements](https://arxiv.org/abs/2403.00754) · [Earlier finite-spectrum inverse calculation](https://github.com/arivero/qcdstring/blob/8604a8c/outputs/2025-where-the-flux-lives/paper.md#6-what-three-static-energies-at-two-separations-determine)
+For the three QCD levels in the 2024 analysis of Bulava et al., the mixed operator basis includes light and strange screened configurations. The source normalization gives a multiplicity factor in the isoscalar light coupling. The one-species chain in Sections 2–7 has no light-flavour multiplicity. Section 11 implements the corresponding projection with two canonical species. It identifies exactly which static poles a singlet line can see and calculates the individual microscopic coupling that must enter the normalized trace. [Three-channel QCD measurements](https://arxiv.org/abs/2403.00754) · [Earlier finite-spectrum inverse calculation](https://github.com/arivero/qcdstring/blob/8604a8c/outputs/2025-where-the-flux-lives/paper.md#6-what-three-static-energies-at-two-separations-determine)
 
 ### A mass derivative at fixed external sources
 
@@ -368,7 +516,7 @@ At a nondegenerate level the derivative of the long-time exponential extracts th
 
 In the finite Hamiltonian the quadratic centre shift conjoins two diagonal self-energies with a bare slope difference of one. In a field-theoretic measurement the slope difference is itself an observable. A small off-diagonal coupling at fixed separation and an almost flat relative slope can give a broad mass interval of mixing. A larger coupling with a much steeper relative slope can yield a smaller interval. Measuring only the mass width therefore leaves the conversion energy undetermined. Normalized source weights at a measured gap and an independently determined slope remove this ambiguity at leading order. A controlled comparison across sea content should record the mass direction, any fixed scale, the source normalization and the sector in which both energies are defined. [Renormalized static mass derivative and common subtractions](https://github.com/arivero/qcdstring/blob/8604a8c/outputs/2025-where-the-flux-lives/static-source-mass-derivative.md)
 
-## 12. Limits of the expansion and a next coefficient
+## 13. Limits of the expansion and a next coefficient
 
 To take a continuum limit of the isotropic one-dimensional lattice at fixed gauge coupling one sets $K=g^2a/2$ and $|t|=1/(2a)$. Then $|t|/K=1/(g^2a^2)$ increases as $a$ tends to zero. At fixed physical length the number of cuts also increases. Both effects leave the fixed-$R$, strong-electric neighbourhood used for (6). A proof of confinement or of persistent string rupture in that different limit would require a separate control parameter or uniform estimates in a window connecting the regimes. Conversely, testing the coefficient at fixed $R,t/K\to0$ admits a clean dimensionless extrapolation and a precise failure criterion. The separate cases have definite roles in a programme connecting lattice strings to an effective long-string theory.
 
@@ -382,10 +530,13 @@ The analysis has two outcomes which can be used separately. In the static-source
 
 The original small-volume predictions were recorded before diagonalizing the full microscopic static Hamiltonians. The general odd-distance coefficient was registered before the five- and seven-bond colour solves. These are historical facts about the calculation, with independent observable content in the gap, mass shift and source weights. The supplementary bond-profile formula and the longer-chain diagonal shifts in this article are consequences of the displayed derivation. The rational recurrence and the colour-resolvent check are different ways to verify them. [Dated P35 entries and original comparisons](https://github.com/arivero/qcdstring/blob/8604a8c/PREDICTIONS.md) · [Original technical note](https://github.com/arivero/qcdstring/blob/8604a8c/outputs/2025-where-the-flux-lives/staggered-string-mixing.md)
 
+The two-flavour section incorporates the analytical contribution by Codex, *Two-flavour string breaking in an open staggered SU(3) chain* (2 December 2026). Its colour-Fock checks were carried out for this edition. The two-flavour coefficients are subsequent results; the original P35 registration concerns one species. The isolated singlet minimum is the object to compare across the two calculations.
+
 From this manuscript's directory, run the following with Python 3, NumPy, SciPy and Matplotlib. The first calculation uses only the standard library. The figure reads the committed spectral data. In the original calculation directory the two microscopic scripts reproduce the complete small matrices and the longer-path solves. The order recurrence tests the coefficient at fifteen bonds without diagonalizing a fifteen-bond colour Hamiltonian.
 
 ~~~sh
 python3 check_paths.py
 OPENBLAS_NUM_THREADS=1 python3 colour_self_energy.py
+OPENBLAS_NUM_THREADS=1 python3 two_flavour.py
 python3 figure.py
 ~~~
