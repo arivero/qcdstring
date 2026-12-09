@@ -30,6 +30,14 @@ The article is set in December 2025. The first free odd year after the two 2024 
 | [Dixon, Kaplunovsky and Louis, 1991](https://doi.org/10.1016/0550-3213(91)90490-O) and [Contino et al., preprint 2001, journal 2002](https://arxiv.org/abs/hep-ph/0108102) | Moduli-dependent gauge thresholds and explicit matching after integration over a KK tower, in their stated ultraviolet theories. |
 | [Michael, 1995 preprint](https://arxiv.org/abs/hep-lat/9504016) and [Bouchard et al., 2016 preprint](https://arxiv.org/abs/1612.06963) | Lattice action and energy sum rules, and the Euclidean Feynman–Hellmann identity for matrix elements. |
 
+## Bottomonium above the open thresholds
+
+A 9 December 2026 search for bottomonium Born–Oppenheimer calculations using the light- and strange-quark string-breaking levels located three relevant comparisons.
+
+- Bulava et al. already solved a radial Schrödinger problem with the lowest static energy and counted subthreshold bottomonium and charmonium states in Table 2. This uses the 2019 light-plus-strange data in a single channel. [2019 paper, Table 2](https://arxiv.org/pdf/1902.04006)
+- Bicudo, Cardoso and Wagner included a strange meson channel and computed resonance poles and composition. Their transition potential uses the earlier two-flavour lattice calculation. Bruschini and González calibrated a localized mixing profile against the two-flavour crossing and mixing angle in Eqs. (17)–(20). Both provide comparisons for the radial dynamics. [Bicudo et al.](https://arxiv.org/abs/2008.05605) · [Bruschini and González, Sec. III](https://arxiv.org/pdf/2105.04401)
+- Equation (6) of the three-ensemble analysis gives a string diagonal, two constant threshold energies and two mixing parameters in a fixed basis. None of the comparisons checked here carries all three ensemble fits through a coupled pole calculation. A test of the off-diagonal matrix elements would constrain extrapolations outside the fitted separations. [Bulava et al., 2024](https://arxiv.org/abs/2403.00754) · [Open calculation](https://github.com/arivero/qcdstring/issues/4)
+
 ## Reproducing the 2024 lattice figures
 
 The primary archive is [arXiv:2403.00754v2, source download](https://arxiv.org/src/2403.00754v2). From the article directory the following commands obtain the two vector drawings and their axes in a temporary directory and regenerate the energy, coordinate and threshold tables. Python dependencies are NumPy, SciPy, Matplotlib and PyMuPDF.
