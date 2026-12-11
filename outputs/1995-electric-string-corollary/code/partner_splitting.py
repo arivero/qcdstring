@@ -38,7 +38,8 @@ def lift(amplitudes, b, e, h):
     return psi
 
 
-def compression(w, radius, spacing, ntheta, *, omit_core=False):
+def projected_evolution(w, radius, spacing, ntheta, *, omit_core=False):
+    """Return the critical frequency and the Hermitian rest operator in real Weyl coordinates."""
     mesh = radial.RadialElements(radius, spacing)
     r = mesh.r.reshape(-1, 1)
     wgt = mesh.measure.reshape(-1, 1)/ntheta
@@ -78,7 +79,12 @@ def compression(w, radius, spacing, ntheta, *, omit_core=False):
         generator[:, col] = np.r_[projected.real, projected.imag]
     if np.linalg.norm(generator + generator.T, ord=np.inf) > 1e-10:
         raise ArithmeticError("The projected real Weyl evolution lost skew symmetry.")
-    eigenvalues = np.linalg.eigvalsh(1j*generator)
+    return nu, 1j*generator
+
+
+def compression(w, radius, spacing, ntheta, *, omit_core=False):
+    nu, evolution = projected_evolution(w, radius, spacing, ntheta, omit_core=omit_core)
+    eigenvalues = np.linalg.eigvalsh(evolution)
     return (eigenvalues[4:]-nu)/w
 
 

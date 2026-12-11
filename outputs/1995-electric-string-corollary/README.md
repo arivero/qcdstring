@@ -15,6 +15,8 @@ The [three-length spin-structure diagnostic](../../PREDICTIONS.md#a-finite-lengt
 
 The registered P37 comparison gives two equal leading width eigenvalues in the BPS limit. The real neutral excitation can decay to Goldstinos even where its translation vertex vanishes. [Working calculation](goldstino-widths.md) · [PDF](goldstino-widths.pdf) · [Four Weyl fields](code/goldstino_widths.py) · [Results](results/goldstino-widths.json)
 
+The [massive partner residue test](massive-superpartner.md#a-residue-test-for-mild-susy-breaking) measures the RMS energy mismatch in units of the scalar separation. At fixed masses the relative source phase can move the fermionic weight to the near or far pole. [Numerical control](code/partner_residues.py)
+
 ## Reproduction
 
 From this directory use Python 3, NumPy, SciPy, Matplotlib, Pandoc and XeLaTeX.
@@ -24,6 +26,7 @@ OPENBLAS_NUM_THREADS=1 python3 code/odd_cluster.py > results/odd-cluster.json
 python3 code/figure.py
 OPENBLAS_NUM_THREADS=1 python3 code/spin_structure.py > /dev/null
 python3 code/fermion_operator.py > /dev/null
+OPENBLAS_NUM_THREADS=1 python3 code/partner_residues.py --budget 0.5
 OPENBLAS_NUM_THREADS=4 python3 code/boson_hessian.py > /dev/null
 python3 code/check_article.py
 python3 code/build.py
