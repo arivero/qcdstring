@@ -441,6 +441,10 @@ $$
  \end{split}                                                      \tag{27}
 $$
 
+![One-bond spectrum from 200 diagonalizations over $0.005\le t/K\le1$. (A) The 44 colour-singlet states at $I_3=0$, ordered within each isospin sector, with the common mass retuned to the local minimum of the two lowest singlets' separation. (B) The three lowest levels on that path. (C) The fractional triplet position $(E_T-E_-)/(E_+-E_-)$ on the retuned path and at fixed $b/K=4/3$. The triplet moves from near the midpoint to fractions $0.669$ and $0.682$, respectively, at $t/K=1$. It remains invisible to the Wilson line by flavour symmetry.](one-bond-spectrum.png)
+
+The leading displacement from the midpoint on the retuned path is $\sqrt{3/2}\,|t|/(8K)$ by (27). The larger-hopping data are from the full finite Hamiltonian, not an extrapolation of that expansion. [Figure calculation](one_bond_spectrum_figure.py)
+
 The unequal-mass one-bond coefficients also display the difference between two effective-Hamiltonian conventions. In the Feshbach description with $P$ spanning $s,h_{11},h_{22}$ and $Q=1-P$, the complementary contributions through second order are
 $$
  \begin{split}
