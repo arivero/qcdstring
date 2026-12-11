@@ -11,6 +11,10 @@ November 1995, a corollary outside the biennial sequence. The fundamental electr
 
 The [three-length spin-structure diagnostic](../../PREDICTIONS.md#a-finite-length-test-of-the-massless-p21-sector) distinguishes an additional neutral massless scalar from the minimal content without fitting the tension. Section 11 derives the bosonic and fermionic kernels at the BPS point and follows both along the deformation for $0<w\le0.388$.
 
+## Contemporary calculation of both decay channels
+
+The registered P37 comparison gives two equal leading width eigenvalues in the BPS limit. The real neutral excitation can decay to Goldstinos even where its translation vertex vanishes. [Working calculation](goldstino-widths.md) · [PDF](goldstino-widths.pdf) · [Four Weyl fields](code/goldstino_widths.py) · [Results](results/goldstino-widths.json)
+
 ## Reproduction
 
 From this directory use Python 3, NumPy, SciPy, Matplotlib, Pandoc and XeLaTeX.
