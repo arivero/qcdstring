@@ -39,6 +39,27 @@ A separate three-colour calculation derives the leading splitting between a stat
 
 The November 2026 working note derives the finite-cutoff light–strange scalar response of the full static-source matrix, follows the two line self-energies through subtraction, and gives a one-third slope check at equal quark masses. [Static-source mass derivative](static-source-mass-derivative.md)
 
+### Finite transport across the two crossings
+
+**11 December 2026.** A check for [the bottomonium calculation](https://github.com/arivero/qcdstring/issues/4) is available before solving for poles. Use the fixed orthonormal three-channel basis of section 6 and the rank-one change of the string entry. At two separations $a,b$ let $\Delta u$ be the trace change. For strictly interlacing triplets use Eqs. (15) and (17) to obtain the string weights $W_i$. Choose eigenvector phases so that the string amplitudes are positive. Sandwiching $H_b-H_a=\Delta u\,|S\rangle\langle S|$ between the two eigenbases gives the signed matrix
+$$
+ O_{ij}(a,b)=\langle i,a|j,b\rangle
+  =\frac{\Delta u\sqrt{W_i(a)W_j(b)}}{E_j(b)-E_i(a)} .
+$$
+Thus the rotations compose, $O(a,b)O(b,c)=O(a,c)$, if the three pairs share one model. For a common reduced mass $\mu$ and uniform radial step $h$ the usual centred kinetic difference has off-diagonal block $-O(a,b)/(2\mu h^2)$ in the local eigenbases. Squaring the entries before composing loses the phases.
+
+Run [`python3 code/radial_overlap.py`](code/radial_overlap.py) with NumPy and SciPy on the [27 archived energy markers](data/mass-scan-levels.csv). The first column below uses the endpoints only. The next compares the three signed rotations at 17, 19 and 21 lattice spacings. The last two use a common set of two thresholds, two mixings and three free string entries per ensemble, obtained by least squares with the displayed marginal errors as scales.
+
+| Ensemble | Ground-to-ground squared overlap, 17 to 21 | Composition error in operator norm | Largest level shift in displayed errors | Common-model squared overlap |
+|---|---:|---:|---:|---:|
+| D200 | 0.371129 | 0.000706 | 0.329 or less | 0.372485 |
+| N200 | 0.310631 | 0.006440 | 0.457 or less | 0.312062 |
+| N203 | 0.352779 | 0.000150 | 0.111 or less | 0.352721 |
+
+These fits exhibit three feasible examples. They reuse all levels, lack a joint covariance and give no confidence interval. The spread between the two overlap columns is a sensitivity check. All three are model calculations on existing data. The P29 held-out exercise retains its original inputs and status.
+
+An independent test needs the matrix element of a **specified displacement of the static sources**, with gauge transport and normalization fixed. An $r$-dependent rotation of the physical channel frame can preserve every static eigenvalue while changing the kinetic connection. A Wilson-loop overlap at a single separation measures something different. The static model of [Bulava et al., Eq. (6)](https://arxiv.org/abs/2403.00754) supplies the potential ansatz. Pole positions still need the radial continuation, mass convention and open-channel boundary conditions.
+
 The 2025 date belongs to the counterfactual series. The present-day choice of polar geometry in Section 10 comes from the companion project at revision 6ac5bfa. Its static-force calculation used the squared overlap of an even right-handed source. Its monopole sections, holomorphic mass map and transverse colour propagator supply the wavefunctions and pole block assumed in the article. The signed light overlaps, the matching of the two separately defined probes and the strange-loop response are derived in this edition. The published QCD comparison uses only material available by December 2025. [Static-colour force and its two poles](https://github.com/arivero/conneskk/blob/6ac5bfa16f927c44c500509a6a3849e83704d84e/results/issues/29_static_colour.md) · [Polar sections](https://github.com/arivero/conneskk/blob/6ac5bfa16f927c44c500509a6a3849e83704d84e/results/63_vortex_roots_and_diagonal_photon.md) · [Fermion operator](https://github.com/arivero/conneskk/blob/6ac5bfa16f927c44c500509a6a3849e83704d84e/results/67_fermion_masses_on_the_long_neck.md)
 
 At the contemporary benchmark with meridian length $d=0.00049673$ GeV$^{-1}$, $d/a=18.63957$ and $B^{-1}=4.70474$ TeV, one has $B/a\simeq7.976$. The dimensionless pole masses $B\sqrt{\mu_o}$ and $B\sqrt{\mu_e}$ are 1.49046 and 2.96294. The corresponding values of $K_n/B^2$ are 0.50504 and 0.15426. An independent full-meridian spline calculation using the companion implementation checks both signed light overlaps. This dimensional example is editorial context. Neither the QCD string tension nor a localization probability is used to set it. [Parent mass and radius calibration](https://github.com/arivero/conneskk/blob/6ac5bfa16f927c44c500509a6a3849e83704d84e/results/99_nonround_hopf_colour_gap_and_level_crossing.md) · [Full-meridian basis](https://github.com/arivero/conneskk/blob/6ac5bfa16f927c44c500509a6a3849e83704d84e/paper/weak_current_spectrum.py) · [Verification](AUTHOR_CHECKS.md)
