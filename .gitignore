@@ -14,5 +14,6 @@ numerics/out/
 .idea/
 # raw Monte Carlo results of the papers are kept
 !outputs/**/*.npz
+!numerics/twisted_su4/data/*.npz
 # local chart of paper lengths (not tracked)
 outputs/paper-lengths.png
