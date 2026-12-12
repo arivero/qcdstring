@@ -54,7 +54,8 @@ slots 1976-1984 are in [`LATE_1976-1984.md`](LATE_1976-1984.md).
 | 2001 | Polchinski-Strassler: hard scattering from a warped string. Lucini-Teper: large-N lattice. | Phase 4. |
 | 2001 | [Herzog and Klebanov](https://arxiv.org/abs/hep-th/0111078) obtain charge-dependent tensions from a wrapped brane. | [QCDS-01/S1](outputs/2001-flux-sphere/paper.md) · At one third of the baryon charge a quadrupole strain misses the slow rotation. The leading bosonic brane action sends the signal into two mass groups with residues in the ratio three. |
 | 2002-04 | Luscher-Weisz: the Luscher term confirmed on the lattice in SU(3); boundary terms. | Phase 2 stretch goal. |
-| 2003 | Armoni-Shifman-Veneziano: planar equivalence. Non-Abelian vortices (Hanany-Tong; Auzzi et al). | Ideas 019, 022. |
+| 2003 | Armoni-Shifman-Veneziano: planar equivalence. | Idea 022. |
+| 2003 | [Hanany and Tong](https://arxiv.org/abs/hep-th/0306150) and [Auzzi et al.](https://arxiv.org/abs/hep-th/0307287) construct non-Abelian vortices with orientational motion. | [QCDS-03/S1](outputs/2003-flavour-vortex/paper.md) · Changing the central gauge coupling separates the singlet and flavour radii of a magnetic vortex at fixed classical inertia. A spatial flavour twist gives a tunnelling line whose energy can be smaller than the recoil of the string. |
 | 2004 | Sakai-Sugimoto: chiral symmetry breaking from joined branes. Kruczenski et al: Regge trajectories from rotating strings in confining backgrounds. | Phase 5. |
 | 2005 | Bali et al. resolve breaking in two-flavour, zero-temperature QCD. Prkacin et al. visualize the spatial action density. | [Spectrum](https://arxiv.org/abs/hep-lat/0505012) · [Spatial distribution](https://arxiv.org/abs/hep-lat/0510051) |
 | 2006 | Brower-Polchinski-Strassler-Tan: the Pomeron as the Reggeised graviton, intercept 2 - 2/sqrt(lambda). | Phase 3 and 4. |

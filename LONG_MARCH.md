@@ -316,3 +316,7 @@ The wrapped D5 cap has an exact three-sphere of electric string positions. The s
 ### 2001 supplement
 
 At one third of the baryon charge a quadrupole strain misses the slow rotation. The leading bosonic brane action sends the signal into two mass groups with residues in the ratio three. Two thirds of the zero-mode inertia come from transporting flux. A charge-conjugation check and a separate change of gauge patch agree. The brane fermion representation, bulk strain transfer and pure-gauge P10 remain open. [QCDS-01/S1](outputs/2001-flux-sphere/paper.md)
+
+### 2003 supplement
+
+Changing the central gauge coupling separates the singlet and flavour radii of a magnetic vortex at fixed classical inertia. A spatial flavour twist gives a tunnelling line whose energy can be smaller than the recoil of the string. The squared radii in fixed traceless-vector units have slopes $-10,-2$ at equal couplings. At scaled twist four the axial and transverse gaps are 0.06254 and 3.12080 in units of $1/(KL)$. On the principal twist interval the spatially resolved unit-vector action has minimum $2K|\theta|$ between poles. A collapsed core and the fully interacting gauge-theory test remain open. [QCDS-03/S1](outputs/2003-flavour-vortex/paper.md)
