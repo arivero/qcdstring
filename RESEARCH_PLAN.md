@@ -269,3 +269,7 @@ tenth of the effort, because the thesis leans on the answer.
 4. **The field moves to gravity anyway (1984).** Mitigation: by 1984 the
    lattice program and the effective string should have produced enough
    numbers that the hadronic interpretation stands on its own.
+
+## Projected angle response after P46
+
+[The D4/M5 projection](ideas/d4-twisted-flux.md) selects the electric carrier on each homogeneous branch, including the orientation which can change branch near $\theta=\pi$. The weakly bound bulk phase in the minimal quadratic extension has no linear coupling to the odd phonon pair. The next microscopic measurement is the mixed two-phonon and topological-density correlator with the transverse volume varied. [The pure four-colour measurement](https://github.com/arivero/qcdstring/issues/7) remains independent of the D4 result.

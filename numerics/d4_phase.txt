@@ -1,0 +1,26 @@
+box 8 g 0.01 n 6 shift -0.00015636508502 ratio 1.000736544 constant-mode weight 0.9999998403
+box 8 g 0.01 n 8 shift -0.00015636508502 ratio 1.000736544 constant-mode weight 0.9999998403
+u/m^2 0 excess/c 0.0000000000 abs residual 4.44e-16
+u/m^2 0.25 excess/c 0.0401531312 abs residual 3.86e-16
+u/m^2 1 excess/c 0.2506558063 abs residual 1.11e-16
+u/m^2 4 excess/c 0.6408716834 abs residual 1.61e-16
+box 8 g 0.1 n 6 shift -0.0015740624063 ratio 1.007399940 constant-mode weight 0.9999838862
+box 8 g 0.1 n 8 shift -0.0015740624062 ratio 1.007399940 constant-mode weight 0.9999838862
+u/m^2 0 excess/c -0.0000000000 abs residual 4.44e-16
+u/m^2 0.25 excess/c 0.0415859550 abs residual 3.11e-16
+u/m^2 1 excess/c 0.2567166358 abs residual 1.73e-17
+u/m^2 4 excess/c 0.6488250113 abs residual 1.94e-16
+box 12 g 0.01 n 6 shift -6.9534451899e-05 ratio 1.001296107 constant-mode weight 0.9999997555
+box 12 g 0.01 n 8 shift -6.9534451904e-05 ratio 1.001296107 constant-mode weight 0.9999997555
+u/m^2 0 excess/c -0.0000000000 abs residual 0
+u/m^2 0.25 excess/c 0.0401015429 abs residual 2.1e-15
+u/m^2 1 excess/c 0.2504856212 abs residual 6e-16
+u/m^2 4 excess/c 0.6407749914 abs residual 1.2e-15
+box 12 g 0.1 n 6 shift -0.00070353558844 ratio 1.013091247 constant-mode weight 0.9999750776
+box 12 g 0.1 n 8 shift -0.00070353558916 ratio 1.013091248 constant-mode weight 0.9999750776
+u/m^2 0 excess/c -0.0000000000 abs residual 2.66e-15
+u/m^2 0.25 excess/c 0.0410391714 abs residual 2.1e-15
+u/m^2 1 excess/c 0.2549426205 abs residual 9.19e-16
+u/m^2 4 excess/c 0.6478353061 abs residual 1.08e-15
+plane g 0.5 kappa^2 6.82822135065e-12 log constant -0.5772156647
+plane g 1.0 kappa^2 1.9580534507e-06 log constant -0.5771891012

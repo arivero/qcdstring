@@ -1,0 +1,40 @@
+induced M2 and radial Schur lower bound, max relative discrepancy 6.0974045388571e-261
+N, a, lambda_4 120 0.5 19.739208802179
+b, square side M_KK L1 3.0 5.0811860593787
+k, j, q, energy 0 0 0 0.0
+k, j, q, energy 1 0 1 1.0
+k, j, q, energy -1 0 -1 1.0
+k, j, q, energy 2 0 2 2.0
+k, j, q, energy -2 0 -2 2.0
+tau, D1, D2 at theta=.7 16 0.99998298669674 1.999965973031
+tau, D1, D2 at theta=.7 48 0.99998298632821 1.9999659726564
+tau, D1, D2 at theta=.7 240 0.99998298632821 1.9999659726564
+step, D1, D2/D1, R1, normalized fourth 0.001 1.0 2.0 0.99999999997396 4.4999999997135
+step, D1, D2/D1, R1, normalized fourth 0.0005 1.0 2.0 0.99999999999349 4.4999999999284
+b, square side M_KK L1 0.75 2.5405930296894
+k, j, q, energy 0 0 0 0.0
+k, j, q, energy 1 -1 0 0.75
+k, j, q, energy -1 1 0 0.75
+k, j, q, energy 2 -1 1 1.7486306295992
+k, j, q, energy -2 1 -1 1.7486306295992
+tau, D1, D2 at theta=.7 16 0.75888025493237 1.7574787393179
+tau, D1, D2 at theta=.7 48 0.75067699289719 1.749247525486
+tau, D1, D2 at theta=.7 240 0.74992355384573 1.7485372744528
+step, D1, D2/D1, R1, normalized fourth 0.001 0.75 2.3315075061323 5.9911012026053 2.0823818776157
+step, D1, D2/D1, R1, normalized fourth 0.0005 0.75 2.3315075061323 5.9911012029297 2.0823818777689
+b, square side M_KK L1 100.0 29.336241391849
+k, j, q, energy 0 0 0 0.0
+k, j, q, energy 1 0 1 1.0
+k, j, q, energy -1 0 -1 1.0
+k, j, q, energy 2 0 2 2.0
+k, j, q, energy -2 0 -2 2.0
+tau, D1, D2 at theta=.7 16 0.99998298632821 1.9999659726564
+tau, D1, D2 at theta=.7 48 0.99998298632821 1.9999659726564
+tau, D1, D2 at theta=.7 240 0.99998298632821 1.9999659726564
+step, D1, D2/D1, R1, normalized fourth 0.001 1.0 2.0 0.99999999997396 4.4999999997135
+step, D1, D2/D1, R1, normalized fourth 0.0005 1.0 2.0 0.99999999999349 4.4999999999284
+P43 floor at D2/D1=2 900.0
+b, delta, b delta/pi 100.0 0.031383879570539 0.99897991341042
+theta, minimizers at k=0,-1 3.1102087740193 (0, 0) (0, -1)
+theta, minimizers at k=0,-1 3.1102087740193 (0, 0) (1, 0)
+Fourier selection, flow and stated tolerances passed
