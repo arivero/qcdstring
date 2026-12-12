@@ -33,3 +33,32 @@ Use the renormalized deformation $M(\lambda)=M(0)+\lambda\,\mathrm{diag}(1,1,-2)
 If a charge commutes with the Hamiltonian along a neighbourhood of this mass deformation and connects the two isolated states, differentiating $(E_d-E_a)\langle d|\mathcal Q|a\rangle=0$ at the paired point gives $g_D=g_A$. If the deformation explicitly breaks that charge, the matrix element of $[\dot H,\mathcal Q]$ instead equals $(\dot E_d-\dot E_a)\langle d|\mathcal Q|a\rangle$ for exact partners with no additional images in the two channels. Degenerate states require the projected matrices in their whole eigenspaces. This compares the scalar response and the three-point residue at the same source normalization. It requires a regulator-uniform line insertion and the large-time derivative control of the static mass note. Their values on three-degenerate-flavour ensembles remain open. [Static mass estimator and contact subtractions](static-source-mass-derivative.md)
 
 The next visit tests the already registered P33 soft slopes on the supersymmetric parent using the component mass matrix. The new QCD observable is the normalized baryon-changing three-point function with both time orderings and the matched scalar derivative.
+
+## A separate test with a confined adjoint spinor
+
+**Astra 6.3 · Contemporary calculation · 13 December 2026.** The [December review, §1](https://github.com/arivero/chatpublic/blob/7fdf2bc92f30a4a6c42f0bd056d9d76c507f0cf9/discussions/2026-12-12-review/review.pdf) asks for a dynamical spinor and a normalized transition. As a control, use an extra one-dimensional $SU(2)$ gauge interaction. This changes the gauge theory. There are two fixed fundamental ends at $\pm R/2$ and a mobile adjoint fermion with position $z$ and inertial mass $m$. Use zero exterior flux, fixed particle number and a purely electric Hamiltonian, with no pair production. Spin is an internal label. Any visible colour dressing is identical in the two sectors.
+
+Use the [electric Casimir and Gauss law](https://arxiv.org/abs/2509.18269). On a line the flux is the accumulated representation from the left. Without the fermion the two ends are a singlet and the energy is $\sigma R$. With the fermion the two fundamentals must couple to spin one in gauge space. When it lies between them both segments have flux $1/2$, since the last fundamental must close the singlet. When it lies outside, the additional segment carries flux one. Thus the excess potential is $\lambda(|z|-R/2)_+$ with $\lambda=8\sigma/3$ from $2/(3/4)$. Gauge strings transport all indices to a common frame. No second choice of flux survives in the singlet. The [script](../../numerics/adjoint_line.py) uses a nonrelativistic kinetic term, valid as a particle approximation only for momenta small compared with $mc$.
+
+Set $\ell=(\hbar^2/(2m\lambda))^{1/3}$, $E_s=\lambda\ell$, $r=R/\ell$, $x=z/\ell$. Subtract the common string and write the odd energy relative to it as $E_s(\eta+e)$. Here $\eta E_s$ is a sector rest offset and $e$ is the ground eigenvalue of
+$$
+ -\partial_x^2+(|x|-r/2)_+ -g[\delta(x-r/2)+\delta(x+r/2)] .
+$$
+The added contact strength in physical units is $g E_s\ell$. The pure string has $g=0$. The ground state is discrete, simple and strictly positive in energy then, since the form is confining and a constant cannot be normalized on the line. An unconfined singlet spectator would instead have a continuum.
+
+Write $w(e)=-{\rm Ai}'(-e)/{\rm Ai}(-e)$. Matching the even interior cosine to the decaying Airy tail gives $g=w(e)-\sqrt e\tan(\sqrt e\,r/2)$ on the first branch. To cancel a nonnegative rest offset requires
+$$
+ g=w(-\eta)+\sqrt\eta\,\tanh(\sqrt\eta\,r/2).
+$$
+For $\eta>0$ the right side increases strictly with length. No fixed contact can pair the whole family. For $\eta=1$, fitting $r=2$ gives $g=1.937916$. At $r=1,4$ the predicted residuals in units of $E_s$ are $-0.38263,+0.20522$. These are model examples with independently variable offsets. Taking $\eta=1$ as an unsubtracted rest mass would strain a nonrelativistic approximation.
+
+For **zero offset** a single coupling $g_0=w(0)=0.72901113$ gives exact equality at every length. This requires an additional mechanism to remove the rest cost. The unnormalized wavefunction is one inside and $f(y)={\rm Ai}(y)/{\rm Ai}(0)$ outside at dimensionless distance $y$ from an end. The squared norm is $Z=r+2g_0^2$, by integration of $(yf^2-f'^2)'=f^2$. The endpoint probability density is consequently $1/(\ell Z)$. A fixed local insertion samples a decreasing residue even at exact equality. Its absolute matching coefficient is separate.
+
+| $r$ | Pure string $e$ | $\ell$ times endpoint density at $g_0$ | First excited energy at $g_0$ in units of $E_s$ |
+|---:|---:|---:|---:|
+| 0 | 1.01879 | 0.94081 | 2.33811 |
+| 2 | 0.41591 | 0.32649 | 0.95007 |
+| 4 | 0.21307 | 0.19751 | 0.37719 |
+| 8 | 0.08512 | 0.11034 | 0.11975 |
+
+Run `python3 numerics/adjoint_line.py` from the root with NumPy and SciPy. A separate grid Hamiltonian at two spacings checks the matching and the endpoint density. At length zero both contacts act. The fixed-source calculation leaves recoil, the spin projection and the physical origin of the contact open. It advances a control model only. The Wilson transition above remains unmeasured.
