@@ -13,12 +13,12 @@ Construct a gauge-invariant correlator that tests a scalar–fermion partner rel
 
 ## Current research choices
 
-Proposed on 12 December 2026. Two calculations are ready to start independently. The [possible calendar](OUTPUTS_PLAN.md#possible-calendar-after-2000) and [duality strategy](LONG_MARCH.md#a-common-test-for-the-next-duality-calculations) explain the historical sequence. The following order is a recommendation for the next visits, subject to what the calculations show.
+Proposed on 12 December 2026. The first two calculations below have now reached their initial targets. The [possible calendar](OUTPUTS_PLAN.md#possible-calendar-after-2000) and [duality strategy](LONG_MARCH.md#a-common-test-for-the-next-duality-calculations) explain the historical sequence. The following order is a recommendation for the next visits, subject to what the calculations show.
 
-### Start with the geometric gluon and the boundary strain
+### The geometric gluon and the boundary strain
 
 1. **Contemporary calculation · [issue 8](https://github.com/arivero/qcdstring/issues/8).** Extend [ConnesKK 113](https://github.com/arivero/conneskk/blob/c8a68bec882ecdc988aaaaf540e3e2b444853b29/results/113_reflected_photon_and_winding.md) to the colour generators with the same zero-link wall action. Derive the spin-connection vertex. With $\mathrm{tr}_3(T_A T_B)=\delta_{AB}/2$ the mean squared Killing lengths per generator and for the photon are $R^2/6$ and $4R^2/9$. Their ratio suggests $3/8$ for the coupling-stripped mixed fermion cut between the harmonic and squared-frequency-eight modes. With $e^2/g_3^2=3/8$ the candidate colour-summed radiative ratio is 8. Register the normalization and precision before explicit mode sums. An independent Pauli term would test sensitivity to the action. Match the nonlocal contribution to a static singlet force using [the dispersive method of QCDS-25/S1](outputs/2025-where-the-flux-lives/paper.md#103-a-separated-source-signal-from-the-strange-quark-loop), including the external Casimir and contact subtraction. The partonic ratio alone does not determine the force.
-2. **Next main paper · [issue 9](https://github.com/arivero/qcdstring/issues/9).** The local residues are known. The unknown is whether a single regular outer source reaches both mass groups and couples by the assumed insertion at both charges. Start with the finite-radius boundary problem in the 2000 fivebrane solution. Derive the pullback and its dual before testing the double ratio. A charge-dependent transfer would make the first correction itself the target. No new lattice ensemble is needed for either first calculation.
+2. **2002 main paper · [issue 9](https://github.com/arivero/qcdstring/issues/9).** The local residues are known. The unknown is whether a single regular outer source reaches both mass groups and couples by the assumed insertion at both charges. Start with the finite-radius boundary problem in the 2000 fivebrane solution. Derive the pullback and its dual before testing the double ratio. A charge-dependent transfer would make the first correction itself the target. No new lattice ensemble is needed for either first calculation.
 
 **First decision for issue 8.** Isolate the fermion contribution with one harmonic and one excited leg. In a convention with the coupling removed from $\rho^A_{08}$, the candidate subtracted potential at separation $r>0$ is
 $$
@@ -30,6 +30,8 @@ Determine whether the non-Abelian vertex gives this term after fixing the low Co
 **Result of issue 8.** [P44](ideas/geometric-gluon.md) derives the mixed term, including its response to a second connection. The next comparison would match the ultraviolet source and any independent dipole coupling in a specified gauge theory. The calculation does not determine confinement at large distance.
 
 **First decision for issue 9.** The [contemporary tensor calculation](ideas/wrapped-fivebrane-spectrum.md#matching-the-bulk-polarization) puts the degree-two tensor edge at $3/b$, above both $\sqrt2/b$ and $\sqrt6/b$ in the unmodified throat. This suggests trying the regular boundary problem now. A gap alone does not ensure a nonzero value at the cap. Derive the even radial equations and test whether a common set of boundary data has a nonzero projection at both frequencies. Reproduce the needed spectral estimate within the historical calculation if used there.
+
+**Result of issue 9.** [QCDS-02/1](outputs/2002-boundary-strain/paper.md) derives a finite boundary measurement, including a signed preparation suppressing one peak. The next main slot is 2004. Use the joined-brane current as a second way to fix a detector, checking the normalization of the pion pole. For the later fermion calculation, compare the charge-dependent shifts of both fast groups before extrapolating the disk ratio.
 
 ### Establish the allowed sectors before estimating rates
 
