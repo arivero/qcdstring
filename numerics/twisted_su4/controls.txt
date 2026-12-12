@@ -1,0 +1,10 @@
+L=6 T=24 seed=17129 beta=10.788000
+twist eater P 0.9999999983  Q 0.0000000000
+max entry abs(U Udag - 1) 4.79e-07   max abs(det U - 1) 4.98e-07
+after 64 heat baths P 0.5651432067  host 0.5651432072  after overrelaxation 0.5651432074  abs dP 6.44e-10
+centre i times first max residual 5.09e-07  minus second 9.54e-07  host exterior square 7.98e-07
+stout dims 3 stages 8 dt 0.108000  max link difference 3.17e-07  max line difference 2.62e-06  abs dQ 0
+stout dims 4 stages 18 dt 0.108000  max link difference 3.94e-07  max line difference 3.81e-06  abs dQ 2.08e-08
+continuum Q=+1  exact clover 0.9974640976  measured 0.9974639851  copy 0.9974640276  smoothed copy 0.9974638162  plaquette difference 1.33e-09
+continuum Q=-1  exact clover -0.9974640976  measured -0.9974639851  copy -0.9974640212  smoothed copy -0.9974638203  plaquette difference 1.33e-09
+PASS

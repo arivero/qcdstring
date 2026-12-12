@@ -329,4 +329,5 @@ int main(int argc,char **argv){
         }
         if(lno%100==0){fflush(stdout);fprintf(stderr,"%d %d s p0 %.6f\n",lno,int(time(0)-start),p[0]);}
     }
+    return 0;
 }
