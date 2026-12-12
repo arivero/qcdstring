@@ -231,6 +231,45 @@ The imaginary-angle gap requires the two orientation logs near zero. Reweight by
 
 For the original three-spacing primary fit the two separate margins $L(C_2-3D_2+4V_1)$ and $L(C_1-C_2/2-4D_1+2D_2)$ extrapolate to $-0.95(1.17)$ and $-0.004(385)$. The second is $-0.612(111)$ in the two-leg l6 treatment yet $+0.327(283)$ on long6 with the same prescription. A claim of failure from the former alone would ignore the time control. The odd constraint uses an oriented observable which is invisible in a real projection of the insertion before measuring its charge correlation.
 
+## A test at two imaginary angles
+
+The contrast in the longer box suggests separating the two smallest odd charges from all larger ones. This can be done without a second derivative. Here we give a [new registration, P48](https://github.com/arivero/qcdstring/commit/6e1b3e5), made after examining the zero-angle cumulants and before reweighting at finite angle. Assume the same branches continue to $\theta=i\eta$ and the corresponding exponential moments converge. Write $h=\eta/4$ and define
+$$
+ U(\eta)=\frac{E_1(i\eta)-E_{-1}(i\eta)}{i},\qquad
+ F(h)=\frac{D_2(i\eta)\cosh h+U(\eta)\sinh h}{\cosh(2h)} .
+$$
+For an odd jump put $z=r\sin(\pi r/2)$. The contribution to $D_2$ is $2a_r\cosh(zh)$ and that to $U$ is $2a_r\sinh(zh)$. Even jumps disappear from both. Consequently
+$$
+ F(h)=2\sum_{r\ {\rm odd}}a_r\frac{\cosh((z+1)h)}{\cosh(2h)} .
+$$
+Since $|z+1|$ can only be $2,6,10,\ldots$, each term is nondecreasing for $h>0$. Its logarithmic derivative is $b\tanh(bh)-2\tanh(2h)$ with $b=|z+1|$. Equality at any two distinct positive arguments requires every occupied odd index to have $|r|=1$ or $3$. In the alternative tower the zero branch instead gives
+$$
+ F(h)/D_2(0)=f+(1-f)\cosh h/\cosh(2h),
+$$
+strictly decreasing for $0\le f<1$ and a positive gap. Thus the sign of $\Delta=L[F(1/4)-F(1/8)]$ makes a comparison with no zero-angle input. A zero value is shared by the two-charge model and the tower at $f=1$. At small angle $2[F(h)-D_2(0)]/h^2$ tends to $C_2-3D_2+4V_1$.
+
+We tested the formula by tilting a four-site translation matrix and projecting onto the four characters. With $LD_1=0.84,LD_2=1.12$, the fractions $(0.85,0.15)$ of odd jumps at absolute indices $(1,3)$ give zero change. Fractions $(0.75,0.20,0.05)$ at $(1,3,5)$ keep the first oriented moment fixed and give $+0.046531$. The half-fraction tower gives $-0.034973$. All three agree with the registration to $10^{-10}$. In the first mixture $U$ passes through zero at $\eta=2.981993$ as predicted. This is a property of that example.
+
+The matrix also illustrates a control for thermal propagation. With one state per centre sector, $y=t/L-T/(2L)$, $d=LD_2(i\eta)$ and $u=LU$, the second correlator is $A\cosh(dy)+B\cos(uy)$. The two terms come from the pairs $0,2$ and $1,-1$ in the trace. Given $u$, form
+$$
+ H(y)=G_2(y+\delta)+G_2(y-\delta)-2\cos(u\delta)G_2(y).
+$$
+The second term cancels, leaving $2A[\cosh(d\delta)-\cos(u\delta)]\cosh(dy)$. The sum of the adjacent $H$ values divided by $2H(y)$ gives $\cosh(d\delta)$ when the denominator is resolved. This recovers the gap in all six matrix checks. It requires the correct frequency, sufficient precision in the differences and control of higher levels.
+
+### Feasibility on the existing streams
+
+For each $\eta=1/2,1$ impose reflection by averaging each term with its reflected partner. The numerator becomes the mean of $\cosh(\eta q)\,\mathrm{Re}\,G_k-i\sinh(\eta q)\,\mathrm{Im}\,G_k$. Its normalization is independent of separation. Use $LU=-2\,\mathrm{slope}\,\arg\langle G_1\rangle_\eta$ and the negative log slope of the second correlator, with the phase chosen continuously. Recompute the entire difference at both angles in each block deletion. The following entries are finite-window slopes with no thermal correction. The last column gives the weight diagnostic $(\sum w)^2/(N\sum w^2)$ for $w=\cosh(q)$ at $\eta=1$ and $N$ observations. It ignores autocorrelation and cannot detect an unsampled sector.
+
+| ID | Primary $\Delta$ | Later $\Delta$ | Weight fraction |
+|---|---:|---:|---:|
+| l6 | $0.0155\pm0.0104$ | $0.0406\pm0.0161$ | 0.547 |
+| l8 | $-0.0014\pm0.0130$ | $0.0130\pm0.0252$ | 0.652 |
+| l10 | $-0.0144\pm0.0180$ | $0.0198\pm0.0330$ | 0.912 |
+| long6 | $-0.0262\pm0.0142$ | $-0.0522\pm0.0248$ | 0.384 |
+| rep10 | $0.3524\pm0.2153$ | $0.0541\pm0.1989$ | 0.135 |
+
+The coarse sign changes with time extent. A single block contributes 35.5% of the weight at $\eta=1$ in the fine replication. The same charge histories entered the earlier cumulants. These data do not select a mechanism. Independent ensembles at both physical imaginary angles would test the sign directly. [Matrix and reweighting program](../numerics/twisted_su4/angles.py) · [Results](../numerics/twisted_su4/data/angles.txt) · [Joint covariance](../numerics/twisted_su4/data/angles.json)
+
 ## Disposition and next experiment
 
 **The common-box measurement is reached at finite cutoff. The continuum test of the mechanism remains blocked by topology sampling and the long-time limit.** The primary P43 combination does not resolve a negative sign. It also cannot establish that the dynamics is a sum of independent jumps. The sharpest follow-up is the nonzero oriented contrast in the long coarse box. If the measured positive contrast persists as a ground-state observable after refinement, either some odd jumps have larger topological charge than the shortest representative or the simple independent translation model is inadequate. A useful next run would measure both terms of that contrast on the 8 and 10 meshes with $T/L\ge10$ and with a method that transports charge between sectors. A possible implementation exchanges configurations with a replica containing a local weakened seam and measures only the intact twisted action. One must verify detailed balance for the centre sheet, actual sector round trips, and agreement under deletion of long starts. Long separation fits should include transitions from thermally occupied sectors. Simply adding more origins to a frozen history cannot fix its charge distribution.

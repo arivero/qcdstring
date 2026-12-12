@@ -13,6 +13,7 @@ python3 summary.py > data/summary.txt
 python3 trace_check.py > data/trace.txt
 python3 scale.py > data/scale.txt
 python3 histories.py > data/histories.txt
+python3 angles.py > data/angles.txt
 python3 figure.py
 python3 ../../outputs/build_article.py ../../ideas/su4-measurement.md
 ~~~
@@ -24,6 +25,8 @@ Each of l6, l8, l10, long6 and repeat10 in data/ has a compressed NumPy file wit
 The stage files gaps.json, first.json and all.json preserve the granularity of the held-out comparison. The five-observable vectors in the last file are ordered as $LD_1,LD_2,LC_1,LV_1,LC_2$. Each **cov** is a delete-block covariance in the same order. Errors are absolute single standard errors. The key **main** uses 100 observations per block, **large** uses 200 or 250 and **small** uses 50. **less** uses the first spatial smoothing, **complex** fits both oriented logarithms without imposing the reflection identities. **rawmid** uses the earlier integer charge, and **rawq1** through **rawq3** use unrounded charges divided by their slopes against the final integer. The diagnostics in **periodic** and **constant** are conditional thermal estimates. **step** holds adjacent estimates by starting separation. The extra files ending in **-time.npz** give full cross-time covariances. Each entry of **labels** names a start and end separation in lattice units and indexes a block of five consecutive components in **central**, **error**, **bias** and the two axes of **cov**. Some large covariance matrices have more components than independent blocks. They must not be inverted without controlling their rank.
 
 In summary.txt **P43** is $L(C_1-4D_1+3D_2/2)$ and **short** is $L(D_2-2V_1)$. The entries **odd**, **even** are $L(C_2-3D_2+4V_1)$ and $L(C_1-C_2/2-4D_1+2D_2)$, and **tower_cap** is $L(C_1-D_1)$. The label **tower** in the stage JSON is the difference from an algebraic extension of the tower equation. Test its physical domain before interpreting it. The five-component **bias** entry is the ordinary jackknife bias estimate, separate from the reported central value. The scale inputs and the choice of common physical times are in the analysis.
+
+The two-angle check in angles.py reads the same measured series. In angles.json the seven entries are $LD_2,LU,LF$ at $\eta=0.5$, the same three at $\eta=1$, then their $LF$ difference (second minus first). Each pair under **weights** gives the nominal effective fraction for the reflection-averaged weights and the largest fraction of total weight in one block. The two data columns come from reweighting the same observations. The independent physical test of [P48](../../PREDICTIONS.md#p48--a-two-angle-test-of-the-carrier-of-odd-electric-flux) is pending.
 
 ## Generating new ensembles
 
