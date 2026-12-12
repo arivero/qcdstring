@@ -1,0 +1,24 @@
+From D200 to N200 (masses and widths in MeV)
+10638.94 -> 10635.625, 90.365; open signs 1; adjacent True; change 0.011
+10695.05 -> 10695.242, 57.300; open signs 1; adjacent True; change 0.002
+10793.46 -> 10757.716, 152.059; open signs 2; adjacent True; change 0.174
+10893.44 -> 10893.689, 6.398; open signs 2; adjacent True; change 0.006
+From N200 to N203 (masses and widths in MeV)
+10635.62 -> 10626.815, 79.740; open signs 1; adjacent False; change 0.010
+10695.24 -> 10691.848, 76.648; open signs 1; adjacent False; change 0.003
+10757.72 -> 10719.416, 96.793; open signs 2; adjacent True; change 0.007
+10893.69 -> 10871.636, 2.049; open signs 2; adjacent True; change 0.006
+From N203 to N200 (masses and widths in MeV)
+10719.42 -> 10757.716, 152.059; open signs 2; adjacent True; change 0.174
+10871.64 -> 10893.689, 6.398; open signs 2; adjacent True; change 0.006
+11093.96 -> 11126.565, 19.089; open signs 2; adjacent True; change 0.011
+Squared overlaps of the ground states, identity transport, 17a to 21a
+D200 base, +, - 0.34021604 0.51685765 0.18396737
+N200 base, +, - 0.32820888 0.48250553 0.19092941
+N203 base, +, - 0.32665686 0.46364711 0.20336279
+Extrapolated row, varying the positive rotation. n, threshold scale, peak rad
+1200 0.94744569 0.74412211
+2400 0.94593983 0.7429394
+4800 0.94556345 0.74264379
+scale, opening sign, E minus T (MeV), width (MeV) 0.9355634470892015 0 -0.08272685325927398 2.8891222556562786e-11
+scale, opening sign, E minus T (MeV), width (MeV) 0.9555634470892015 1 0.08051572762468595 0.007253315537015313
