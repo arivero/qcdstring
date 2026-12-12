@@ -1,0 +1,15 @@
+electric Weyl dimensions L,R 10 10
+ I4 -v**2 + 2*x1**2 + 3*x1*x2 + 3*x1*x3 + 2*x2**2 + 3*x2*x3 + 2*x3**2
+ fibre kernels L and conjugate R 2 2 marked charge -2
+ independent and collinear ranks 2 1
+magnetic Weyl dimensions L,R 51 63
+ I4 t**2/2 - 7*v**2 - 11*x1**2 - 12*x1*x2 - 12*x1*x3 - 11*x2**2 - 12*x2*x3 - 11*x3**2 + y1**2/2 + y2**2/2
+ fibre kernels L and conjugate R 14 14 marked charge -14
+ independent and collinear ranks 14 7
+ control: replacing normal spinors by singlets leaves -(y1^2+y2^2)/2
+ marked system, w=0: defect charge 66
+ neutral system, w=-8: unit roots and oppositely oriented roots 98 35
+ phase 63*alpha - 98*theta_e + 5*theta_m = 63*u + 5*v_m
+neutral literal smallest |h| found (h,n,w,3Q,X,Y) (8, 3, -8, 1, -5, 98)
+neutral Y zero smallest |h| found (h,n,w,3Q,X,Y) (-40, -64, 40, -152, -24, 0)
+neutral X zero smallest |h| found (h,n,w,3Q,X,Y) (8, 8, -8, 16, 0, 48)

@@ -2,6 +2,8 @@
 
 **Date of founding: 6 November 1974.**
 
+**Compensating a fractional colour transition, 12 December 2026.** A combined colour and central twist can carry $1/3$ unit of colour charge in the locked model. The least closed history without tensor sources at the specified centre and spatial determinant has 128 times the absolute colour charge and a nonzero baryon selection. With a matched weak bundle we construct a matter-neutral transfer using external tensor surfaces. [Derivation](ideas/locked-fractional-transition.md) · [PDF](ideas/locked-fractional-transition.pdf) · [Chiral spectra](numerics/locked_transition.txt) · [Probe response](numerics/locked_response.txt)
+
 **The geometric gluon, 12 December 2026.** The reflected Weyl field gives a mixed fermion threshold with coupling-stripped strength $3/8$ of the geometric photon per colour generator. Its Wilson potential has an $e^{-Mr}/r^4$ tail. Two sources with the same long-wavelength charge can have different coefficients. [Calculation](ideas/geometric-gluon.md) · [PDF](ideas/geometric-gluon.pdf) · [Numerical test](numerics/geometric_gluon.py)
 
 **The projected D4 string, 12 December 2026.** A magnetic twist ties the electric label to both the winding number and the chosen vacuum. The gap inherits the ordinary tension on a wide branch. Near $\theta=\pi$ one orientation can change carrier. The added bulk phase illustrates the distinction between an attractive response and a two-phonon resonance. [Calculation](ideas/d4-twisted-flux.md) · [PDF](ideas/d4-twisted-flux.pdf) · [Projection](numerics/d4_twisted.py) · [Phase response](numerics/d4_phase.py)

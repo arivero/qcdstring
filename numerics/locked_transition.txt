@@ -1,0 +1,16 @@
+L 8 h,n,Qc,det winding,centre/2pi 8 3 0.3333333333 2 0.3333333333
+ S3,S1 (g_i^2/8pi^2) 0.3333110232174554 0.2776935038621043
+L 16 h,n,Qc,det winding,centre/2pi 8 3 0.3333333333 2 0.3333333333
+ S3,S1 (g_i^2/8pi^2) 0.33333193891195173 0.27777250998347075
+Richardson S3,S1 [0.33333333 0.27777778]
+N 6 w 0 indices (2, 8, 21, 5, 0, 16) B,L,Nv -24 -24 -66
+N 6 w -8 indices (26, 16, 21, 5, 0, 16) B,L,Nv 0 0 126
+minimum selected singular value (factor-product basis) 0.02848477654691923
+N 8 w 0 indices (2, 8, 21, 5, 0, 16) B,L,Nv -24 -24 -66
+N 8 w -8 indices (26, 16, 21, 5, 0, 16) B,L,Nv 0 0 126
+minimum selected singular value (factor-product basis) 0.015898462772930808
+character 63 5 absolute 1
+character 62 5 absolute 4.459099226e-15
+character 64 5 absolute 4.557765854e-15
+character 63 4 absolute 2.4751021e-16
+character 63 6 absolute 1.741948915e-16

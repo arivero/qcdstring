@@ -1,0 +1,25 @@
+m n w 3Qc, four smallest |m| in search [(-5, -56, 24, -128), (10, 112, -48, 256), (-20, -224, 96, -512), (25, 280, -120, 640)]
+lattice (10, 10, 10, 10) volume 10000 max angle spread 7.2e-15
+reconstructed fluxes [[6, 0, 0, 2, 0, 0], [-2, 0, 0, -6, 0, 0], [-2, 0, 0, -6, 0, 0], [2, 2, 2, -2, -2, -2], [-2, -2, -2, 2, 2, 2]]
+h n w X Y 3Qc deltaB deltaL -40 -56 24 0 0 -128 48 48
+line Pfaffians in Q L u d nu e [[-8, 8, -8, 8, -8, 8], [-8, -56], [-64, 0, 0], [48, -16, -16], [0], [-80]]
+Wilson S_i g_i^2 / (8 pi^2), colour weak central 42.3682410271 23.9684338857 2.8787335646
+lattice (20, 20, 20, 20) volume 160000 max angle spread 1.1e-14
+reconstructed fluxes [[6, 0, 0, 2, 0, 0], [-2, 0, 0, -6, 0, 0], [-2, 0, 0, -6, 0, 0], [2, 2, 2, -2, -2, -2], [-2, -2, -2, 2, 2, 2]]
+h n w X Y 3Qc deltaB deltaL -40 -56 24 0 0 -128 48 48
+line Pfaffians in Q L u d nu e [[-8, 8, -8, 8, -8, 8], [-8, -56], [-64, 0, 0], [48, -16, -16], [0], [-80]]
+Wilson S_i g_i^2 / (8 pi^2), colour weak central 42.6479549855 23.9980261441 2.8882533119
+Richardson S_i g_i^2 / (8 pi^2) 42.6666025827 23.9999989613 2.8888879617
+relative errors 1.5e-06 4.33e-08 3.21e-07
+lattice (20, 10, 10, 10) volume 20000 max angle spread 8.2e-15
+reconstructed fluxes [[3, 0, 0, 1, 0, 0], [-3, 0, 0, -11, 0, 0], [2, 0, 0, 0, 0, 0], [1, 1, 2, -2, -2, -4], [-1, -1, -2, 2, 2, 4]]
+h n w X Y 3Qc deltaB deltaL -40 -56 24 0 0 -128 48 48
+line Pfaffians in Q L u d nu e [[-14, -4, 16, 26, -16, -8], [-18, -46], [-45, 21, -40], [11, 5, 0], [0], [-80]]
+Wilson S_i g_i^2 / (8 pi^2), colour weak central 42.6825056715 23.9763243756 1.6098098451
+lattice (40, 20, 20, 20) volume 320000 max angle spread 1.1e-14
+reconstructed fluxes [[3, 0, 0, 1, 0, 0], [-3, 0, 0, -11, 0, 0], [2, 0, 0, 0, 0, 0], [1, 1, 2, -2, -2, -4], [-1, -1, -2, 2, 2, 4]]
+h n w X Y 3Qc deltaB deltaL -40 -56 24 0 0 -128 48 48
+line Pfaffians in Q L u d nu e [[-14, -4, 16, 26, -16, -8], [-18, -46], [-45, 21, -40], [11, 5, 0], [0], [-80]]
+Wilson S_i g_i^2 / (8 pi^2), colour weak central 42.8238916661 23.9985196040 1.6110297547
+Richardson S_i g_i^2 / (8 pi^2) 42.8333173991 23.9999992859 1.6111110820
+relative errors 3.72e-07 2.98e-08 1.81e-08
