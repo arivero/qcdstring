@@ -312,3 +312,7 @@ QCDS-99/S1 computes the alternative named in QCDS-98/1 §8. At the tip of the co
 ### After the 2000 calculation
 
 The wrapped D5 cap has an exact three-sphere of electric string positions. The spatial quotient can favour a circle. Its two polarization gaps change in opposite directions and a finite fraction of the response remains in the preferred plane. This narrows the attempt to remove internal motion by boundary conditions. A local deformation with isolated minima could evade it. The next comparison asks how several units of the same charge spread over the cycle and what a polarized source sees. [QCDS-00/1](outputs/2000-twisted-electric-string/paper.md)
+
+### 2001 supplement
+
+At one third of the baryon charge a quadrupole strain misses the slow rotation. The leading bosonic brane action sends the signal into two mass groups with residues in the ratio three. Two thirds of the zero-mode inertia come from transporting flux. A charge-conjugation check and a separate change of gauge patch agree. The brane fermion representation, bulk strain transfer and pure-gauge P10 remain open. [QCDS-01/S1](outputs/2001-flux-sphere/paper.md)

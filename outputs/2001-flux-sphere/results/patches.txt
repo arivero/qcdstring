@@ -1,0 +1,5 @@
+k/N=0.166667  max density error 6.661e-16  without relabelling 3.117462
+k/N=0.333333  max density error 1.110e-15  without relabelling 2.967998
+k/N=0.500000  max density error 2.220e-16  without relabelling 2.652620
+k/N=0.666667  max density error 3.331e-16  without relabelling 2.409278
+k/N=0.833333  max density error 3.331e-16  without relabelling 2.670153

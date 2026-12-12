@@ -52,6 +52,7 @@ slots 1976-1984 are in [`LATE_1976-1984.md`](LATE_1976-1984.md).
 | 2000-01 | Klebanov-Strassler, Maldacena-Nunez: confining IIB geometries. Vafa, Atiyah-Maldacena-Vafa: the geometric transition as confinement, on a G2 manifold. | Idea 021. |
 | 2000 | [Maldacena and Núñez](https://arxiv.org/abs/hep-th/0008001) give a confining wrapped-fivebrane solution. | [QCDS-00/1](outputs/2000-twisted-electric-string/paper.md) derives the static minimum and polarized response to spatial twists. |
 | 2001 | Polchinski-Strassler: hard scattering from a warped string. Lucini-Teper: large-N lattice. | Phase 4. |
+| 2001 | [Herzog and Klebanov](https://arxiv.org/abs/hep-th/0111078) obtain charge-dependent tensions from a wrapped brane. | [QCDS-01/S1](outputs/2001-flux-sphere/paper.md) · At one third of the baryon charge a quadrupole strain misses the slow rotation. The leading bosonic brane action sends the signal into two mass groups with residues in the ratio three. |
 | 2002-04 | Luscher-Weisz: the Luscher term confirmed on the lattice in SU(3); boundary terms. | Phase 2 stretch goal. |
 | 2003 | Armoni-Shifman-Veneziano: planar equivalence. Non-Abelian vortices (Hanany-Tong; Auzzi et al). | Ideas 019, 022. |
 | 2004 | Sakai-Sugimoto: chiral symmetry breaking from joined branes. Kruczenski et al: Regge trajectories from rotating strings in confining backgrounds. | Phase 5. |
