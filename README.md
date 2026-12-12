@@ -2,6 +2,8 @@
 
 **Date of founding: 6 November 1974.**
 
+**Dressed-source transfer, 12 December 2026.** On the three-bond chain the physical sources transfer with probability above 0.99997628 at the calculated minimum-gap time under the stated quartic tuning tolerance. Different high-state weights prevent perfect transfer at any time. A four-factor change of the initial preparation suppresses that leading loss. [Calculation](outputs/contemporary-staggered-string-breaking/tunnelling-bound.md) · [PDF](outputs/contemporary-staggered-string-breaking/tunnelling-bound.pdf) · [Certificate](outputs/contemporary-staggered-string-breaking/transfer_certificate.py)
+
 **Contemporary paper, 2 December 2026.** *String breaking by a staggered Dirac sea at every odd separation* derives the resonant coefficient in a full open colour Hamiltonian. It also computes how the centre moves with hopping and how the splitting responds to redistributing the electric energy while the bare string energy is kept fixed. The two-flavour extension derives which singlet levels the Wilson line sees, and tests both the one-bond screened exchange and the three-bond resonance shift in the microscopic colour space. [Manuscript](outputs/contemporary-staggered-string-breaking/paper.md) · [PDF](outputs/contemporary-staggered-string-breaking/paper.pdf)
 
 Working premise of this repository: the relativistic string of the dual

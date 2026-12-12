@@ -1,12 +1,16 @@
-"""Build a historical article with Pandoc and XeLaTeX, resolving local PDF links."""
+"""Build an article directory at its year tag or a companion Markdown file on main."""
 from pathlib import Path
 import subprocess
 import sys
 import tempfile
 
-folder = Path(sys.argv[1]).resolve()
-tag = "y" + folder.name[:4]
-title = (folder/"paper.md").read_text().splitlines()[0].removeprefix("# ")
+target = Path(sys.argv[1]).resolve()
+if target.is_dir():
+    source, tag = target/"paper.md", "y" + target.name[:4]
+else:
+    source, tag = target, "main"
+folder = source.parent
+title = source.read_text().splitlines()[0].removeprefix("# ")
 url = "https://github.com/arivero/qcdstring/blob/" + tag + "/"
 with tempfile.TemporaryDirectory() as work:
     lua = Path(work)/"links.lua"
@@ -24,7 +28,7 @@ function Link(link)
   return link
 end
 """)
-    subprocess.run(["pandoc","paper.md","--from=markdown+tex_math_dollars",
+    subprocess.run(["pandoc",source.name,"--from=markdown+tex_math_dollars",
         "--standalone","--lua-filter="+str(lua),"-V","papersize=a4",
         "-V","geometry:margin=23mm","-V","fontsize=11pt",
         "-V","colorlinks=true","-V","urlcolor=teal","-V","linkcolor=teal",
@@ -42,4 +46,4 @@ end
     for i, line in enumerate(output):
         if 'Overfull' in line or 'Missing character' in line:
             print(*output[i:i+3])
-    (folder/"paper.pdf").write_bytes((Path(work)/"paper.pdf").read_bytes())
+    source.with_suffix(".pdf").write_bytes((Path(work)/"paper.pdf").read_bytes())

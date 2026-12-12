@@ -1,0 +1,40 @@
+Order 8   end 1/50
+Fourth-order diagonal -30423383/1094223360 -12333/243712
+a4 698588371/30638254080
+Quadratic tuning
+static Y, error E 0.015920501761 0.00000000000000000105
+vacuum Y, error E 0.011330903390 0.00000000000000000043
+symmetrized tail / Delta0 0.001404462086
+eps / Delta0 0.001404466113
+F raw difference, eta, leakage probability 0.003436885270 0.003627811144 0.000013161014
+B raw difference, eta, leakage probability 0.000040212074 0.000231137948 0.000000053425
+source overlap 0.000000050751
+state error at T0, probability loss 0.008271209887 0.000068412913
+C_F squared 19217/665856
+L_F/r lower, L_B/r upper 0.167870024727 0.002010603686
+all-time loss / r^2 lower 0.027509347548
+Quartic tuning without mistuning
+static Y, error E 0.015920501769 0.00000000000000000187
+vacuum Y, error E 0.011330903392 0.00000000000000000041
+symmetrized tail / Delta0 0.000000348401
+eps / Delta0 0.000000352416
+F raw difference, eta, leakage probability 0.003436885275 0.003627811149 0.000013161014
+B raw difference, eta, leakage probability 0.000040212074 0.000231137948 0.000000053425
+source overlap 0.000000050751
+state error at T0, probability loss 0.003860056244 0.000014900035
+C_F squared 19217/665856
+L_F/r lower, L_B/r upper 0.167870024446 0.002010603687
+all-time loss / r^2 lower 0.027509347454
+quartic centre at r=1/50 255306988254729457/63829696000000000
+Quartic tuning with |delta b/K| <= r^3 / 10000
+static Y, error E 0.015920501769 0.00000000009538531112
+vacuum Y, error E 0.011330903392 0.00000000006782746623
+symmetrized tail / Delta0 0.000000348401
+eps / Delta0 0.000321489538
+F raw difference, eta, leakage probability 0.003436885275 0.003627811315 0.000013161015
+B raw difference, eta, leakage probability 0.000040212074 0.000231138114 0.000000053425
+source overlap 0.000000050888
+state error at T0, probability loss 0.004868938684 0.000023706564
+C_F squared 19217/665856
+L_F/r lower, L_B/r upper 0.167870016285 0.002010611848
+all-time loss / r^2 lower 0.027509342040
