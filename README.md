@@ -99,6 +99,10 @@ The [possible calendar for 2002–2014](OUTPUTS_PLAN.md#possible-calendar-after-
 * Idea files are numbered and never renumbered. Status lines are one of `open`, `in progress`, `supported`, `refuted`, `superseded by NNN`.
 * Papers are cited by the key in the manifests (e.g. `Wilson1974`).
 
+## Contemporary research credits, 11–12 December 2026
+
+**Astra 6.3** contributed the [finite radial transport calculation](https://github.com/arivero/qcdstring/commit/45e17423844688b68bf7b038860e41edd6d9db0d), [two-channel prediction](https://github.com/arivero/qcdstring/commit/bd43cda17700d9a1f03063692964af7eb3bdeebb), [Goldstino width matrix](https://github.com/arivero/qcdstring/commit/0c6d3e7871d315835a6c9b541b84d74de7078b5e), [soft-breaking test of the massive vortex partners](https://github.com/arivero/qcdstring/commit/1bddf719c065d3c8af22d284c2dee0dff71f8b31) and [twisted electric-flux curvature calculation](https://github.com/arivero/qcdstring/commit/a5c03b1a084a22509536f2d1da4bb7bd7e4f069c). This credit covers the linked changes within the contemporary research programme.
+
 ## Quick start
 
     python3 numerics/regge_fit.py        # universal slope from 1974 hadron data
