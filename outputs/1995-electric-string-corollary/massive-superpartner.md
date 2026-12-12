@@ -51,7 +51,7 @@ The finite-$w$ matrix here is a compression onto the isolated critical cluster. 
 
 ## A residue test for mild SUSY breaking
 
-**12 December 2026.** Keep the same unit string and canonical source smearing as in P33. Vary $w$ in fixed photon units. Let $D=m_{T,+}-m_{T,-}$ be the even scalar separation. The P33 slopes give $D=m_\gamma[w+O(w^2)]$ and $m_{F,\pm}=m_0\pm D/4+O(w^2m_\gamma)$. The largest displacement from the common critical mass in this cluster is $D/2+O(w^2m_\gamma)$. On a microscopic trajectory use the *local* value of $m_\gamma$ at each point. The change in the common scale must be accounted for separately.
+**Astra 6.3 · 12 December 2026.** Keep the same unit string and canonical source smearing as in P33. Vary $w$ in fixed photon units. Let $D=m_{T,+}-m_{T,-}$ be the even scalar separation. The P33 slopes give $D=m_\gamma[w+O(w^2)]$ and $m_{F,\pm}=m_0\pm D/4+O(w^2m_\gamma)$. The largest displacement from the common critical mass in this cluster is $D/2+O(w^2m_\gamma)$. On a microscopic trajectory use the *local* value of $m_\gamma$ at each point. The change in the common scale must be accounted for separately.
 
 For one resolved scalar pole $T$ choose an odd trial map $J$ at zero longitudinal momentum. Normalize the projected image on the two positive massive fermion levels and call its far-pole probability $p$. The conditional squared mismatch is
 $$

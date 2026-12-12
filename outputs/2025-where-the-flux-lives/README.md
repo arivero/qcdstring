@@ -41,7 +41,7 @@ The November 2026 working note derives the finite-cutoff light–strange scalar 
 
 ### Finite transport across the two crossings
 
-**11 December 2026.** A check for [the bottomonium calculation](https://github.com/arivero/qcdstring/issues/4) is available before solving for poles. Use the fixed orthonormal three-channel basis of section 6 and the rank-one change of the string entry. At two separations $a,b$ let $\Delta u$ be the trace change. For strictly interlacing triplets use Eqs. (15) and (17) to obtain the string weights $W_i$. Choose eigenvector phases so that the string amplitudes are positive. Sandwiching $H_b-H_a=\Delta u\,|S\rangle\langle S|$ between the two eigenbases gives the signed matrix
+**Astra 6.3 · 11 December 2026.** A check for [the bottomonium calculation](https://github.com/arivero/qcdstring/issues/4) is available before solving for poles. Use the fixed orthonormal three-channel basis of section 6 and the rank-one change of the string entry. At two separations $a,b$ let $\Delta u$ be the trace change. For strictly interlacing triplets use Eqs. (15) and (17) to obtain the string weights $W_i$. Choose eigenvector phases so that the string amplitudes are positive. Sandwiching $H_b-H_a=\Delta u\,|S\rangle\langle S|$ between the two eigenbases gives the signed matrix
 $$
  O_{ij}(a,b)=\langle i,a|j,b\rangle
   =\frac{\Delta u\sqrt{W_i(a)W_j(b)}}{E_j(b)-E_i(a)} .

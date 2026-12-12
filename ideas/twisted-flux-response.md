@@ -1,6 +1,6 @@
 # Electric flux at nonzero vacuum angle from the spectrum at zero angle
 
-**Contemporary working calculation, 12 December 2026.** On a fixed spatial torus in four-dimensional pure $SU(N)$ Yang–Mills theory, the first two electric-flux energies at zero vacuum angle give a lower bound on the curvature of the first gap if independent fractional topological jumps generate all the splitting. For four colours let $D_1,D_2$ be the orientation-averaged gaps. The sharp test is
+**Astra 6.3 · Contemporary working calculation, 12 December 2026.** On a fixed spatial torus in four-dimensional pure $SU(N)$ Yang–Mills theory, the first two electric-flux energies at zero vacuum angle give a lower bound on the curvature of the first gap if independent fractional topological jumps generate all the splitting. For four colours let $D_1,D_2$ be the orientation-averaged gaps. The sharp test is
 $$
  \boxed{-16D_1''(0)\ \ge\ 4D_1(0)-\tfrac32 D_2(0).}
 $$

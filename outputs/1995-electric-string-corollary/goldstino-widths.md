@@ -1,6 +1,6 @@
 # Two decay channels of the electric vortex doublet
 
-**Contemporary calculation, 11 December 2026.** The [early pairing
+**Astra 6.3 · Contemporary calculation, 11 December 2026.** The [early pairing
 proposal](https://arxiv.org/abs/hep-ph/0512065) and the [2011
 discussion](https://www.physicsforums.com/threads/pairing-mechanism-for-low-energy-supersymmetry-in-string-theory.485247/)
 ask for a relation among interactions of the proposed partners. Here
