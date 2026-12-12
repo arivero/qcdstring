@@ -27,6 +27,8 @@ $$
 $$
 Determine whether the non-Abelian vertex gives this term after fixing the low Coulomb coefficient. Test the threshold coefficient and its radial dependence separately. Even a successful comparison would be a short-distance result requiring a perturbative interval below the confinement length.
 
+**Result of issue 8.** [P44](ideas/geometric-gluon.md) derives the mixed term, including its response to a second connection. The next comparison would match the ultraviolet source and any independent dipole coupling in a specified gauge theory. The calculation does not determine confinement at large distance.
+
 **First decision for issue 9.** The [contemporary tensor calculation](ideas/wrapped-fivebrane-spectrum.md#matching-the-bulk-polarization) puts the degree-two tensor edge at $3/b$, above both $\sqrt2/b$ and $\sqrt6/b$ in the unmodified throat. This suggests trying the regular boundary problem now. A gap alone does not ensure a nonzero value at the cap. Derive the even radial equations and test whether a common set of boundary data has a nonzero projection at both frequencies. Reproduce the needed spectral estimate within the historical calculation if used there.
 
 ### Establish the allowed sectors before estimating rates

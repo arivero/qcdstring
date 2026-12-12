@@ -14,7 +14,7 @@ title = source.read_text().splitlines()[0].removeprefix("# ")
 url = "https://github.com/arivero/qcdstring/blob/" + tag + "/"
 with tempfile.TemporaryDirectory() as work:
     lua = Path(work)/"links.lua"
-    lua.write_text('local base = "'+url+'"\nlocal here = "outputs/'+folder.name+'/";\n'+"""
+    lua.write_text('local base = "'+url+'"\nlocal here = "'+folder.relative_to(Path(__file__).resolve().parents[1]).as_posix()+'/";\n'+"""
 function Link(link)
   local path = link.target
   if not path:match("^%a[%w+.-]*:") and path:sub(1,1) ~= "#" then

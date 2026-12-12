@@ -2,6 +2,8 @@
 
 **Date of founding: 6 November 1974.**
 
+**The geometric gluon, 12 December 2026.** The reflected Weyl field gives a mixed fermion threshold with coupling-stripped strength $3/8$ of the geometric photon per colour generator. Its Wilson potential has an $e^{-Mr}/r^4$ tail. Two sources with the same long-wavelength charge can have different coefficients. [Calculation](ideas/geometric-gluon.md) · [PDF](ideas/geometric-gluon.pdf) · [Numerical test](numerics/geometric_gluon.py)
+
 **Twisted electric flux, 12 December 2026.** The first two winding gaps bound the vacuum-angle curvature if independent fractional jumps generate all the splitting. For pure four-colour Yang–Mills this gives a same-box test without fitting a jump rate. A second transfer model retains the zero-angle energies and changes the curvature. [Working calculation](ideas/twisted-flux-response.md) · [PDF](ideas/twisted-flux-response.pdf) · [Inverse test](numerics/twisted_flux_response.py) · [P43](PREDICTIONS.md#p43--vacuum-angle-curvature-from-two-electric-flux-energies)
 
 **Bottomonium, 12 December 2026.** A coupled calculation with separate light and strange channels carries three lattice ensembles through the open thresholds. The N200 pole near the measured 10753 mass is much too broad for a simple identification. A change of radial mixing preserving every static level can move a bound state across threshold. [Pole analysis](outputs/2025-where-the-flux-lives/bottomonium.md) · [PDF](outputs/2025-where-the-flux-lives/bottomonium.pdf) · [All poles and source fractions](outputs/2025-where-the-flux-lives/results/bo-poles.csv)
