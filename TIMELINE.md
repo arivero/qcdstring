@@ -68,6 +68,18 @@ slots 1976-1984 are in [`LATE_1976-1984.md`](LATE_1976-1984.md).
 | 2019, 2024 | Bulava et al. resolve distinct light and strange breaking scales, then extend the analysis to three quark-mass ensembles. Giliberti et al. study holographic screening along an internal quiver coordinate in 2024. | [2019 QCD](https://arxiv.org/abs/1902.04006) · [2024 QCD](https://arxiv.org/abs/2403.00754) · [2024 holography](https://arxiv.org/abs/2409.04539) |
 | 2025 (supplement) | Where does the QCD string live before it breaks? | [QCDS-25/S1](outputs/2025-where-the-flux-lives/paper.md) reanalyses measured four-dimensional QCD energies and a midpoint profile. Its revised Section 9 performs the displaced-source experiment in a two-row SU(3) strip. Edition y2025-v3 derives the first polar colour insertion, its two-flavour zero and three-flavour short-distance signal, then evaluates a separate scalar mass probe on the measured QCD spectrum. |
 
+## Dates for the proposed papers
+
+The [calendar](OUTPUTS_PLAN.md#possible-calendar-after-2000) is provisional. The dates here identify inputs for the corresponding calculation. A later source may inform a retrospective comparison.
+
+| Proposed slot | Earliest material needed for the planned comparison |
+|---|---|
+| 2002 | [Flux stabilization, 2000](https://arxiv.org/abs/hep-th/0003037) and the [August 2002 version of the charge-tension calculation](https://arxiv.org/abs/hep-th/0111078v4). Derive the boundary response from the background equations available then. The 2003 supplement lies ahead. |
+| 2004 | The [joined-brane preprint](https://arxiv.org/abs/hep-th/0412141v1) appeared on 14 December. Place the flavour calculation after that date. Keep the modern ConnesKK wall comparison separate. |
+| 2006 | Combine [fixed-angle scattering, 2001](https://arxiv.org/abs/hep-th/0109174) and the [2006 Regge calculation](https://arxiv.org/abs/hep-th/0603115v1) in one specified background. |
+| 2008 | Use the [one-loop calculation on the deformed conifold](https://arxiv.org/abs/0809.4119) as a comparison after its release. Derive the fermion operator on the wrapped fivebrane independently. |
+| 2010–2014 | Start from the [2010 four-dimensional closed tubes](https://arxiv.org/abs/1007.4720). Choose a polarization test in 2012 before the [2013 scattering analysis](https://arxiv.org/abs/1301.2325) becomes available for the 2014 comparison. |
+
 ## Reading of the timeline
 
 The hadronic string dies in 1977 for lack of three things: a way to live

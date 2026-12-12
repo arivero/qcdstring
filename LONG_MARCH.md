@@ -320,3 +320,30 @@ At one third of the baryon charge a quadrupole strain misses the slow rotation. 
 ### 2003 supplement
 
 Changing the central gauge coupling separates the singlet and flavour radii of a magnetic vortex at fixed classical inertia. A spatial flavour twist gives a tunnelling line whose energy can be smaller than the recoil of the string. The squared radii in fixed traceless-vector units have slopes $-10,-2$ at equal couplings. At scaled twist four the axial and transverse gaps are 0.06254 and 3.12080 in units of $1/(KL)$. On the principal twist interval the spatially resolved unit-vector action has minimum $2K|\theta|$ between poles. A collapsed core and the fully interacting gauge-theory test remain open. [QCDS-03/S1](outputs/2003-flavour-vortex/paper.md)
+
+## A common test for the next duality calculations
+
+Proposed on 12 December 2026. Can two descriptions predict the response of the **same normalized source** on the same flux sector? The [possible calendar](OUTPUTS_PLAN.md#possible-calendar-after-2000) sets out the historical sequence. The [present-day calculations](RESEARCH_PLAN.md#current-research-choices) can use later results and the companion ConnesKK models. Their inputs enter a historical paper only through a derivation available in its year.
+
+### From the local strain to a boundary experiment
+
+[QCDS-01/S1, equations (23)–(31)](outputs/2001-flux-sphere/paper.md#8-which-massive-modes-are-visible) computes the local bosonic response of an oriented D3 carrying $k$ units of electric flux. The next step is to propagate a common quadrupole source from a finite outer radius to two different charges. Take $12\mid N$, the same wrapped-fivebrane background, length $L=12b$ and spin lift, and $k=N/3,N/4$. Denote the measured residues grouped at $b^2m^2=\mu$ by $W_\mu(k)$. If the pullback of the linear source gives $W_\mu(k)=A_k |Z_\mu|^2 R_\mu(k)$ with nonzero $Z_\mu$ independent of charge and a common normalization $A_k$ for both frequencies, then
+$$
+ \frac{W_2(N/3)/W_6(N/3)}{W_2(N/4)/W_6(N/4)}
+ =\frac{9\cot^2(\pi/3)}{9\cot^2(\pi/4)}=\frac13 .
+$$
+A frequency-dependent transmission factor cancels. Extra operators on the brane can spoil this factorization. The missing slow quadrupole at one third charge supplies a separate check.
+
+Start with an even transverse-traceless metric perturbation, for example $h_{11}=-h_{22}$ at zero ordinary spatial momentum. Solve for regular propagation at both frequencies and derive all induced insertions. Compare the electric description at fixed displacement and the S-dual magnetic one at fixed integral flux. In the [group-manifold boundary theory](https://arxiv.org/abs/hep-th/0003037) compare the harmonic zeros and the transitions to open modes separately. The [August 2002 tension comparison](https://arxiv.org/pdf/hep-th/0111078v4#page=7) motivates this test. It leaves the dynamical residues, strong coupling in the dual frame and the embedding of that boundary theory open. If the ultraviolet dictionary stalls, a successful finite-radius experiment would still determine which source couples. [Issue 9](https://github.com/arivero/qcdstring/issues/9)
+
+### From flavour to the observed spectrum
+
+Follow the same current through three further tests. First, identify which endpoint charges and pion pole a joined flavour brane produces. Compare that current with a heterotic worldsheet current or an interval wall using its chirality, anomaly and normalization. A matching charge table leaves the current residue to be calculated. [Idea 020](ideas/020-two-walls-two-chiralities.md)
+
+Second, use one confining geometry, one tension and independently fixed external states for the spin-two Regge trajectory and the fixed-angle power law. Calculate whether both limits use a controlled range of the same radial coordinate. [Regge target](ideas/006-the-spin-2-state-is-the-pomeron.md) · [Hard scattering](ideas/007-hard-scattering-from-a-warped-size-coordinate.md)
+
+Third, quantize the wrapped-brane fermions and determine the representation of the fast vacuum before predicting a finite-length polarization spectrum. Compare with the [point-string spin test](outputs/1999-string-at-the-tip/paper.md) in its own background. A surviving internal multiplet should have specified parities and source weights before comparison with lattice levels. For the [odd channel](ideas/013-a-pseudoscalar-on-the-worldsheet.md) the discriminants are the mass in tension units and the antisymmetric two-phonon residue at fixed normalization.
+
+### What would connect the contemporary constructions?
+
+A geometric gauge vertex, a compensated topological transition and a localized mode probe different aspects of the proposed internal space. The reflected Weyl field of [ConnesKK 113](https://github.com/arivero/conneskk/blob/c8a68bec882ecdc988aaaaf540e3e2b444853b29/results/113_reflected_photon_and_winding.md) and the locked Hopf bundle of [ConnesKK 108](https://github.com/arivero/conneskk/blob/c8a68bec882ecdc988aaaaf540e3e2b444853b29/results/108_hopf_global_flux_and_anomaly_domain.md) have distinct actions and matter domains. A joint interpretation needs a map of charges, kinetic coefficients, allowed bundles and screening channels. Keep the pure-gauge magnetic centre twist of [P43](ideas/twisted-flux-response.md) separate from the internal rotations of [P38](outputs/2000-twisted-electric-string/paper.md). Deriving a common normalized observable would justify comparing them.

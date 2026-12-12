@@ -56,6 +56,8 @@ The **2003 supplement**, *The flavour radius and the tunnelling doublet of a non
 
 The **2025 odd-year supplement** follows the QCD string through breaking. Its third edition matches the first nonconstant internal mode to a four-dimensional colour-field insertion. It derives an isospin zero in two-flavour QCD and a nonzero strange-quark contribution to the short-distance potential. A separate scalar probe compares the measured ground and excited levels with the light and strange screening thresholds at 1.08–1.33 fm. The displacement experiment shows what an internal preference would look like when the endpoints move. Its row energies are imposed. The QCD action-density measurements follow the tube in ordinary space. [Article](outputs/2025-where-the-flux-lives/paper.md) · [PDF](outputs/2025-where-the-flux-lives/paper.pdf) · [Data and primary sources](outputs/2025-where-the-flux-lives/SOURCES.md)
 
+The [possible calendar for 2002–2014](OUTPUTS_PLAN.md#possible-calendar-after-2000) begins with two charge sectors of the wrapped flux sphere. The [current research choices](RESEARCH_PLAN.md#current-research-choices) link the parallel calculations and the [duality strategy](LONG_MARCH.md#a-common-test-for-the-next-duality-calculations) identifies the common observables.
+
 ## Layout
 
 | Path | Contents |
