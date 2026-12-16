@@ -31,7 +31,7 @@ python3 code/build.py
 
 ## Present-day editorial cross-reference
 
-A separate comparison attaches an antiquark and a scalar diquark to the same static line. It specifies a charge matrix element, an energy test and a scalar-response test of a possible defect supersymmetry. [Partner test](endpoint-partner-test.md)
+A separate comparison attaches an antiquark and a scalar diquark to the same static line. It specifies a charge matrix element, an energy test and a scalar-response test of a possible defect supersymmetry. [Partner test](endpoint-partner-test.md) · [PDF](endpoint-partner-test.pdf) · [Two spin insertions and the loss of overlap](endpoint-partner-test.md#two-spin-insertions-and-magnetic-dressing-at-fixed-length)
 
 The two-colour Wilson test reconstructs the flavour-singlet screened pair that can mix with a bare string from two diagonal correlators. Direct light-fermion contractions with distinguishable static lines test the identity at equal and unequal masses. [P34 working note](two-colour-screened-pair.md) · [PDF](two-colour-screened-pair.pdf)
 
