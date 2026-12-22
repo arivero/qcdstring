@@ -33,6 +33,8 @@ python3 code/build.py
 
 A separate comparison attaches an antiquark and a scalar diquark to the same static line. It specifies a charge matrix element, an energy test and a scalar-response test of a possible defect supersymmetry. [Partner test](endpoint-partner-test.md) · [PDF](endpoint-partner-test.pdf) · [Two spin insertions and the loss of overlap](endpoint-partner-test.md#two-spin-insertions-and-magnetic-dressing-at-fixed-length)
 
+A note on the strange partners of a tensor meson bounds what one endpoint current can select. At most two thirds of the strength goes into the two proposed pairs, for any number of radial copies, and exactly one half for two copies of the strange pair. Elementary and unreviewed. [Strange endpoint](strange-endpoint.md) · [PDF](strange-endpoint.pdf) · [Checks](code/strange_endpoint.py)
+
 The two-colour Wilson test reconstructs the flavour-singlet screened pair that can mix with a bare string from two diagonal correlators. Direct light-fermion contractions with distinguishable static lines test the identity at equal and unequal masses. [P34 working note](two-colour-screened-pair.md) · [PDF](two-colour-screened-pair.pdf)
 
 A separate three-colour calculation derives the leading splitting between a static string and two screened hadrons for every fixed odd separation on a finite staggered-fermion chain. The physical Wilson-line spectral weights and the source-free gap are computed in their respective Hilbert spaces. [P35 working note](staggered-string-mixing.md) · [PDF](staggered-string-mixing.pdf)
