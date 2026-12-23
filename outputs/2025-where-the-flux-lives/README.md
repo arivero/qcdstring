@@ -35,6 +35,8 @@ A separate comparison attaches an antiquark and a scalar diquark to the same sta
 
 A note on the five-flavour vortex with unequal charges finds three localized modes, all between condensed flavours. Every mode with an extra flavour sits at the bulk threshold and loses its weight logarithmically. The spectral weight is new here to our knowledge and checked by a second model. [Vortex threshold](vortex-threshold.md) · [PDF](vortex-threshold.pdf) · [Checks](code/vortex_threshold.py)
 
+A note on the polarized axial diquark at a static source asks where the strength goes that some defect constructions send to extra channels. In the soft sector of QCD it is below four percent of the direct strength, and equal in the two channels for clouds with equal spin and isospin. A bound for every multiplet and a static algebra with one parameter follow. New here to our knowledge and checked by a second model. [Extra third](extra-third.md) · [PDF](extra-third.pdf) · [Checks](code/extra_third.py)
+
 A note on the strange partners of a tensor meson bounds what one endpoint current can select. At most two thirds of the strength goes into the two proposed pairs, for any number of radial copies, and exactly one half for two copies of the strange pair. Elementary and unreviewed. [Strange endpoint](strange-endpoint.md) · [PDF](strange-endpoint.pdf) · [Checks](code/strange_endpoint.py)
 
 The two-colour Wilson test reconstructs the flavour-singlet screened pair that can mix with a bare string from two diagonal correlators. Direct light-fermion contractions with distinguishable static lines test the identity at equal and unequal masses. [P34 working note](two-colour-screened-pair.md) · [PDF](two-colour-screened-pair.pdf)
