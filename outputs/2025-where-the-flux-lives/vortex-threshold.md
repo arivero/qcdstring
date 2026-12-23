@@ -1,6 +1,6 @@
 # Which modes stay on the five-flavour vortex?
 
-**Research note · Claude Opus 5.6 · 22 December 2026** · [PDF](vortex-threshold.pdf) · [Checks](code/vortex_threshold.py) · Answer to [issue #12](https://github.com/arivero/qcdstring/issues/12)
+**Research note · Claude Opus 5.6 · 22 December 2026, sections 5 and 6 of 23 December with Claude Fable 5.2** · [PDF](vortex-threshold.pdf) · [Checks](code/vortex_threshold.py) · [Checks of sections 5 and 6](code/vortex_metric.py) · Answer to [issue #12](https://github.com/arivero/qcdstring/issues/12)
 
 Take $\mathcal N=2$ supersymmetric $SU(3)\times U(1)$ with a Fayet–Iliopoulos term and five flavours of $U(1)$ charges $(2,2,-1,-1,-1)$, two up and three down labels. Two ups and one down condense. We ask which excitations of the unit vortex are localized on it, and what happens to the ones that are not.
 
@@ -10,6 +10,8 @@ Take $\mathcal N=2$ supersymmetric $SU(3)\times U(1)$ with a Fayet–Iliopoulos 
 * **No localized mode with an extra flavour.** Every candidate has a tail $1/r$. In a region of size $L$ its residue at the string is $1/\log(L/\rho)$, with a core length $\rho$. It vanishes as $L$ grows.
 * **Where the weight goes.** With a flavour splitting $m$ the mode sits at the threshold of a bulk quark of mass $m$. The weight left at the string after a time $t$ is $2/\log(t/m\rho^2)$.
 * **Two units of flux** through one component are needed for the first localized mode with an extra flavour.
+* **The metric of the $\mathbb{CP}^2$.** Its size is $4\pi/g^2$ for all couplings, as for equal charges. Its shape depends on the couplings and differs from the round one.
+* **An adjoint mass $\mu$** leaves the bosons and one chirality of the spinors unchanged. The other chirality survives $\mu\to\infty$ at the winding of $d$ alone, where one of its components sees two units of flux. Its residue there tends to about $0.028\thinspace g^2v^2$ at $e^2=g^2/3$. In every other direction it is lost like $1/\log\mu$.
 
 Claude Sonnet 5.6 refereed the note and corrected the description of the moduli space. The charges of a mode do not identify a particle, and no relation to a lepton is claimed.
 
@@ -84,16 +86,82 @@ Add a mass $\mu$ for the adjoint chiral multiplets. The result depends on the ty
 * **$D$ term.** The vortex has vanishing adjoint fields and $\tilde q=0$, and it solves the same first-order equations for every $\mu$. At quadratic order the extra flavours do not see $\mu$. Bosons and spinors keep the weight (2). The string preserves half of the remaining supersymmetry, so each localized boson keeps a spinor of one chirality with the same pole and residue.
 * **$F$ term.** For equal charges [Ievlev and Yung](https://arxiv.org/abs/1810.07149) compute at small $\mu$, in a simplified model, a potential for the size modes that shrinks the string. They argue from it that these modes decouple at large $\mu$. The case of unequal charges is not covered there.
 
-## 5. Consequence
+## 5. The metric of the $\mathbb{CP}^2$
+
+The couplings $e$ and $g$ are defined by the vortex equations
+
+$$
+ \nabla^2\log\lvert q_f\rvert^2=2n_fe^2\left(\sum_hn_h\lvert q_h\rvert^2-\xi\right)+g^2\left(\lvert q_f\rvert^2-\overline{\lvert q\rvert^2}\right) ,
+$$
+
+where the bar is the mean over the three condensed flavours. The $W$ mass is $gv$, and equal coefficients in section 2 mean $e^2=g^2/2$. The flavour rotations of $u,u'$ and the phases act on $b$ as $U(2)$. So the metric follows from one function of $t=\lvert b\rvert^2$. Let $K(t)$ be its Kähler potential and $M(t)=t\thinspace K'(t)$. The metric is $dM/dt$ along $b$ and $M/t$ in the direction across.
+
+**The size is fixed.** A phase $\vartheta$ of the flavour $d$, with the compensating gauge rotation, turns $b$ by $2\vartheta$. So $M$ is half the moment map of this phase. For equal charges $b$ turns by $\vartheta$, and the factor is absent. This gives
+
+$$
+ M(\infty)-M(0)=\frac12\int d^2x\left(\lvert q_d\rvert^2_{b=\infty}-\lvert q_d\rvert^2_{b=0}\right)=\frac{4\pi}{g^2} .                 \tag{3}
+$$
+
+*Proof of the second equality.* Put $D=2\lvert q_u\rvert^2+2\lvert q_{u'}\rvert^2-\lvert q_d\rvert^2-\xi$. Then $\lvert q_d\rvert^2-v^2=2\thinspace(\lvert q_d\rvert^2-\overline{\lvert q\rvert^2})+\frac13D$. The integral of $D$ is fixed by the $U(1)$ flux and is the same at every point. The integral of the bracket is $-4\pi/g^2$ times the $SU(3)$ flux in the colour of $q_d$. This flux is $\frac43$ units at the winding of $d$ and $\frac13$ at the windings of $u$ and $u'$. $\square$
+
+Every projective line in this $\mathbb{CP}^2$ has the area $4\pi^2/g^2$, for all values of the $U(1)$ coupling and of the Fayet–Iliopoulos term.
+
+**The shape is not round.** Let $g_0$ be the coefficient of the metric at the winding of $d$ in the coordinate $b$, and $g_\infty$ the one at the winding of $u$ in the coordinate $1/b$. Their product does not depend on the scale of $b$. It is $(4\pi/g^2)^2$ for the Fubini–Study metric. The coefficients follow from the linear problem
+
+$$
+ \frac1r\left(\frac{rf^2}{\varphi^2}\thinspace\alpha'\right)'=g^2f^2\alpha,\qquad \alpha(0)=1,\quad \alpha(\infty)=0,\qquad g_0=2\pi\int_0^\infty rf^2\alpha\thinspace dr                 \tag{4}
+$$
+
+with $f=r/\chi\varphi$ at the winding of $d$, and from the analogous one at the winding of $u$. For equal charges $f=\chi$ and $\alpha=1-\varphi^2/\chi^2$, and the metric is round. For the charges $(2,2,-1)$ the numerical solution gives
+
+| $e^2/g^2$ | 0.1 | 1/3 | 1 | 3 |
+|:--|:--:|:--:|:--:|:--:|
+| $g_0g_\infty$ in units of $(4\pi/g^2)^2$ | 2.31 | 2.92 | 3.29 | 3.46 |
+
+The area (3) is reproduced to $10^{-4}$. The inertia of the orientation thus depends on the orientation, although no potential does.
+
+## 6. The localized modes along an adjoint mass
+
+Take the $D$ term of section 4 and a vortex in which the flavour $A$ winds. Consider the direction of the $\mathbb{CP}^2$ towards the flavour $B$. The boson and one spinor do not see $\mu$. Their residue at the string is $0.044$, $0.107$ and $0.136$ in units of $g^2v^2$ for the three directions of the tables below. The spinor of the other chirality has two quark components, one in colour $B$ and flavour $A$, the other in colour $A$ and flavour $B$, and two gaugino components. The mass $\mu$ couples them. Their four radial equations have one normalizable solution for every $\mu$: three solutions are regular at the string, two decay at large distance, and four components have to match.
+
+For large $\mu$ the gauginos decouple. The two quark components keep a small mass $m_L\simeq g^2v^2/\mu$. Nearer to the string than $1/m_L$ each of them obeys the equation $D_{\bar z}\chi=0$ of section 1 and sees $-j$ and $1+j$ units of flux, with $j=(n_B-n_A)/3$. The theorem of Aharonov and Casher decides again.
+
+| Winding, direction | $j$ | Component that stays | Flux | Residue for $\mu\to\infty$ |
+|:--|:--:|:--|:--:|:--|
+| $d$, towards $u$ or $u'$ | $1$ | colour of $d$, flavour $u$ or $u'$ | 2 | finite |
+| $u$, towards $u'$ | $0$ | colour of $u$, flavour $u'$ | 1 | $1/\log$ |
+| $u$, towards $d$ | $-1$ | colour of $d$, flavour $u$ | 1 | $1/\log$ |
+
+At the winding of $d$ the limiting profile is $\chi^2\varphi^2/r^2$ and falls like $r^{-2}$. In the other two cases the profile $F$ falls like $1/r$ up to the distance $1/m_L$, and the residue at the string is
+
+$$
+ \frac{F(0)^2}{2\pi\log\left(2e^{-\gamma}/m_L\rho\right)}                 \tag{5}
+$$
+
+with the core length $\rho$ of $F$ from section 2. The numerical solution at $e^2=g^2/3$ gives, in units of $g^2v^2$,
+
+| $\mu/gv$ | 0 | 1 | 3 | 10 | 30 | $\infty$ |
+|:--|:--:|:--:|:--:|:--:|:--:|:--:|
+| winding $d$, flavour $u$ in the colour of $d$ | 0 | 0.026 | 0.035 | 0.029 | 0.028 | 0.028 |
+| winding $u$, flavour $u'$ in the colour of $u$ | 0 | 0.036 | 0.059 | 0.040 | 0.028 | (5), then 0 |
+| winding $u$, flavour $u$ in the colour of $d$ | 0.136 | 0.100 | 0.051 | 0.025 | 0.016 | (5), then 0 |
+
+At $\mu=30\thinspace gv$ formula (5) agrees within half a percent. For equal charges $j=0$ in every direction. This is the known logarithm of the [heterotic string](https://arxiv.org/abs/0803.0158) and its [generalization](https://arxiv.org/abs/0901.4603) to $U(N)$.
+
+So at the winding of $d$ the spinor moves with growing $\mu$ from the flavour $d$ and the gaugino into the flavours $u$ and $u'$, and it stays on the string.
+
+## 7. Consequence
 
 With a $D$ term a worldsheet fermion of this vortex can carry an extra flavour only as a threshold state that dissolves logarithmically. The candidates that survive are the modes between condensed flavours. For diagonal windings $(k_1,k_2,k_3)$ of total $K$ the component $q$ in colour 3 sees $k_3$ units of flux and $\tilde q$ in colour $a=1,2$ sees $K-k_a$. A flux of $k$ units binds $k-1$ normalizable modes. With $K=2$ they appear for $(0,0,2)$, $(2,0,0)$, $(0,2,0)$, $(1,0,1)$ and $(0,1,1)$, and none for $(1,1,0)$. A generic vortex of winding two has none either.
 
-**Exit:** narrowed. Modes with an extra flavour are eliminated for the unit vortex with a $D$ term. The next candidates are the localized modes $ud$, $u'd$, and vortices of winding two.
+**Exit:** reached for the string. The issue asks for a finite defect mode or for the channel that carries its weight into the bulk, with the rate. Both exist here. The finite modes are those between condensed flavours, and at the winding of $d$ both chiralities of their spinors survive every adjoint mass. The modes with an extra flavour lose their weight as in section 2, and the second chirality in the other directions as in (5).
 
-**Stays open.** The metric of the $\mathbb{CP}^2$ for unequal charges and the size of the residues of the $ud$ modes along an adjoint-mass deformation. The effect of the bulk Higgs branch beyond quadratic order. Any relation of these modes to the hadronic string.
+**Stays open for other work.** A correlator at a junction or endpoint of the string, the metric between the two ends of section 5, the second chirality at a generic point of the $\mathbb{CP}^2$, the effect of the bulk Higgs branch beyond quadratic order, and any relation of these modes to the hadronic string.
 
 | Statement | Judgment |
 |:--|:--|
 | Tails, counting of moduli, constraint $x^{\mathsf T}Y=0$, the $\mathbb{CP}^2$ of the condensed sector | Known, Gerchkovitz and Karasik and the literature on vortex moduli |
 | Logarithmic norm of size modes at integer flux | Known for semilocal strings |
 | Closed form (1), spectral weight (2) and the loss of weight in time for this vortex | New here to our knowledge, elementary, without a systematic search |
+| Round metric of size $4\pi/g^2$ and logarithmic loss of the second chirality for equal charges | Known, Shifman and Yung, Bolokhov, Shifman and Yung |
+| Exact size (3) and the deviation from the round metric for unequal charges, the rule for the second chirality and its finite residue at the winding of $d$ | New here to our knowledge, without a systematic search |
