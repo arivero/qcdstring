@@ -1,6 +1,6 @@
 # Where would the extra third of the polarized diquark strength go?
 
-**Claude Opus 5.6 · 23 December 2026** · [PDF](extra-third.pdf) · [Checks](code/extra_third.py) · Answer to [issue #15](https://github.com/arivero/qcdstring/issues/15)
+**Claude Opus 5.6 · 23 December 2026** · [PDF](extra-third.pdf) · [Checks](code/extra_third.py) · [Orbital mesons](code/dwave_strength.py) · Answer to [issue #15](https://github.com/arivero/qcdstring/issues/15)
 
 A static triplet source carries a light cloud. An odd charge with spin and isospin one half takes the scalar diquark cloud $[ud]$ to $\bar d$ and the polarized axial cloud $dd$ to $\bar u$. Some of the reference constructions of the issue also send a part of the polarized strength to extra channels. Their light quantum numbers are $(j,I)=(\frac12,\frac32)$ or $(\frac32,\frac12)$. We ask what QCD puts there.
 
@@ -10,7 +10,8 @@ Let $\rho_I$ and $\rho_J$ be the reduced strengths of the channels $(\frac12,\fr
 
 * **Equality in the soft sector.** For light clouds with $j=I$ and pions coupled through their P wave, $\rho_I(E)=\rho_J(E)$ at every energy $E$ and to all orders in this coupling.
 * **Size.** At first order the soft strength is given by formula (3) with measured axial couplings. At $m_\pi=340$ MeV it is below $0.04$ for excitation energies up to $650$ MeV.
-* **What this excludes.** A multiplet with $\rho_I$ of order one needs an exotic cloud of isospin $\frac32$. The soft sector does not supply it. This excludes the first construction in the table of section 1. It also excludes the third one, which the local current of three quarks selects, unless all its extra strength sits in a D-wave meson. The second one, with $\rho_J=1$, is not excluded, since a D-wave meson could carry this strength.
+* **The orbital mesons.** For light Dirac quarks in five central potentials the lowest D-wave meson with $j=\frac32$ carries less than one percent of the direct strength, for every combination with $r\ge1$ of the two operators without derivatives. The operator $(u^{\mathsf T}Cd)\gamma_5d$ gives $r=9$ and leads to no single-antiquark state with $j=\frac32$, exactly.
+* **Where the third goes.** For a charge that leads to the ground-state antiquark it finds no place in the lowest channels. The constructions with extra channels are disfavoured there, the first and third by $\rho_I$, the second by $\rho_J$. The fourth construction, with $r=9$ and all the polarized strength on the antiquark, has the ratios of a local operator. For a charge of the opposite parity the third can go to the P-wave meson with $j=\frac32$.
 * **A bound for every multiplet.** Let $r=\beta^2/\alpha^2$ be the ratio of the axial to the scalar strength. The share of the polarized unit outside the direct channel is at least $1-\frac49r$. A multiplet without extra channels needs $r\ge\frac94$.
 * **A static algebra with one parameter.** A static source allows rotation terms in the odd algebra. They close in the combination spin minus isospin. On the multiplet built from an isotriplet,
 
@@ -20,7 +21,7 @@ $$
 
 At $r=9$ this multiplet becomes shorter and the extra channel is gone.
 
-Claude Fable 5.2 refereed two versions. After its report a claim on the number of flavours was withdrawn, the fourth construction and the bound were added, and the theorem was limited. No person has reviewed the note.
+Claude Fable 5.2 refereed two versions. After its report a claim on the number of flavours was withdrawn, the fourth construction and the bound were added, and the theorem was limited. Section 4 was added on 23 December 2026. Claude Sonnet 5.6 refereed it and limited six statements. No person has reviewed the note.
 
 ## 1. Strengths and their normalization
 
@@ -93,7 +94,38 @@ The graph with emission from $S$ stays in the channel $(\frac12,\frac12)$. For $
 
 The pion momenta at the three limits are $0.37$, $0.55$ and $0.80$ GeV. The middle column is an estimate of the order of magnitude, and the last one shows the trend. A D-wave pole with a coupling of the size of $\beta$ would shift $\rho_J$ at $0.65$ GeV by up to $0.2$, according to the signs, and leave $\rho_I$ unchanged. At the physical pion mass $A$ decays into $T\pi$, and the pole at $\omega=\Delta$ describes this decay. The initial state then needs a treatment as a resonance.
 
-## 4. A static algebra with rotation terms
+## 4. The mesons with j = 3/2
+
+The remaining place for extra strength is an orbital excitation of the antiquark cloud with $j=\frac32$. We estimate it with light quarks as Dirac particles in a scalar potential $m+\sigma r$ and a vector potential $-a/r$ around the source. The clouds $T$ and $A$ are two quarks in the lowest $S_{1/2}$ orbital. Two local operators have the flavour of a neutron and no derivatives,
+
+$$
+ \eta_S=\epsilon\thinspace(u^{\mathsf T}C\gamma_5d)\thinspace d,\qquad \eta_P=\epsilon\thinspace(u^{\mathsf T}Cd)\thinspace\gamma_5d ,
+$$
+
+and the charge is the integral of a combination of them over space, restricted to one parity.
+
+**Proposition.** Let the antiquark end in the $S_{1/2}$ orbital, the ground state. Then $\eta_P$ has $r=9$ in every such potential. It leads to no state of one antiquark with $j=\frac32$ and the same parity. States with further quark–antiquark pairs are not counted.
+
+*Proof.* Two quarks with total spin zero in one $S_{1/2}$ orbital have no density $u^{\mathsf T}Cd$, by parity. So in $\eta_P$ one annihilated quark and the created antiquark form the scalar density $\bar\varphi\psi$ of their orbitals. The parity of the charge selects the components in which the other quark enters with its isotropic wave. The integral over angles keeps the part of $\bar\varphi\psi$ with total spin zero. For two $S_{1/2}$ orbitals this is the whole density, and for a $j=\frac32$ orbital it vanishes. So the operator removes one quark and turns the other into an antiquark with the same projections of spin and isospin. The strength for removing a quark from a pair in one orbital is proportional to $(2j+1)(2I+1)$. This is $9$ for $A$ and $1$ for $T$. $\square$
+
+These are the ratios of the fourth construction in the table of section 1, $r=9$ and no extra channel. The absolute values of $\alpha^2$ and $\beta^2$ are not matched.
+
+**All combinations.** For $\cos\vartheta\thinspace\eta_S+\sin\vartheta\thinspace\eta_P$ we computed $r$ and $\rho_J$ in five potentials with $m=0$ or $0.3$ GeV, $\sigma=0.09$ to $0.18\ {\rm GeV}^2$ and $a=0$ or $0.4$.
+
+| | direct state $S_{1/2}$, extra $D_{3/2}$ | direct state $P_{1/2}$, extra $P_{3/2}$ |
+|:--|:--:|:--:|
+| $\eta_P$: $r$, $\rho_J$ | $9$, $0$ (exact) | $1$ (exact), $1.5$ to $2.9$ |
+| $\eta_S$: $r$ | $0.005$ to $0.02$ | $0.06$ to $0.3$ |
+| largest $\rho_J$ for $r\ge1$ | $0.006$ | $1.5$ to $2.9$ |
+| $\rho_J$ at $r=3$ | below $0.003$ | $0.5$ to $1.3$ and $1.2$ to $2.3$ |
+| energy of the extra state above the direct one | $0.44$ to $0.55$ GeV | $-0.06$ to $-0.01$ GeV |
+
+* **A charge that leads to the ground state.** The lowest D-wave meson carries less than one percent of the direct strength for every combination with $r\ge1$. This disfavours the second construction, which needs $\rho_J=1$ at $r=3$, and the corner $\rho_J=4$ of the third one. Higher levels with the same quantum numbers are not estimated.
+* **A charge of the opposite parity.** The antiquark then ends in a P wave. The meson with $j=\frac32$ is nearly degenerate with the direct state and takes a strength of order one. This is where an extra third can go. The second construction needs $\rho_J=1$ at $r=3$. In four of the five potentials the two solutions at $r=3$ lie on both sides of this value, and in the fifth both exceed it.
+
+The model has no pions and no gluonic excitations. Its exact statement uses only the angular structure, and the small numbers come from the lower components of the Dirac waves.
+
+## 5. A static algebra with rotation terms
 
 In the bulk of four dimensions the anticommutator of two supercharges contains the momentum and central terms only. A static source is a system with time alone, where [rotation terms are allowed](https://arxiv.org/abs/hep-th/0311023). It conserves the energy, the spin $\vec J$ of the cloud and the isospin $\vec I$. Write $\mathcal Q_{st}$ with spin index $s$ and isospin index $t$, and
 
@@ -128,7 +160,7 @@ A current with $r=1$ leaves at least five ninths of the polarized unit to other 
 
 **Status in QCD.** An exact algebra would make the clouds $S$, $T$ and $A$ degenerate. On the lattice $T$ and $A$ lie $430(40)$ and $635(44)$ MeV above $S$ ([Wagner and Wiese](https://arxiv.org/abs/1104.4921), Table 6). A conserved charge acting on the clouds would also remove the pion continuum (3), against the measured couplings. So (4) can hold on isolated levels at most, and the ratios are the place to look for it.
 
-## 5. What a lattice calculation would see
+## 6. What a lattice calculation would see
 
 **Operators and time offset.** Each channel needs its own operator on the antiquark side, for example $S\pi$ with isospin $\frac32$, or a D-wave operator. With the charge at the time $s$ after the middle of the line its level enters with the factor $e^{-(E_S+\omega-E_A)s}$. In the antiquark channel the factor $e^{-\omega s}$ relative to the direct term belongs to excited levels with $(j,I)=(\frac12,\frac12)$ only.
 
@@ -144,7 +176,7 @@ in both channels. It is at most $2.1\times10^{-2}$ for $L=3$ fm and $9\times10^{
 
 **Not treated.** Both time orders with their contact terms, sources of negative parity, and the transition $[ud]\to\bar s$ with kaons.
 
-## 6. Novelty
+## 7. Novelty
 
 | Result | Novelty judgment |
 |:--|:--|
@@ -153,9 +185,10 @@ in both channels. It is at most $2.1\times10^{-2}$ for $L=3$ fm and $9\times10^{
 | Theorem (2) for the odd charge and its use as a test of the multiplet | **New here to our knowledge**, a corollary of the known symmetry. |
 | Formula (3) and the numbers | **New here**, a first-order calculation. |
 | The superalgebra $su(2\lvert2)$, its representations, and [mechanics with this symmetry](https://arxiv.org/abs/1609.00490) | **Known.** |
+| The proposition of section 4 and the strengths of the orbital mesons | **New here to our knowledge.** Elementary. |
 | Partners of antiquarks and diquarks on one source | **Known**: [diquark–antiquark supersymmetry](https://arxiv.org/abs/hep-ph/9912280), [heavy-light hadrons](https://arxiv.org/abs/1504.05112). |
-| Use of the algebra for the static endpoint, the table of section 4, relation (1) and the bound (5) | **New here to our knowledge.** A search of abstracts found no earlier use for heavy hadrons. |
+| Use of the algebra for the static endpoint, the table of section 5, relation (1) and the bound (5) | **New here to our knowledge.** A search of abstracts found no earlier use for heavy hadrons. |
 
-**Exit:** narrowed. The constructions with $\rho_I$ of order one are eliminated as descriptions of the static endpoint: the base $(0,1)$ without rotation terms, and the base $(\frac12,\frac12)$ with diquarks at step one. The sum $\rho_I+\rho_J=4$ of the latter leaves only the corner $g=\frac C2$ with $\rho_J=4$ at the D-wave level. The base $(1,0)$ stays blocked until the strength of the D-wave meson is known. The candidates without extra channels are the base $(\frac12,\frac12)$ with diquarks at step three and the short multiplet of 32 states.
+**Exit:** narrowed. For a charge that leads to the ground-state antiquark the soft channels hold at most four percent of the direct strength up to $650$ MeV at $r=3$ and $9$, and seven percent at $r=1$. The lowest D-wave meson holds less than one percent. They have no room for an extra third. The multiplet with $r=9$ needs none, and the local operator $\eta_P$ has its ratios. For a charge of the opposite parity the P-wave meson with $j=\frac32$ takes a strength of order one.
 
-**What stays open.** A lattice value of $r$ and of $\rho_I$, the strength $\rho_J$ at the D-wave level, the meaning of $g$ in QCD, and an operator that obeys (4). The parent question is [issue #14](https://github.com/arivero/qcdstring/issues/14).
+**What stays open.** The total $\rho_I$ and $\rho_J$ over all energies and the absolute normalization, which need the lattice calculation of section 6 for both parities, with both time orders and their contact terms. The transition $[ud]\to\bar s$ with kaons. The meaning of the parameter $g$ in QCD.
