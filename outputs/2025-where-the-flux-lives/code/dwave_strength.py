@@ -1,11 +1,18 @@
 """Mesons with j=3/2 reached from the axial dd cloud by local three-quark operators. Checks of extra-third.md, section 4.
 
-Run: python3 code/dwave_strength.py      (NumPy and SciPy, ten seconds)
+Run: python3 code/dwave_strength.py      (NumPy and SciPy, ten seconds, the potentials run in parallel)
 
 Quarks and antiquark are Dirac particles in a scalar potential m + sigma r and a vector potential -a/r around the static source.
-psi = (f(r) Omega_kappa, i g(r) Omega_-kappa).  Operators eta_S = (u^T C gamma5 d) d and eta_P = (u^T C d) gamma5 d, integrated over
-space.  r is the ratio of axial to scalar strength, rho_J the strength of j=3/2 relative to the direct antiquark state.
+psi = (f(r) Omega_kappa, i g(r) Omega_-kappa).  Operators eta_S = (u^T C gamma5 d) d, eta_P = (u^T C d) gamma5 d and
+eta_0 = (u^T C gamma0 gamma5 d) gamma0 d, integrated over space.  eta_V = 4 eta_0 + eta_S - eta_P has the structure of a supercurrent.
+r is the ratio of axial to scalar strength, rho_J the strength of j=3/2 relative to the direct antiquark state.
+The last part takes the pair dd of negative parity and spin one, with one quark in P1/2, to the antiquark in P1/2 and P3/2.
 """
+
+import os
+
+os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
+from multiprocessing import Pool
 
 import numpy as np
 from scipy.special import spherical_jn, sph_harm_y
@@ -13,6 +20,9 @@ from scipy.special import spherical_jn, sph_harm_y
 one, sigma = np.eye(2), [np.array([[0, 1], [1, 0]], complex), np.array([[0, -1j], [1j, 0]]), np.diag([1., -1]).astype(complex)]
 gamma = [np.kron(np.diag([1, -1]), one).astype(complex)] + [np.kron(np.array([[0, 1], [-1, 0]]), s) for s in sigma]
 gamma5, charge = 1j * gamma[0] @ gamma[1] @ gamma[2] @ gamma[3], 1j * gamma[2] @ gamma[0]
+OPERATORS = ((charge @ gamma5, np.eye(4)), (charge, gamma5), (charge @ gamma[0] @ gamma5, gamma[0]))     # eta_S, eta_P, eta_0
+SUPERCURRENT = np.array([1, -1, 4])                                                                      # eta_V
+POTENTIALS = ((0., .18, .18, 0.), (.3, .18, .18, 0.), (0., .09, .18, 0.), (0., .18, .18, .4), (.3, .12, .18, .4))   # m, sigma, sigma', a
 
 
 def omega(l, j, m, theta, phi):
@@ -93,7 +103,7 @@ def bound(kappa, m, tension, a, radius=14., n=700):
     return E[0], r, weight * r ** 2, f / norm, g / norm
 
 
-# 2. amplitudes of both operators from the clouds A (dd, J=1, M=-1) and T ([ud], J=0) into an antiquark state
+# 2. amplitudes of the three operators from the clouds A (dd, J=1, M=-1) and T ([ud], J=0) into an antiquark state
 node, w_theta = np.polynomial.legendre.leggauss(8)
 azimuth = np.arange(12) * 2 * np.pi / 12
 theta, phi = np.meshgrid(np.arccos(node), azimuth, indexing="ij")
@@ -114,7 +124,7 @@ def amplitudes(quark, state, kappa, weight):
     for m in np.arange(-(abs(kappa) - .5), abs(kappa)):
         v = np.einsum("ab,...b->...a", 1j * gamma[2], orbital(kappa, m, *state).conj())   # negative-energy solution
         A[m], T[m] = [], []
-        for M, N in ((charge @ gamma5, np.eye(4)), (charge, gamma5)):
+        for M, N in OPERATORS:
             A[m].append(2 * space(pair(v, M, q[-.5]), N, q[-.5]))
             T[m].append(space(pair(q[.5], M, q[-.5]) - pair(q[-.5], M, q[.5]), N, v)
                         + space(pair(q[.5], M, v), N, q[-.5]) - space(pair(q[-.5], M, v), N, q[.5]))
@@ -122,37 +132,77 @@ def amplitudes(quark, state, kappa, weight):
     return A, T
 
 
+def from_negative_parity(quark, excited, state, kappa, weight):
+    """amplitudes of component 3 from the normalized pair dd with quarks in S1/2 and P1/2, both spin down"""
+    s, p = orbital(-1, -.5, *quark), orbital(1, -.5, *excited)
+    v = np.einsum("ab,...b->...a", 1j * gamma[2], orbital(kappa, -.5, *state).conj())
+    space = lambda x, M, N, y: np.einsum("r,tp,rtpa,ab,rtpb,c,rtpc->", weight, w_angle, v, M, x, N[3], y, optimize=True)
+    return np.array([np.sqrt(2) * (space(s, M, N, p) + space(p, M, N, s)) for M, N in OPERATORS])
+
+
+def level_table(potential):
+    m, tq, ta, a = potential
+    _, r, weight, f, g = bound(-1, m, tq, a)
+    _, _, _, fp, gp = bound(1, m, tq, a)
+    level = {}
+    for name, kappa in (("S1/2", -1), ("D3/2", 2), ("P1/2", 1), ("P3/2", -2)):
+        e, _, _, fs, gs = bound(kappa, m, ta, a)
+        level[name] = (e, *amplitudes((f, g), (fs, gs), kappa, weight))
+        if name in ("P1/2", "P3/2"):
+            level["negative parity to " + name] = from_negative_parity((f, g), (fp, gp), (fs, gs), kappa, weight)
+        if name == "S1/2":                                                       # the closed form of eta_V
+            closed = weight @ ((f ** 2 - g ** 2) * fs + 2 / 3 * f * g * gs)
+    return level, closed
+
+
+def largest(table, c):
+    """reduced amplitude of the three operators, component c of the charge, made real"""
+    x = max((x[:, c] for x in table.values()), key=np.linalg.norm)
+    x = x * np.exp(-1j * np.angle(x[abs(x).argmax()]))
+    assert abs(x.imag).max() < 1e-12
+    return x.real
+
+
 if __name__ == "__main__":
     print("free Dirac waves solved for kappa = -1 and 2: signs of the lower components fixed")
-    largest = lambda table, c: max((x[:, c] for x in table.values()), key=np.linalg.norm)
+    assert all(np.allclose(M, -M.T) for M, _ in OPERATORS)                         # pairs [ud], antisymmetric in flavour
+    with Pool(len(POTENTIALS)) as pool:
+        tables = pool.map(level_table, POTENTIALS)
     mix = np.linspace(0, np.pi, 40001)
-    combine = lambda x: np.cos(mix) * x[0] + np.sin(mix) * x[1]
+    combine = lambda x: np.cos(mix) * x[0] + np.sin(mix) * x[1]                    # the two Lorentz spinors
+    square = lambda x, c=SUPERCURRENT: (x @ c) ** 2
     print("m, sigma(quark), sigma(antiquark), a | energies S1/2 D3/2 P1/2 P3/2")
-    worst = 0
-    for m, tq, ta, a in ((0., .18, .18, 0.), (.3, .18, .18, 0.), (0., .09, .18, 0.), (0., .18, .18, .4), (.3, .12, .18, .4)):
-        _, r, weight, f, g = bound(-1, m, tq, a)
-        level = {}
-        for name, kappa in (("S1/2", -1), ("D3/2", 2), ("P1/2", 1), ("P3/2", -2)):
-            e, _, _, fs, gs = bound(kappa, m, ta, a)
-            level[name] = (e, *amplitudes((f, g), (fs, gs), kappa, weight))
-        print((m, tq, ta, a), "|", " ".join("%.3f" % level[n][0] for n in level))
+    worst, vector = 0, {"S1/2": [], "P1/2": []}
+    for potential, (level, closed) in zip(POTENTIALS, tables):
+        print(potential, "|", " ".join("%.3f" % level[n][0] for n in ("S1/2", "D3/2", "P1/2", "P3/2")))
         for direct, extra, c in (("S1/2", "D3/2", 3), ("P1/2", "P3/2", 1)):       # component of the charge with definite parity
             axial, scalar, other = largest(level[direct][1], c), largest(level[direct][2], c), largest(level[extra][1], c)
-            ratio = 9 / 4 * abs(combine(axial)) ** 2 / abs(combine(scalar)) ** 2   # Clebsch factors 2/3 of spin and isospin
-            rho = 2 * abs(combine(other)) ** 2 / abs(combine(axial)) ** 2          # factors 1/3 against 2/3
-            r_P, rho_P = 9 / 4 * abs(axial[1] / scalar[1]) ** 2, 2 * abs(other[1] / axial[1]) ** 2
-            r_S = 9 / 4 * abs(axial[0] / scalar[0]) ** 2
+            ratio = 9 / 4 * combine(axial) ** 2 / combine(scalar) ** 2             # Clebsch factors 2/3 of spin and isospin
+            rho = 2 * combine(other) ** 2 / combine(axial) ** 2                    # factors 1/3 against 2/3
+            r_S, r_P = 9 / 4 * axial[:2] ** 2 / scalar[:2] ** 2
+            rho_P, r_V, rho_V = 2 * other[1] ** 2 / axial[1] ** 2, 9 / 4 * square(axial) / square(scalar), 2 * square(other) / square(axial)
             at_three = [round(float(rho[i]), 4) for i in range(40000) if (ratio[i] - 3) * (ratio[i + 1] - 3) < 0]
-            print("   direct state %s: eta_S r = %.3f; eta_P r = %.6f, rho_J = %.3g; largest rho_J for r >= 1: %.4f; rho_J at r = 3: %s"
-                  % (direct, r_S, r_P, rho_P, rho[ratio >= 1].max(), at_three))
+            print("   direct state %s: eta_S r = %.3f; eta_P r = %.6f, rho_J = %.3g; eta_V r = %.6f, rho_J = %.3f" % (direct, r_S, r_P, rho_P, r_V, rho_V))
+            print("      eta_S and eta_P: largest rho_J for r >= 1: %.4f; rho_J at r = 3: %s" % (rho[ratio >= 1].max(), at_three))
+            vector[direct].append((r_V, rho_V))
+            independent = np.linalg.svd(np.array([x / np.linalg.norm(x) for x in (axial, scalar, other)]))[1][-1]
+            assert independent > .01                                               # with three operators r and rho_J are free
             if direct == "S1/2":
                 same, mixed = ratio[10000], ratio[30000]                           # eta_S + eta_P: three equal chiralities; eta_S - eta_P: mixed
                 print("      three quarks of one chirality: r = %.2f, rho_J = %.4f; mixed chirality: r = %.2f, rho_J = %.4f" % (same, rho[10000], mixed, rho[30000]))
                 assert same < 0.7 and mixed > 1.9
                 assert abs(r_P - 9) < 1e-9 and rho_P < 1e-20
+                assert abs(r_V - 1 / 9) < 1e-12 and np.isclose(abs(axial @ SUPERCURRENT), closed / np.sqrt(np.pi))
                 worst = max(worst, rho[ratio >= 1].max())
             else:
                 assert abs(r_P - 1) < 1e-9 and rho_P > 1
-    print("ground-state parity: largest rho_J of the D wave for r >= 1: %.4f" % worst)
+    print("ground-state parity: largest rho_J of the D wave for r >= 1, combinations of eta_S and eta_P: %.4f" % worst)
+    for direct in vector:
+        x = np.array(vector[direct])
+        print("eta_V to %s: r from %.3f to %.3f, rho_J from %.3f to %.3f" % (direct, x[:, 0].min(), x[:, 0].max(), x[:, 1].min(), x[:, 1].max()))
     assert worst < 0.01
+    for name, c in (("eta_P", (0, 1, 0)), ("one chirality", (1, 1, 0)), ("mixed chirality", (1, -1, 0)), ("eta_V", SUPERCURRENT)):
+        x = [2 * abs(t["negative parity to P3/2"] @ c) ** 2 / abs(t["negative parity to P1/2"] @ c) ** 2 for t, _ in tables]
+        print("pair dd of negative parity and spin one, %s: rho_J from %.2f to %.2f" % (name, min(x), max(x)))
+        assert .15 < min(x) and max(x) < .73
     print("all assertions hold")
