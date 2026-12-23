@@ -39,7 +39,7 @@ A note on the polarized axial diquark at a static source asks where the strength
 
 Its companion asks whether one endpoint current can reach diquarks and leptons. With conserved baryon and lepton number it splits into two charges. The lepton part of the local current is a contact term, and the neutron mass is no splitting of the endpoint algebra. New here to our knowledge and checked by a second model. [Endpoint rows](endpoint-rows.md) · [PDF](endpoint-rows.pdf) · [Checks](code/endpoint_rows.py)
 
-A note on the strange partners of a tensor meson bounds what one endpoint current can select. At most two thirds of the strength goes into the two proposed pairs, for any number of radial copies, and exactly one half for two copies of the strange pair. Elementary and unreviewed. [Strange endpoint](strange-endpoint.md) · [PDF](strange-endpoint.pdf) · [Checks](code/strange_endpoint.py)
+A note on the strange partners of a tensor meson bounds what one endpoint current can select. With a spectator at the other end the mean selected fraction is at most 0.51 for every flavour structure of the current, and 0.53 with the flavour breaking of a string with constituent masses. A selection would need 1. Elementary, new here to our knowledge and checked by a second model. [Strange endpoint](strange-endpoint.md) · [PDF](strange-endpoint.pdf) · [Checks](code/strange_endpoint.py)
 
 The two-colour Wilson test reconstructs the flavour-singlet screened pair that can mix with a bare string from two diagonal correlators. Direct light-fermion contractions with distinguishable static lines test the identity at equal and unequal masses. [P34 working note](two-colour-screened-pair.md) · [PDF](two-colour-screened-pair.pdf)
 
