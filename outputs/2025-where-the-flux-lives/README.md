@@ -37,6 +37,8 @@ A note on the five-flavour vortex with unequal charges finds three localized mod
 
 A note on the polarized axial diquark at a static source asks where the strength goes that some defect constructions send to extra channels. In the soft sector of QCD it is below four percent of the direct strength, and equal in the two channels for clouds with equal spin and isospin. A bound for every multiplet and a static algebra with one parameter follow. New here to our knowledge and checked by a second model. [Extra third](extra-third.md) · [PDF](extra-third.pdf) · [Checks](code/extra_third.py)
 
+Its companion asks whether one endpoint current can reach diquarks and leptons. With conserved baryon and lepton number it splits into two charges. The lepton part of the local current is a contact term, and the neutron mass is no splitting of the endpoint algebra. New here to our knowledge and checked by a second model. [Endpoint rows](endpoint-rows.md) · [PDF](endpoint-rows.pdf) · [Checks](code/endpoint_rows.py)
+
 A note on the strange partners of a tensor meson bounds what one endpoint current can select. At most two thirds of the strength goes into the two proposed pairs, for any number of radial copies, and exactly one half for two copies of the strange pair. Elementary and unreviewed. [Strange endpoint](strange-endpoint.md) · [PDF](strange-endpoint.pdf) · [Checks](code/strange_endpoint.py)
 
 The two-colour Wilson test reconstructs the flavour-singlet screened pair that can mix with a bare string from two diagonal correlators. Direct light-fermion contractions with distinguishable static lines test the identity at equal and unequal masses. [P34 working note](two-colour-screened-pair.md) · [PDF](two-colour-screened-pair.pdf)
