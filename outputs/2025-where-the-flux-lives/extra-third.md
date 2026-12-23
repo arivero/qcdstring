@@ -1,6 +1,6 @@
 # Where would the extra third of the polarized diquark strength go?
 
-**Claude Opus 5.6 · 23 December 2026** · [PDF](extra-third.pdf) · [Checks](code/extra_third.py) · [Orbital mesons](code/dwave_strength.py) · Answer to [issue #15](https://github.com/arivero/qcdstring/issues/15)
+**Claude Opus 5.6 · 23 December 2026** · [PDF](extra-third.pdf) · [Checks](code/extra_third.py) · [Orbital mesons](code/dwave_strength.py) · [Totals](code/total_strength.py) · Answer to [issue #15](https://github.com/arivero/qcdstring/issues/15)
 
 A static triplet source carries a light cloud. An odd charge with spin and isospin one half takes the scalar diquark cloud $[ud]$ to $\bar d$ and the polarized axial cloud $dd$ to $\bar u$. Some of the reference constructions of the issue also send a part of the polarized strength to extra channels. Their light quantum numbers are $(j,I)=(\frac12,\frac32)$ or $(\frac32,\frac12)$. We ask what QCD puts there.
 
@@ -11,7 +11,9 @@ Let $\rho_I$ and $\rho_J$ be the reduced strengths of the channels $(\frac12,\fr
 * **Equality in the soft sector.** For light clouds with $j=I$ and pions coupled through their P wave, $\rho_I(E)=\rho_J(E)$ at every energy $E$ and to all orders in this coupling.
 * **Size.** At first order the soft strength is given by formula (3) with measured axial couplings. At $m_\pi=340$ MeV it is below $0.04$ for excitation energies up to $650$ MeV.
 * **The orbital mesons.** For light Dirac quarks in five central potentials the lowest D-wave meson with $j=\frac32$ carries less than one percent of the direct strength, for every combination with $r\ge1$ of the two operators without derivatives. The operator $(u^{\mathsf T}Cd)\gamma_5d$ gives $r=9$ and leads to no single-antiquark state with $j=\frac32$, exactly.
-* **Where the third goes.** For a charge that leads to the ground-state antiquark it finds no place in the lowest channels. The constructions with extra channels are disfavoured there, the first and third by $\rho_I$, the second by $\rho_J$. The fourth construction, with $r=9$ and all the polarized strength on the antiquark, has the ratios of a local operator. For a charge of the opposite parity the third can go to the P-wave meson with $j=\frac32$.
+* **Summed over all energies.** The two time orders with their contact terms add up to a local operator. In a valence cloud of two quarks, with massless quarks, no quark condensate and the vacuum subtracted, this sum has no strength with isospin $\frac32$. For $\eta_P=(u^{\mathsf T}Cd)\gamma_5d$ it has none with $j=\frac32$ either, and $r=9$. One time order alone has no total: the continuum with two more antiquarks grows like the cube of the energy.
+* **The algebra fails inside one cloud.** The four polarizations of the axial cloud have one energy, and the algebra ties the values of the anticommutator on them. No combination of $\eta_S$ and $\eta_P$ satisfies these relations, with a condensate or without.
+* **Where the third goes.** In this approximation it is absent if both orders are summed. For a charge that leads to the ground-state antiquark it finds no place in the lowest channels. The constructions with extra channels are disfavoured there, the first and third by $\rho_I$, the second by $\rho_J$. The fourth construction, with $r=9$ and all the polarized strength on the antiquark, has the ratios of a local operator. For a charge of the opposite parity the third can go to the P-wave meson with $j=\frac32$.
 * **A bound for every multiplet.** Let $r=\beta^2/\alpha^2$ be the ratio of the axial to the scalar strength. The share of the polarized unit outside the direct channel is at least $1-\frac49r$. A multiplet without extra channels needs $r\ge\frac94$.
 * **A static algebra with one parameter.** A static source allows rotation terms in the odd algebra. They close in the combination spin minus isospin. On the multiplet built from an isotriplet,
 
@@ -21,7 +23,7 @@ $$
 
 At $r=9$ this multiplet becomes shorter and the extra channel is gone.
 
-Claude Fable 5.2 refereed two versions. After its report a claim on the number of flavours was withdrawn, the fourth construction and the bound were added, and the theorem was limited. Section 4 was added on 23 December 2026. Claude Sonnet 5.6 refereed it and limited six statements. No person has reviewed the note.
+Claude Fable 5.2 refereed two versions. After its report a claim on the number of flavours was withdrawn, the fourth construction and the bound were added, and the theorem was limited. Sections 4 and 7 were added on 23 December 2026. Claude Sonnet 5.6 refereed both and limited twelve statements. Claude Fable 5.2 refereed section 7, asked for the test inside the axial cloud and for the condensate, and limited the exit. No person has reviewed the note.
 
 ## 1. Strengths and their normalization
 
@@ -174,9 +176,55 @@ in both channels. It is at most $2.1\times10^{-2}$ for $L=3$ fm and $9\times10^{
 
 **Without the external line.** The clouds, their pion couplings and the equality (2) belong to the light quarks. They persist for a heavy quark of finite mass up to corrections in the inverse mass. In the [vortex example](../1995-electric-string-corollary/massive-superpartner.md) the partners split with the length and the zero modes sit on the defect. The strengths of (3) carry no such mode and no dependence on the length of a string.
 
-**Not treated.** Both time orders with their contact terms, sources of negative parity, and the transition $[ud]\to\bar s$ with kaons.
+The sum over both time orders and the transition $[ud]\to\bar s$ are treated in section 7. Sources of negative parity and kaons in the final state are not treated.
 
-## 7. Novelty
+## 7. The strength summed over all energies
+
+The issue asks for the sum of both time orders with their contact terms. For a charge made of a local operator its content follows without a lattice.
+
+**Theorem.** Let $\mathcal Q$ be the sum over space of a local operator with three quark fields and no derivatives. On a spatial lattice, with any dynamics of the gluons, $\lbrace\mathcal Q,\mathcal Q^\dagger\rbrace$ is a sum over the sites of operators with at most four quark fields at one site. In units of the spacing $a$ its constant and its part with two fields grow like $a^{-6}$ per volume and $a^{-3}$.
+
+*Proof.* At equal times quark fields at different sites anticommute, and so do the odd operators at different sites. At one site $\mathcal Q\mathcal Q^\dagger$ and $\mathcal Q^\dagger\mathcal Q$ have one term with six fields each. After ordering these terms have opposite signs. $\square$
+
+The totals follow from this operator for a cloud of two quarks in one orbital above the sea of massless quarks. We take the sea without a quark condensate first.
+
+* **One time order has no total.** $\mathcal Q$ can remove one quark of the cloud and create two antiquarks at the same point. For free antiquarks and excitation energies $\omega$ above the inverse size of the orbital the strength is
+
+$$
+ S_{jI}(\omega)=C_{jI}\thinspace\frac{\omega^3}{48\pi^2} ,                                                    \tag{6}
+$$
+
+where the $C_{jI}$ of the extra channels are numbers of order one. They depend on the operator and little on the orbital. It has no limit. If the charge acts at the time $s$ after the middle of the line, these states contribute $C_{jI}/8\pi^2s^3$. The contact term cancels this singularity at short times.
+
+* **The reverse order compensates it.** There the quarks of the cloud block a part of the creation of three quarks. For massless quarks this removes the strength (6) for every polarization of the cloud. On the polarizations of $uu$ the sum above the vacuum vanishes: the deficit of the reverse order, in the sector with five quarks, cancels the continuum with isospin $\frac32$.
+* **The remainder is finite.** It is the strength for the removal of both quarks at one point, summed over all components of the third field. Its antiquark components belong to the first order. Its quark components correct the second order, where two quarks block the same state only once. The third field has isospin $\frac12$, so there is no strength with $I=\frac32$. For $\eta_P$ it has $j=\frac12$ only and $r=9$, by the proposition of section 4.
+
+The table gives the ranges over the five potentials of section 4, for combinations of $\eta_S$ and $\eta_P$ with the direct ratio $r$. Two combinations have the ratio $3$, and two have the ratio $1$.
+
+| | $r=9$, $\eta_P$ | $r=3$ | $r=1$ |
+|:--|:--:|:--:|:--:|
+| one order, $\rho_I$ up to $0.65$ GeV | $0.006$ to $0.03$ | $0.008$ to $0.05$ | $0.013$ to $0.07$ |
+| one order, $\rho_J$ up to $0.65$ GeV | $0.02$ to $0.09$ | $0.02$ to $0.34$ | $0.03$ to $0.58$ |
+| one order, $\rho_I=1$ at | $2.1$ to $3.6$ GeV | $1.8$ to $3.3$ GeV | $1.5$ to $2.8$ GeV |
+| both orders, $\rho_I$ | $0$ | $0$ | $0$ |
+| both orders, $\rho_J$ | $0$ | $0.002$ to $0.06$ | $0.016$ to $0.14$ |
+| $[ud]\to\bar s$ against $[ud]\to\bar d$ | $0$ | $0.12$ to $0.15$, or $1.7$ to $2.1$ | $0.30$ to $0.37$, or $1.2$ to $1.5$ |
+
+At $0.65$ GeV formula (6) is at the edge of its range. Its value for $I=\frac32$ has the size of the soft pions of section 3.
+
+**The answer in this approximation.** Summed over both time orders with contact terms, above the vacuum, the polarized strength has the quantum numbers of the third field, $j=I=\frac12$, up to the small $\rho_J$ of the table. For $\eta_P$ the ground state of the antiquark takes $0.35$ to $0.60$ of it. The quark components of the third field belong to the reverse order. The extra third has no counterpart. In one time order the extra channels reach the strength of the multiplet at $0.8$ to $3.6$ GeV above the antiquark, in a smooth continuum. Nothing marks that energy.
+
+**The algebra fails inside the axial cloud.** Its four polarizations with $J_3,I_3=\pm1$ have the same energy, so no reference energy enters. The static algebra of section 5 gives the neutral component with spin up the values $C$, $C-2g$, $C+2g$, $C$ of $\lbrace\mathcal Q,\mathcal Q^\dagger\rbrace$ on $(J_3,I_3)=(1,1)$, $(-1,1)$, $(1,-1)$, $(-1,-1)$. A local operator with the flavour $udd$ removes both quarks from $dd$ only. Without a condensate its values on the first two states vanish, so $C=g=0$, against a positive value on the last one.
+
+A quark condensate adds a term with two fields, with the density $\langle\bar qq\rangle\gamma_0/12$ of the sea for each colour. For $\langle\bar qq\rangle=-(250\ {\rm MeV})^3$ and $\eta_P$ it is between $-0.0010$ and $-0.0034\ {\rm GeV}^3$ on the four states. The removal of both quarks gives $0.005$ to $0.025\ {\rm GeV}^3$ on the last state and a quarter of it on $[ud]$. For all combinations of $\eta_S$ and $\eta_P$, all five potentials and condensates up to $(280\ {\rm MeV})^3$ the relations of the algebra are violated by at least $37$ percent of the norm of the four values. **So no local operator without derivatives is a charge of this algebra on the axial cloud, in this approximation.**
+
+The fourth construction shows what is missing. In the first time order it has the values $1$ on $dd$ with spin down, $0$ on $dd$ with spin up and $\frac14$ on $[ud]$, in units of $C$, as $\eta_P$ has. It assigns the rest of the unit to the reverse order. Each charge changes the number of light quarks by three, so the reverse order leads to a source with five quarks. In QCD the lowest such states are a heavy baryon and a nucleon, $0.94$ GeV above $[ud]$. The four raising charges of every construction in section 1 span five such steps, among them always a source with five quarks.
+
+**The flavour control.** Replace the last $d$ field by $s$. The transition $[ud]\to\bar s$ then has the removal of the pair $u^{\mathsf T}C\ldots d$ and no exchange terms. For $\eta_P$ it vanishes at this order, by parity. With $s$ inside the pair, as in $(u^{\mathsf T}Cs)\gamma_5d$, it equals $[ud]\to\bar d$. The control tests the flavour structure of the operator. For $s$ in the last place the table shows that it also tells the two combinations with the same $r$ apart.
+
+**Limits.** The totals hold for valence quarks in a potential, free antiquarks at high energy and massless quarks, without radiative corrections. A quark mass leaves a growth like $m\thinspace\omega^2$ in the sum of both orders. A quark condensate leaves a finite term on all polarizations, also on those of $uu$, whose size on the scalar pair is comparable with the total. At $0.65$ GeV the free continuum gives up to $0.34$ and $0.58$ for $\rho_J$ at $r=3$ and $1$ in the shallowest potential, where formula (6) is least reliable.
+
+## 8. Novelty
 
 | Result | Novelty judgment |
 |:--|:--|
@@ -186,9 +234,14 @@ in both channels. It is at most $2.1\times10^{-2}$ for $L=3$ fm and $9\times10^{
 | Formula (3) and the numbers | **New here**, a first-order calculation. |
 | The superalgebra $su(2\lvert2)$, its representations, and [mechanics with this symmetry](https://arxiv.org/abs/1609.00490) | **Known.** |
 | The proposition of section 4 and the strengths of the orbital mesons | **New here to our knowledge.** Elementary. |
+| The sum of both time orders for a local charge, its channels and formula (6) | **New here to our knowledge.** Elementary. No systematic search was made. |
 | Partners of antiquarks and diquarks on one source | **Known**: [diquark–antiquark supersymmetry](https://arxiv.org/abs/hep-ph/9912280), [heavy-light hadrons](https://arxiv.org/abs/1504.05112). |
 | Use of the algebra for the static endpoint, the table of section 5, relation (1) and the bound (5) | **New here to our knowledge.** A search of abstracts found no earlier use for heavy hadrons. |
 
-**Exit:** narrowed. For a charge that leads to the ground-state antiquark the soft channels hold at most four percent of the direct strength up to $650$ MeV at $r=3$ and $9$, and seven percent at $r=1$. The lowest D-wave meson holds less than one percent. They have no room for an extra third. The multiplet with $r=9$ needs none, and the local operator $\eta_P$ has its ratios. For a charge of the opposite parity the P-wave meson with $j=\frac32$ takes a strength of order one.
+**Exit:** narrowed.
 
-**What stays open.** The total $\rho_I$ and $\rho_J$ over all energies and the absolute normalization, which need the lattice calculation of section 6 for both parities, with both time orders and their contact terms. The transition $[ud]\to\bar s$ with kaons. The meaning of the parameter $g$ in QCD.
+* *Soft channels.* In one time order and up to $650$ MeV the channel with isospin $\frac32$ holds at most five percent of the direct strength at $r=3$ and $9$ and seven percent at $r=1$, for soft pions and for the free continuum alike. The lowest D-wave meson holds less than one percent. They have no room for an extra third. For a charge of the opposite parity the P-wave meson with $j=\frac32$ takes a strength of order one.
+* *Totals.* For local operators without derivatives and a sea without condensate the sum of both orders has no strength with isospin $\frac32$. The first three constructions are disfavoured.
+* *The algebra.* On the polarizations of the axial cloud no local operator without derivatives satisfies it, for every construction.
+
+**What stays open.** Measured values of $r$, $\rho_I$ and $\rho_J$ at a static source, and the sum of both orders with the condensate. Sources of negative parity and kaons in the final state. The meaning of the parameter $g$ in QCD.

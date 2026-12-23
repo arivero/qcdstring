@@ -44,7 +44,6 @@ for kappa, m in ((-1, .5), (2, .5), (2, -1.5)):
     grad = [(free_wave(kappa, m, x + h * e) - free_wave(kappa, m, x - h * e)) / (2 * h) for e in np.eye(3)]
     lhs = -1j * sum(gamma[0] @ gamma[i + 1] @ grad[i] for i in range(3))
     assert np.allclose(lhs, 1.3 * free_wave(kappa, m, x), atol=1e-8)
-print("free Dirac waves solved for kappa = -1 and 2: signs of the lower components fixed")
 
 
 # 1. bound states, all trial energies in parallel
@@ -123,35 +122,37 @@ def amplitudes(quark, state, kappa, weight):
     return A, T
 
 
-largest = lambda table, c: max((x[:, c] for x in table.values()), key=np.linalg.norm)
-mix = np.linspace(0, np.pi, 40001)
-combine = lambda x: np.cos(mix) * x[0] + np.sin(mix) * x[1]
-print("m, sigma(quark), sigma(antiquark), a | energies S1/2 D3/2 P1/2 P3/2")
-worst = 0
-for m, tq, ta, a in ((0., .18, .18, 0.), (.3, .18, .18, 0.), (0., .09, .18, 0.), (0., .18, .18, .4), (.3, .12, .18, .4)):
-    _, r, weight, f, g = bound(-1, m, tq, a)
-    level = {}
-    for name, kappa in (("S1/2", -1), ("D3/2", 2), ("P1/2", 1), ("P3/2", -2)):
-        e, _, _, fs, gs = bound(kappa, m, ta, a)
-        level[name] = (e, *amplitudes((f, g), (fs, gs), kappa, weight))
-    print((m, tq, ta, a), "|", " ".join("%.3f" % level[n][0] for n in level))
-    for direct, extra, c in (("S1/2", "D3/2", 3), ("P1/2", "P3/2", 1)):       # component of the charge with definite parity
-        axial, scalar, other = largest(level[direct][1], c), largest(level[direct][2], c), largest(level[extra][1], c)
-        ratio = 9 / 4 * abs(combine(axial)) ** 2 / abs(combine(scalar)) ** 2   # Clebsch factors 2/3 of spin and isospin
-        rho = 2 * abs(combine(other)) ** 2 / abs(combine(axial)) ** 2          # factors 1/3 against 2/3
-        r_P, rho_P = 9 / 4 * abs(axial[1] / scalar[1]) ** 2, 2 * abs(other[1] / axial[1]) ** 2
-        r_S = 9 / 4 * abs(axial[0] / scalar[0]) ** 2
-        at_three = [round(float(rho[i]), 4) for i in range(40000) if (ratio[i] - 3) * (ratio[i + 1] - 3) < 0]
-        print("   direct state %s: eta_S r = %.3f; eta_P r = %.6f, rho_J = %.3g; largest rho_J for r >= 1: %.4f; rho_J at r = 3: %s"
-              % (direct, r_S, r_P, rho_P, rho[ratio >= 1].max(), at_three))
-        if direct == "S1/2":
-            same, mixed = ratio[10000], ratio[30000]                           # eta_S + eta_P: three equal chiralities; eta_S - eta_P: mixed
-            print("      three quarks of one chirality: r = %.2f, rho_J = %.4f; mixed chirality: r = %.2f, rho_J = %.4f" % (same, rho[10000], mixed, rho[30000]))
-            assert same < 0.7 and mixed > 1.9
-            assert abs(r_P - 9) < 1e-9 and rho_P < 1e-20
-            worst = max(worst, rho[ratio >= 1].max())
-        else:
-            assert abs(r_P - 1) < 1e-9 and rho_P > 1
-print("ground-state parity: largest rho_J of the D wave for r >= 1: %.4f" % worst)
-assert worst < 0.01
-print("all assertions hold")
+if __name__ == "__main__":
+    print("free Dirac waves solved for kappa = -1 and 2: signs of the lower components fixed")
+    largest = lambda table, c: max((x[:, c] for x in table.values()), key=np.linalg.norm)
+    mix = np.linspace(0, np.pi, 40001)
+    combine = lambda x: np.cos(mix) * x[0] + np.sin(mix) * x[1]
+    print("m, sigma(quark), sigma(antiquark), a | energies S1/2 D3/2 P1/2 P3/2")
+    worst = 0
+    for m, tq, ta, a in ((0., .18, .18, 0.), (.3, .18, .18, 0.), (0., .09, .18, 0.), (0., .18, .18, .4), (.3, .12, .18, .4)):
+        _, r, weight, f, g = bound(-1, m, tq, a)
+        level = {}
+        for name, kappa in (("S1/2", -1), ("D3/2", 2), ("P1/2", 1), ("P3/2", -2)):
+            e, _, _, fs, gs = bound(kappa, m, ta, a)
+            level[name] = (e, *amplitudes((f, g), (fs, gs), kappa, weight))
+        print((m, tq, ta, a), "|", " ".join("%.3f" % level[n][0] for n in level))
+        for direct, extra, c in (("S1/2", "D3/2", 3), ("P1/2", "P3/2", 1)):       # component of the charge with definite parity
+            axial, scalar, other = largest(level[direct][1], c), largest(level[direct][2], c), largest(level[extra][1], c)
+            ratio = 9 / 4 * abs(combine(axial)) ** 2 / abs(combine(scalar)) ** 2   # Clebsch factors 2/3 of spin and isospin
+            rho = 2 * abs(combine(other)) ** 2 / abs(combine(axial)) ** 2          # factors 1/3 against 2/3
+            r_P, rho_P = 9 / 4 * abs(axial[1] / scalar[1]) ** 2, 2 * abs(other[1] / axial[1]) ** 2
+            r_S = 9 / 4 * abs(axial[0] / scalar[0]) ** 2
+            at_three = [round(float(rho[i]), 4) for i in range(40000) if (ratio[i] - 3) * (ratio[i + 1] - 3) < 0]
+            print("   direct state %s: eta_S r = %.3f; eta_P r = %.6f, rho_J = %.3g; largest rho_J for r >= 1: %.4f; rho_J at r = 3: %s"
+                  % (direct, r_S, r_P, rho_P, rho[ratio >= 1].max(), at_three))
+            if direct == "S1/2":
+                same, mixed = ratio[10000], ratio[30000]                           # eta_S + eta_P: three equal chiralities; eta_S - eta_P: mixed
+                print("      three quarks of one chirality: r = %.2f, rho_J = %.4f; mixed chirality: r = %.2f, rho_J = %.4f" % (same, rho[10000], mixed, rho[30000]))
+                assert same < 0.7 and mixed > 1.9
+                assert abs(r_P - 9) < 1e-9 and rho_P < 1e-20
+                worst = max(worst, rho[ratio >= 1].max())
+            else:
+                assert abs(r_P - 1) < 1e-9 and rho_P > 1
+    print("ground-state parity: largest rho_J of the D wave for r >= 1: %.4f" % worst)
+    assert worst < 0.01
+    print("all assertions hold")
