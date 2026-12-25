@@ -156,7 +156,7 @@ With a $D$ term a worldsheet fermion of this vortex can carry an extra flavour o
 
 **Exit:** reached for the string. The issue asks for a finite defect mode or for the channel that carries its weight into the bulk, with the rate. Both exist here. The finite modes are those between condensed flavours, and at the winding of $d$ both chiralities of their spinors survive every adjoint mass. The modes with an extra flavour lose their weight as in section 2, and the second chirality in the other directions as in (5).
 
-**Stays open for other work.** A correlator at a junction or endpoint of the string, the metric between the two ends of section 5, the second chirality at a generic point of the $\mathbb{CP}^2$, the effect of the bulk Higgs branch beyond quadratic order, and any relation of these modes to the hadronic string.
+**Stays open for other work.** The other vacuum, in which the three down labels condense. A correlator at a junction or endpoint of the string, the metric between the two ends of section 5, the second chirality at a generic point of the $\mathbb{CP}^2$, the effect of the bulk Higgs branch beyond quadratic order, and any relation of these modes to the hadronic string.
 
 | Statement | Judgment |
 |:--|:--|
