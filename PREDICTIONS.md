@@ -558,3 +558,19 @@ With the same tensor in each time order this predicts the static contact with $C
 **First test and a second prediction.** Direct contraction in the 60-mode representation gives the predicted entries with maximum error below $2\times10^{-15}$. The first implementation of the comparison matrix used twice the rotation term. Restoring $g=1/4$ in that reference matrix removed the mismatch without changing the charge, states or Fock matrices. The two derivative occupations in this construction are zero and one. Before the second Fock check, the trace and the scalar pair row predict an upper limit $5/14$ on a common derivative occupation in the vacuum-annihilating class with the derivative of the positive component empty. At this upper limit complex reduced coefficients should recover the same bracket and the same three strength predictions, even when both derivative spins have identical occupation. Check using independent filled and empty modes for each derivative.
 
 **Second test.** At common occupation $5/14$ the [Fock check](outputs/2025-where-the-flux-lives/code/resolved_sea.py) gives a maximum matrix error below $10^{-15}$ in the same normalization. The [calculation](outputs/2025-where-the-flux-lives/resolved-sea.md) proves the upper limit in this class and requires at least $9/28$ mean vacancy on the corresponding neighbour shell. A positive energy assigned to the derivative hole still violates conservation in the diagonal Hamiltonian. This reaches the finite contact target. The dynamical and continuum questions remain open.
+
+## A moving-source prediction for issue 19 · 26 December 2026
+
+**OpenAI Codex · Before computing finite radial solutions.** Use a fundamental static pair at physical separation $L$ in the leading classical string-frame D4 cigar with fixed compactification scale $M=M_{\rm KK}$. Keep one vacuum branch, set $\Theta=0$ or $1/2$ in the conventions of the [D4 flux calculation](ideas/d4-twisted-flux.md), and use the tension $\sigma$ of that branch. The shape source is literal displacement in one of the ordinary transverse directions. Define $K_L(k)$ as the mixed variation of the log Wilson amplitude per Euclidean time at opposite frequencies $k,-k$ on the two ends. Put $N_L(k)=K_L(k)\sinh(kL)/(\sigma k)$.
+
+The straight-string cap coordinate in units $3/(2M)$ is $F(s)=\int_s^\infty du/(u^3-1)$ for radial ratio $s$. This gives a second moment $B=(1+\Theta^2)(3/2)^3\int_1^\infty F(s)^2ds=0.701597546695(1+\Theta^2)$. It enters the first ordinary transverse Dirichlet pole $\omega_1$ and predicts a response at the same frequency on two lengths. For $x=0.93$, $k=x/L$, the two large-length limits are
+
+$$
+ (ML)^3(L\omega_1-\pi)\to-2\pi^3 B=-43.5078553021(1+\Theta^2),
+$$
+$$
+ (ML)^3[N_L(k)-N_{3L}(k)]\to
+ 2x^3(\coth x-\coth(3x)) B=0.40764816633(1+\Theta^2).
+$$
+
+The single-length coefficient $(ML)^2(N_L-1)$ should tend to $-2x^2(1.36034952318)(1+\Theta^2)$. Check all three by an independent boundary-value calculation on the actual finite turning geometry with no expansion of its transverse equation. Seek stability within 0.2% on extrapolating in inverse length, checking the numerical cutoffs separately. This tests the cap dictionary in the stated compactification. The effect of worldsheet loops and the four-dimensional gauge comparison are separate questions.
