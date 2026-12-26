@@ -83,3 +83,7 @@ The contemporary [standalone P35 paper](../contemporary-staggered-string-breakin
 ### One derivative in the baryon charge
 
 [The contact test](one-derivative.md) · [PDF](one-derivative.pdf) · [Code](code/one_derivative.py). A mixed difference of valence preparations excludes the full static algebra for a pure cubic charge with commuting link coefficients. An identity confined to a few energy levels has different hypotheses.
+
+### The second scalar on the static line
+
+[Ward identity and mass response](endpoint-quartet.md) · [PDF](endpoint-quartet.pdf) · [Calculation](code/endpoint_quartet.py). For a conserved flavour-singlet spinor with a positive scalar anticommutator, the antiquark and the scalar pair need additional states on the same level. Two time orders of the breaking insertion correct the predicted mass slope when the charge fails to commute with the Hamiltonian.
