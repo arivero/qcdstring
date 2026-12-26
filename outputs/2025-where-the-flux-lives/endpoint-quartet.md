@@ -157,3 +157,49 @@ Run `python3 -B code/endpoint_quartet.py` with NumPy in this directory. The calc
 First measure $K_-$ on a common static line together with the $X$ spectrum. Test for lower multiparticle weight, a matching atom and a possible upper channel. If both legs exist, test (8) with the mass path and the [vacuum and line subtractions](static-source-mass-derivative.md) fixed in advance. Keep both products through the time ordering and the full scalar variation before taking any continuum limit. At fixed physical times and volume one needs joint convergence of the marked correlators, the endpoint products and their scalar derivatives. For (6) and (7) one also needs control through $t=0$ and an integrable long-time tail, or matched local subtractions and a controlled order of limits. The positive-time exclusion (3) can be used without the short-time integrals if the separated correlators themselves have a physical limit.
 
 The preceding [derivative test](one-derivative.md) restricts an operator identity on a much larger space of states. Here the exact algebra only refers to one invariant multiplet. A projection of a microscopic cubic generally loses the zero double contact by leakage to discarded levels. The terms in (8) show where this matters. The [massive vortex partner](../1995-electric-string-corollary/massive-superpartner.md) has a different bulk charge. Neither it nor a brane construction fixes (4) on a Wilson line. The issue is narrowed to a spectral and a scalar test under explicit charge hypotheses. The physical spectrum, matched current, and existence of a supersymmetry in QCD remain open.
+
+An energy measurement has finite resolution. Even a narrow peak can contain several states or lie next to a threshold. Section 7 therefore asks how much integrated strength must be visible within a specified interval when the charge is weakly broken. Its predictions can be tested before identifying an individual pole.
+
+## 7. How near in energy must the extra states lie?
+
+The two channels in section 1 can be tested at finite resolution even if the spinor algebra is approximate. Use a normalized scalar $D$ of energy $E$ and the baryon-raising spinor $Q_i$ with $C>0$ fixed independently. At a fixed Euclidean separation $s>0$ let
+$$
+ K=H-E,\qquad F=e^{-sK/2},\qquad q_i=FQ_iF/\sqrt C,\qquad
+ P=1_{\{|K|\le\Delta\}},\quad \Delta>0 .
+$$
+Test the algebra on these **filtered charges**. Filtering keeps all insertions separated but need not preserve (2). Spin symmetry makes the upper strengths $u=\|q_iD\|^2$ and $u_\Delta=\|Pq_iD\|^2$ independent of $i$. For the lower channel put
+$$
+ S=(q_2^\dagger q_1^\dagger-q_1^\dagger q_2^\dagger)/2,\qquad
+ T=\{q_2^\dagger,q_1^\dagger\}/2,\qquad d_\Delta=\|PSD\|^2 .
+$$
+The scalar $SD$ and spin-one $TD$ are orthogonal. Write $v=q_1^\dagger D$, $w=q_2D$ and $J_i=\{q_i,q_i^\dagger\}-1$. At tolerance $0\le\epsilon<1$ assume
+$$
+ \begin{aligned}
+ |\langle z,J_i z\rangle|&\le\epsilon\|z\|^2
+  &&\text{for }(z,i)=(D,1),(v,2),(w,1),\\
+ \|\{q_2,q_1^\dagger\}D\|&\le\epsilon,\qquad \|TD\|\le\epsilon .
+ \end{aligned}
+$$
+These are separate requirements. In particular closure on $v$ cannot be inferred from the direct transition.
+
+**Window bound.** For $O=S,q_1,q_2$ let $\ell_O$ bound $\|(1-P)OD\|^2$. Use a common $\ell_+$ for either spinor and set $L=\ell_S+2\ell_+$. With any upper bound $U$ on $u$,
+$$
+ \boxed{d_\Delta+2u_\Delta\ \ge\
+ 1-2\epsilon-\epsilon^2-2\epsilon\sqrt{(1+\epsilon)U}-L.}             \tag{9}
+$$
+One may take $U=1+\epsilon$ to get $1-4\epsilon-3\epsilon^2-L$, or improve it with $u_\Delta+\ell_+$ or a direct measurement of $u$. For example, $\epsilon=0.01$, $L\le0.04$ and $u_\Delta\le0.05$ give $U=0.07$ and hence $d_\Delta\ge0.8345$. This illustrative threshold counts all scalar weight in the window, including any continuum.
+
+**Proof.** The three diagonal tests give $\|v\|^2\ge1-\epsilon-u$, $u\le1+\epsilon$, $\|q_2^\dagger v\|^2\ge(1-\epsilon)\|v\|^2-\|q_2v\|^2$ and $\|q_1^\dagger w\|^2\le(1+\epsilon)u$. Since $q_2v=-q_1^\dagger w+\{q_2,q_1^\dagger\}D$ and $q_2^\dagger v=(S+T)D$,
+$$
+ \|SD\|^2\ge(1-\epsilon)(1-\epsilon-u)
+       -(\sqrt{(1+\epsilon)u}+\epsilon)^2-\epsilon^2 .
+$$
+Adding $2u$ cancels the terms linear in $u$. Subtract at most $L$ to restrict the strengths to the window.
+
+**Loss outside the window.** By the spectral theorem $\ell_O=\|[H,O]D\|^2/\Delta^2$ suffices since $KOD=[H,O]D$. Use $[H,q_i]=FB_iF/\sqrt C$ with the physical breaking insertion of section 2. In $[H,S]$ replace each adjoint in turn by $-FB_i^\dagger F/\sqrt C$ in its ordered position.
+
+Alternatively form the positive spectral norm $N_O(t)=\langle D|O^\dagger e^{-tK}O|D\rangle$ with the fermion exchange signs removed as in section 1. For $0<h<s$ another valid bound is
+$$
+ \ell_O=\frac{N_O(h)+N_O(-h)-2N_O(0)}{2(\cosh(h\Delta)-1)} .
+$$
+The numerator weights each energy offset $x$ by $2(\cosh(hx)-1)$. The central propagation times are $s+h,s-h,s$ respectively, with no interchange of insertions. Use the smaller available bound per channel. This argument requires finite norms at the chosen separation and makes no assertion as $s$ tends to zero.
