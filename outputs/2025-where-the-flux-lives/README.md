@@ -79,3 +79,7 @@ The contemporary [standalone P35 paper](../contemporary-staggered-string-breakin
 **12 December 2026, contemporary follow-up to P29.** The three reconstructed ensembles give four bound levels each below the spin-averaged threshold. The resonance nearest 10.750 GeV ranges from 10719 to 10793 MeV with widths from 97 to 153 MeV. At a fixed preparation and radius its meson fraction ranges from 14.6% to 75.5%. On the separately extrapolated input the nearest pole changes branch. An isospectral rotation of the interaction at fixed kinetic terms even moves a level through threshold. Section 5 gives the corresponding static displacement test.
 
 [Analysis](bottomonium.md) · [PDF](bottomonium.pdf) · [Registration and boundary correction](BO_REGISTRATION.md) · [All grid poles and fractions](results/bo-poles.csv) · [Independent radial solution](results/bo-ode.txt) · [Sources](SOURCES.md) · [Issue 4](https://github.com/arivero/qcdstring/issues/4)
+
+### One derivative in the baryon charge
+
+[The contact test](one-derivative.md) · [PDF](one-derivative.pdf) · [Code](code/one_derivative.py). A mixed difference of valence preparations excludes the full static algebra for a pure cubic charge with commuting link coefficients. An identity confined to a few energy levels has different hypotheses.
