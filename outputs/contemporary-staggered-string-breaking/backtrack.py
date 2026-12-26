@@ -108,6 +108,8 @@ def increments(r,j,word,val):
     return dict(zip('123LR',(a,b,c,left,-left-a-b-c)))
 
 
+# The local identity and the independent total use the same ordering sum.
+@lru_cache(maxsize=64)
 def connected(r,j):
     total = F()
     for (seq,word,val),wt in table(j>1,j<r,j%2).items():
@@ -141,12 +143,6 @@ def correction(r):
     return (local,shift,folded,local+shift+folded)
 
 
-if __name__=='__main__':
-    for r in [3,5,7,9,11,13,31]:
-        print(r, *correction(r))
-    for q in [(True,True,1),(True,True,0),(False,True,1)]:
-        print(q, len(table(*q)))
-
 def closed(r):
     """Sum the four local residues and all disconnected pieces for K=1."""
     if r==1:
@@ -175,5 +171,10 @@ def closed(r):
 
 if __name__=='__main__':
     for r in range(3,44,2):
-        assert closed(r)==correction(r)[-1]
+        terms = correction(r)
+        assert closed(r) == terms[-1]
+        if r in (3, 5, 7, 9, 11, 13, 31):
+            print(r, *terms)
+    for q in [(True,True,1),(True,True,0),(False,True,1)]:
+        print(q, len(table(*q)))
     print('Local identity and harmonic sum agree for all odd lengths 3 to 43.')
