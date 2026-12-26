@@ -576,3 +576,31 @@ $$
 The single-length coefficient $(ML)^2(N_L-1)$ should tend to $-2x^2(1.36034952318)(1+\Theta^2)$. Check all three by an independent boundary-value calculation on the actual finite turning geometry with no expansion of its transverse equation. Seek stability within 0.2% on extrapolating in inverse length, checking the numerical cutoffs separately. This tests the cap dictionary in the stated compactification. The effect of worldsheet loops and the four-dimensional gauge comparison are separate questions.
 
 **Finite-geometry result.** Direct integration of the two regular midpoint solutions at $ML=12$ through 384 and continuation to the first even pole reproduce all three limits to within 0.003% in the specified branch comparison. The [calculation](outputs/2025-where-the-flux-lives/moving-endpoints.md) also bounds a second response from four frequencies and a first response by the Dirichlet determinant. The classical D4 probe reaches the registered target. The mixed displacement response of a four-dimensional Wilson pair, the effects of the additional light modes and the matching across screening remain open.
+
+## 26 December 2026 · A quantum correction to the moving-line comparison
+
+The [classical D4 result, §6](outputs/2025-where-the-flux-lives/moving-endpoints.md) leaves a larger correction from massless fields. Consider the long-string hypothesis in four-dimensional pure gauge theory, with only two transverse massless fields, the area action through four derivatives, a prescribed physical Dirichlet contour, and length and contour matching fixed across separations. Set $x=kL$, $a=5/2$ and $H_L=K_L\sinh x/k=\sigma N_L$. Subtract at the **same frequency** on the two lengths. At the first quantum order the prediction is
+$$
+ \frac{H_L(k)-H_{aL}(k)}{k^2}\ \longrightarrow\
+ \Phi(x)-\Phi(ax),\qquad
+ \Phi(x)=\frac{\operatorname{Re}\psi(1+ix/\pi)-\log x}{\pi}
+          +\frac{\pi\coth x}{12x}.
+$$
+Here $\psi$ is the logarithmic derivative of the gamma function. A common local matching coefficient times $k^2$ cancels. An independent endpoint position shift or dispersion error would need calibration.
+
+The derivation uses the quartic area insertion on the harmonic extensions. After bulk subtraction its two stiffness shifts on a strip at $v=z/L$ are $\pi\csc^2(\pi v)/(4L^2)\pm\pi/(12L^2)$, with the plus sign in the spatial direction. The constant pieces give $\pi x\coth x/(12L^2)$. The image piece integrates $\cosh[x(1-2v)]\csc^2(\pi v)$. Integrating by parts twice and using the Fourier coefficients of $\log(2\sin\pi v)$ gives the digamma term after the end displacement and a local multiple of $k^2$ are removed.
+
+**Independent regulator to be evaluated after this entry.** Use two Gaussian fields with nearest-neighbour action on a spatial strip of $R$ unit edges and infinite time. At each square average the four corner discretizations of $(\operatorname{tr}A)^2/8-\operatorname{tr}(A^2)/4$ with $A_{ij}=\nabla_i X\cdot\nabla_j X$ on the two incident links at that corner. Take the derivative of the mixed response with respect to the coefficient of this insertion at zero, normalizing by the free lattice kernel. Denote that derivative by $h_R$. The separately studied positive quartic bond model motivates the diagonal part. The mixed link covariances must be included for the area action.
+
+For $k=x/R$, define
+$$
+ D_R(x)=\frac{h_R(k)-h_{aR}(k)-k[\coth x-\coth(ax)]/\sqrt2}{k^2}.
+$$
+The displacement subtraction comes from the leading boundary term of the normal link variance. The mixed corner contraction contains the bulk integral $D=\int (1-\cos t)(1-\cos q)/[2(2-\cos t-\cos q)]\,dt\,dq/(2\pi)^2=(1-2/\pi)/2$. It predicts a dispersion correction $-D[x\coth x-ax\coth(ax)]/2$ to the continuum expression. The raw and corrected targets are
+
+| $x$ | $D_R$ limit | After dispersion subtraction |
+|---:|---:|---:|
+| 1.35 | 0.43158275839 | 0.26457461871 |
+| 3.65 | 0.55859080473 | 0.06166239765 |
+
+Use a direct corner covariance calculation and seek an error below 0.001 at $R=8192$ for both raw limits. Failure requires checking the discretization and the subtraction before inferring a physical effect. Agreement would test the regulated fluctuation calculation. No four-dimensional gauge data were used to set these targets. Existing momentum-potential plots have already been inspected for a separate retrospective comparison at zero frequency.
