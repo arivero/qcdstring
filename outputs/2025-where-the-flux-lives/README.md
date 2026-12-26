@@ -87,3 +87,9 @@ The contemporary [standalone P35 paper](../contemporary-staggered-string-breakin
 ### The second scalar on the static line
 
 [Ward identity and mass response](endpoint-quartet.md) · [PDF](endpoint-quartet.pdf) · [Calculation](code/endpoint_quartet.py). For a conserved flavour-singlet spinor with a positive scalar anticommutator, the antiquark and the scalar pair need additional states on the same level. Two time orders of the breaking insertion correct the predicted mass slope when the charge fails to commute with the Hamiltonian.
+
+### Transverse response of two separated sources
+
+[Can a straight-string pole predict the response of moving endpoints?](moving-endpoints.md) · [PDF](moving-endpoints.pdf) · [Radial integration](code/moving_endpoints.py) · [Registration](https://github.com/arivero/qcdstring/commit/fccf26c45ac8be98d251572373ea4b2da74c65f9)
+
+In the compactified D4 saddle, one moment of the radial cap fixes both a frequency shift and a difference between two lengths. The latter cancels a leading common endpoint ambiguity. The four-dimensional Wilson comparison still needs the quantum worldsheet contribution and the physical shape coupling.

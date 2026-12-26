@@ -574,3 +574,5 @@ $$
 $$
 
 The single-length coefficient $(ML)^2(N_L-1)$ should tend to $-2x^2(1.36034952318)(1+\Theta^2)$. Check all three by an independent boundary-value calculation on the actual finite turning geometry with no expansion of its transverse equation. Seek stability within 0.2% on extrapolating in inverse length, checking the numerical cutoffs separately. This tests the cap dictionary in the stated compactification. The effect of worldsheet loops and the four-dimensional gauge comparison are separate questions.
+
+**Finite-geometry result.** Direct integration of the two regular midpoint solutions at $ML=12$ through 384 and continuation to the first even pole reproduce all three limits to within 0.003% in the specified branch comparison. The [calculation](outputs/2025-where-the-flux-lives/moving-endpoints.md) also bounds a second response from four frequencies and a first response by the Dirichlet determinant. The classical D4 probe reaches the registered target. The mixed displacement response of a four-dimensional Wilson pair, the effects of the additional light modes and the matching across screening remain open.
