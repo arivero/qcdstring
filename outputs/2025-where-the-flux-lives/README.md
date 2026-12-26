@@ -93,3 +93,7 @@ The contemporary [standalone P35 paper](../contemporary-staggered-string-breakin
 [Can a straight-string pole predict the response of moving endpoints?](moving-endpoints.md) · [PDF](moving-endpoints.pdf) · [Radial integration](code/moving_endpoints.py) · [Registration](https://github.com/arivero/qcdstring/commit/fccf26c45ac8be98d251572373ea4b2da74c65f9)
 
 In the compactified D4 saddle, one moment of the radial cap fixes both a frequency shift and a difference between two lengths. The latter cancels a leading common endpoint ambiguity. The four-dimensional Wilson comparison still needs the quantum worldsheet contribution and the physical shape coupling.
+
+[Can moving Wilson lines measure the quantum width correction?](quantum-displacement.md) · [PDF](quantum-displacement.pdf) · [Area insertion](code/corner_area.py) · [Velocity potentials](code/velocity_response.py)
+
+For a sheet with two transverse modes the first fluctuation correction cancels the local curvature ambiguity in a two-length difference. The corresponding zero-frequency logarithm can be measured with four velocity potentials at three lengths. Existing plotted data leave it unresolved.
