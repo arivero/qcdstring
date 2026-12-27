@@ -99,3 +99,9 @@ In the compactified D4 saddle, one moment of the radial cap fixes both a frequen
 For a sheet with two transverse modes the first fluctuation correction cancels the local curvature ambiguity in a two-length difference. The corresponding zero-frequency logarithm can be measured with four velocity potentials at three lengths. Existing plotted data leave it unresolved.
 
 [Three lengths at one frequency](three-length-response.md) gives a sign test for gapped vacuum exchange and a quantum string. The combination cancels the tension and the leading fixed-end correction. Its two signs concern different source geometries.
+
+### Short-range forces, long strings and a localized mode in SU(3)
+
+[Read the paper](gap-and-tension.md) · [PDF](gap-and-tension.pdf) · [TeX source](gap-and-tension.tex)
+
+Why can a string pull with constant force while two neutral probes hardly interact at large distances? The paper compares how the two four-dimensional sources respond to a brief transverse displacement. A separate calculation on a small circle finds a mode bound to the fundamental string and odd under reflection of the compact direction.

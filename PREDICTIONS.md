@@ -620,3 +620,11 @@ L^2\left[H_2-H_3-\frac{H_1-H_2}{B}\right]\longrightarrow 0.05004939\ldots
 $$
 
 For a separate pair of reflected neutral probes at the same momentum, a vacuum invariant mass threshold $m$ gives a nonpositive sign already at $mL\ge3.128$. This bound also tests a proposed additive positive vacuum exchange after removing constant and $\coth(j)$ terms from the rectangle response. The vacuum bound alone places no sign restriction on the rectangle. The gauge measurement and its systematic errors remain open.
+
+## A displacement pulse and a localized mode in SU(3), 27 December 2026
+
+[Short-range forces, long strings and a localized mode in SU(3)](outputs/2025-where-the-flux-lives/gap-and-tension.md) · [PDF](outputs/2025-where-the-flux-lives/gap-and-tension.pdf) · [TeX source](outputs/2025-where-the-flux-lives/gap-and-tension.tex)
+
+**Four-dimensional pulse.** At separation $R$ compare the mixed transverse response per unit time during a pulse with its stationary value. For two weak neutral scalar probes with spectral edge $M_s>0$, a Euclidean pulse of duration $2\sqrt{R/M_s}$ retains a fraction approaching $0.60955$ at mixed order in the couplings. For the two ends of one unscreened quadratic string, the same fraction vanishes as $\pi/(2\sqrt{M_sR})$. Prepare the stationary state before applying the pulse.
+
+**Small-circle spectrum.** In the leading center-stabilized $SU(3)$ theory, test the fundamental string in the channel odd under reflection of the compact direction. The predicted localized mode has $M_{\rm odd}^2/m^2=(\sqrt{33}-1)/6$ relative to the bulk dual-photon mass $m$. Neither mass is identified with the four-dimensional scalar edge. The fate of the mode as the circle grows remains open.
