@@ -117,3 +117,9 @@ How much extra tension does a larger centre charge cost? Two cyclic cosine actio
 [Read the paper](flight-time.md) · [PDF](flight-time.pdf) · [TeX source](flight-time.tex)
 
 Which excitations must transmit the force between two static sources? Under a finite propagation time and a bound on the transverse inertia, the leading response at each fixed harmonic follows from the static tension. The argument allows a continuous spectrum and gives a test using smooth Wilson-loop deformations.
+
+### From endpoint forces to string oscillators and finite-length energy
+
+[Read the paper](force-oscillators.md) · [PDF](force-oscillators.pdf) · [TeX source](force-oscillators.tex)
+
+How many independent states account for a peak in the endpoint response? Under the stationary force assumptions, two transverse directions supply at least two, five and ten states at the first three harmonics. The paper gives separate tests for the force correction, the energy of a winding string and the contribution of additional modes.
