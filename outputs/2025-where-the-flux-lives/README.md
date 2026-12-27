@@ -105,3 +105,9 @@ For a sheet with two transverse modes the first fluctuation correction cancels t
 [Read the paper](gap-and-tension.md) · [PDF](gap-and-tension.pdf) · [TeX source](gap-and-tension.tex)
 
 Why can a string pull with constant force while two neutral probes hardly interact at large distances? The paper compares how the two four-dimensional sources respond to a brief transverse displacement. A separate calculation on a small circle finds a mode bound to the fundamental string and odd under reflection of the compact direction.
+
+### How centre charge sets the tension of a long string
+
+[Read the paper](center-charge-tension.md) · [PDF](center-charge-tension.pdf) · [TeX source](center-charge-tension.tex)
+
+How much extra tension does a larger centre charge cost? Two cyclic cosine actions give different answers. Comparing strings of charge $\lfloor\sqrt N\rfloor$ and $\lfloor N/2\rfloor$ at the same $N$ distinguishes logarithmic growth from the square root of a logarithm.

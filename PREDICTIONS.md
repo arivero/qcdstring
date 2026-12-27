@@ -628,3 +628,9 @@ For a separate pair of reflected neutral probes at the same momentum, a vacuum i
 **Four-dimensional pulse.** At separation $R$ compare the mixed transverse response per unit time during a pulse with its stationary value. For two weak neutral scalar probes with spectral edge $M_s>0$, a Euclidean pulse of duration $2\sqrt{R/M_s}$ retains a fraction approaching $0.60955$ at mixed order in the couplings. For the two ends of one unscreened quadratic string, the same fraction vanishes as $\pi/(2\sqrt{M_sR})$. Prepare the stationary state before applying the pulse.
 
 **Small-circle spectrum.** In the leading center-stabilized $SU(3)$ theory, test the fundamental string in the channel odd under reflection of the compact direction. The predicted localized mode has $M_{\rm odd}^2/m^2=(\sqrt{33}-1)/6$ relative to the bulk dual-photon mass $m$. Neither mass is identified with the four-dimensional scalar edge. The fate of the mode as the circle grows remains open.
+
+## Centre charge and the tension of a long string, 27 December 2026
+
+[How centre charge sets the tension of a long string](outputs/2025-where-the-flux-lives/center-charge-tension.md) · [PDF](outputs/2025-where-the-flux-lives/center-charge-tension.pdf) · [TeX source](outputs/2025-where-the-flux-lives/center-charge-tension.tex)
+
+Let $T_{k,N}$ be the infimum of the tension over lifts of centre charge $k$ in the cyclic cosine action. At each $N$ compare $T_{\lfloor\sqrt N\rfloor,N}/T_{\lfloor N/2\rfloor,N}$. As $N$ grows the ratio tends to $1/2$ for equal kinetic coefficients and $1/\sqrt2$ for the running spectrum $K_N(p)^{-1}=1+\alpha\log[1/\sin(\pi p/N)]+O(\alpha)$ with fixed $\alpha>0$, a uniform remainder and a strictly positive uniform lower bound on the inverse for $1\le p<N$. Both charges grow, although only the second stays a finite fraction of $N$. The corresponding question for ordinary four-dimensional Yang–Mills theory remains open under P10.
