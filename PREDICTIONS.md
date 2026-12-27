@@ -634,3 +634,9 @@ For a separate pair of reflected neutral probes at the same momentum, a vacuum i
 [How centre charge sets the tension of a long string](outputs/2025-where-the-flux-lives/center-charge-tension.md) · [PDF](outputs/2025-where-the-flux-lives/center-charge-tension.pdf) · [TeX source](outputs/2025-where-the-flux-lives/center-charge-tension.tex)
 
 Let $T_{k,N}$ be the infimum of the tension over lifts of centre charge $k$ in the cyclic cosine action. At each $N$ compare $T_{\lfloor\sqrt N\rfloor,N}/T_{\lfloor N/2\rfloor,N}$. As $N$ grows the ratio tends to $1/2$ for equal kinetic coefficients and $1/\sqrt2$ for the running spectrum $K_N(p)^{-1}=1+\alpha\log[1/\sin(\pi p/N)]+O(\alpha)$ with fixed $\alpha>0$, a uniform remainder and a strictly positive uniform lower bound on the inverse for $1\le p<N$. Both charges grow, although only the second stays a finite fraction of $N$. The corresponding question for ordinary four-dimensional Yang–Mills theory remains open under P10.
+
+## Transverse force spectra, issue 19, 27 December 2026
+
+[String excitations from causality and transverse inertia](outputs/2025-where-the-flux-lives/flight-time.md) · [PDF](outputs/2025-where-the-flux-lives/flight-time.pdf) · [TeX source](outputs/2025-where-the-flux-lives/flight-time.tex)
+
+For an unscreened pair at separation $R$ with $V'(R)\to\sigma>0$, measure the transverse forces along a common axis. Assume the matched mixed static response $V'(R)/R$, a causal separation asymptotic to $R$ and the paper’s upper bound on the smoothed common transverse inertia. For each fixed $n\ge1$, the prediction near $R\omega=n\pi$ is weight $4\sigma$ in $R\,d\mu_\pm/\omega$ for the unnormalized force sum at odd $n$ and difference at even $n$. The other channel has vanishing limiting weight there. The frequencies are measured above the static-pair ground state. This prediction allows continuous weight within shrinking frequency ranges.

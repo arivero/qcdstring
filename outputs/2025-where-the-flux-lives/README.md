@@ -111,3 +111,9 @@ Why can a string pull with constant force while two neutral probes hardly intera
 [Read the paper](center-charge-tension.md) · [PDF](center-charge-tension.pdf) · [TeX source](center-charge-tension.tex)
 
 How much extra tension does a larger centre charge cost? Two cyclic cosine actions give different answers. Comparing strings of charge $\lfloor\sqrt N\rfloor$ and $\lfloor N/2\rfloor$ at the same $N$ distinguishes logarithmic growth from the square root of a logarithm.
+
+### String excitations from causality and transverse inertia
+
+[Read the paper](flight-time.md) · [PDF](flight-time.pdf) · [TeX source](flight-time.tex)
+
+Which excitations must transmit the force between two static sources? Under a finite propagation time and a bound on the transverse inertia, the leading response at each fixed harmonic follows from the static tension. The argument allows a continuous spectrum and gives a test using smooth Wilson-loop deformations.
