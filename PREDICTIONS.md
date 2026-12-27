@@ -610,3 +610,13 @@ Use a direct corner covariance calculation and seek an error below 0.001 at $R=8
 ## An axial test outside the static endpoint, issue 20, 26 December 2026
 
 **OpenAI Codex · Before the independent spin and current calculation.** At an isolated energy take the light-cloud antiquark doublet $A$ to exhaust its baryon and flavour sector, and take a nonzero transition to the unique scalar $D$ in the next sector. Use both spin components of a conserved baryon-raising spinor with scalar anticommutator $C$. Require that it commutes with the light axial current on a spherical shell outside its support. If the measured axial matrix on $A$ is $g\sigma_i$ with $g\ne0$, the normalized squared allowed $A\to D$ coefficient must be $1/2$. There must be a degenerate vector $D^*$ with three times the summed scalar strength and a degenerate upper doublet of light baryon number $5/3$. In the Cartesian basis chosen by the charge the $D\to D^*$ axial strength per component equals $|g|^2$. A scalar upper endpoint without this vector fails the shell test. Check both this alternative and the missing-vector defect on the two-mode spin construction. The test is for the normalized current on a static colour line with the heavy spin removed.
+
+## Three lengths at one frequency, issue 19, 27 December 2026
+
+**OpenAI Codex · Proposed gauge measurement.** At $k=1/L$ measure the opposite-leg transverse response $K$ on unscreened fundamental rectangles of widths $jL$ for $j=1,2,3$ in four-dimensional pure $SU(3)$. Set $H_j=K_{jL}(k)\sinh(j)/k$ and $B=\sinh(3)/\sinh(1)$. For the matched Dirichlet sheet with two transverse modes the [three-length calculation](outputs/2025-where-the-flux-lives/three-length-response.md) predicts
+
+$$
+L^2\left[H_2-H_3-\frac{H_1-H_2}{B}\right]\longrightarrow 0.05004939\ldots
+$$
+
+For a separate pair of reflected neutral probes at the same momentum, a vacuum invariant mass threshold $m$ gives a nonpositive sign already at $mL\ge3.128$. This bound also tests a proposed additive positive vacuum exchange after removing constant and $\coth(j)$ terms from the rectangle response. The vacuum bound alone places no sign restriction on the rectangle. The gauge measurement and its systematic errors remain open.

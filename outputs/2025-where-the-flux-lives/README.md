@@ -97,3 +97,5 @@ In the compactified D4 saddle, one moment of the radial cap fixes both a frequen
 [Can moving Wilson lines measure the quantum width correction?](quantum-displacement.md) · [PDF](quantum-displacement.pdf) · [Area insertion](code/corner_area.py) · [Velocity potentials](code/velocity_response.py)
 
 For a sheet with two transverse modes the first fluctuation correction cancels the local curvature ambiguity in a two-length difference. The corresponding zero-frequency logarithm can be measured with four velocity potentials at three lengths. Existing plotted data leave it unresolved.
+
+[Three lengths at one frequency](three-length-response.md) gives a sign test for gapped vacuum exchange and a quantum string. The combination cancels the tension and the leading fixed-end correction. Its two signs concern different source geometries.
