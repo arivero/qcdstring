@@ -91,3 +91,32 @@ with positive measure and separation-independent couplings. The two legs of a si
 Measure both geometries and scale the triplet at fixed $x=1$. An error at most $e$ in each $H_j$ contributes at most $2(1+1/B)L^2e$ to the scaled contrast. If other errors are negligible, $L^2e<0.02239$ resolves the predicted sign at its limiting value. The gap bound supplies no estimate of the remainder in (3) at $mL=3.128$. Convergence and the source matching need independent control. In a theory with light quarks, both the relevant vacuum threshold and the screening channels must be determined afresh.
 
 This is an analytical prediction. A vacuum gap alone establishes neither the string tension nor a pole in either experiment.
+
+## Five lengths to remove a common width shift
+
+A common shift $\delta$ of the strip width changes the free response to $\sigma/[\cosh(k\delta)+c_j\sinh(k\delta)]$, where $R_j=a_jL$, $1=a_1<\cdots<a_5$, $k=x/L$ and $c_j=\coth(a_jx)$. Its Taylor coefficient at order $n$ in $k\delta$ is a polynomial of degree at most $n$ in $c_j$. Define
+
+$$
+ p_j=\prod_{i\ne j}(c_j-c_i),\qquad w_j=p_1/p_j,\qquad
+ F=\sum_{j=1}^5 w_j H_j,\qquad H_j=K_{R_j}(k)\sinh(a_jx)/k .
+$$
+
+By the leading coefficient in Lagrange interpolation, $F$ cancels every cubic or lower polynomial in $c_j$. This removes the shift through third order, including the quadratic term that survives (1). For fixed $x>0$ and bounded common $\delta$, the remaining free contribution is $O(\sigma(k\delta)^4)$. Length-dependent matching still needs control.
+
+For the matched sheet above, $L^2F/x^2\to\sum_j w_j\Phi_d(a_jx)$ at fixed $x$. Subtract $d\pi\coth^2(u)/24$ from $\Phi_d(u)$ inside the sum without changing it. The difference is $-\log(u)/\pi+\mathrm{const}+O(u^2)$. As $x\downarrow0$, $xc_j\to1/a_j$, so the limiting weights $w_j^0$ are computed at the reciprocal lengths. Hence
+
+$$
+ C=\lim_{x\downarrow0}\lim_{L\to\infty} L^2F/x^2
+   =\frac1\pi\sum_j w_j^0\log(1/a_j)<0 .
+$$
+
+Indeed this is the fourth divided difference of $\log y$ times a positive factor, and its fourth derivative is $-6/y^4$. The order of limits avoids assuming a uniform long-string remainder near zero frequency.
+
+For reflected neutral probes, divide the integrand by $t\sinh(x)/k>0$, where $t=e^{-EL}$. The sign is governed by $P_x(t)=\sum_j w_j[\sinh(a_jx)/\sinh x]t^{a_j-1}$. Two designs give opposite signs to the sheet for sufficiently small positive $x$.
+
+- For $a=(1,2,3,4,5)$ the limiting weights are $(1,-32,162,-256,125)$ and $\pi C=544\log2-162\log3-125\log5$. At $mL\ge\log64$ we have $0<t\le1/64$. On this interval $P_0=1-64t+t^2(486-1024t)+625t^4>0$.
+- For equally spaced reciprocals take $a=(12,15,20,30,60)/12$. The limiting weights are $(1,-4,6,-4,1)$ and $\pi C=\log(3645/4096)$. At $mL\ge4\log6$, $P_0\ge1-5t^{1/4}-10t^{3/2}\ge1-5/6-10/6^6>0$.
+
+In both designs the negative sheet coefficient and positive bulk kernel persist by continuity, using the compact $t$ intervals including zero. If each $H_j$ has error at most $e$, the error in $F$ is bounded by $e\sum_j|w_j|$. In the two designs $|C|/\sum_j|w_j^0|$ is respectively $0.001151$ and $0.002321$. These factors multiply $x^2/L^2$, so very small $x$ is demanding.
+
+**A finite-frequency choice.** On the reciprocal grid at $x=1$ the exact weights are approximately $(1,-7.23065,26.85894,-74.58735,53.95906)$. The two negative coefficients of $P_1$ have magnitudes below $9.95$ and $390$. These outward bounds follow by substituting the exact weights and bounding each hyperbolic sine through degree 25 with a geometric tail on arguments up to 5. Thus $mL\ge4\log10$ suffices for $P_1\ge1-9.95/10-390/10^6>0$. The digamma series above gives $L^2F\to-3.19957$ for $d=2$ to the shown precision. The bound after (3) at $N=100000$, now using the largest argument 5 and the sum of absolute weights, limits the series truncation error to less than $7\times10^{-9}$. With $\sum_j|w_j|\simeq163.636$, $L^2e<0.0195$ resolves that limiting sign if other errors are negligible. Use the exact weights to avoid leaking the tension. Errors in raw $K_{R_j}$ are amplified by $\sinh(a_jx)/k$ before weighting. Measure the covariance across lengths and bound the finite-length remainder separately.
