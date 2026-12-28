@@ -646,3 +646,22 @@ For an unscreened pair at separation $R$ with $V'(R)\to\sigma>0$, measure the tr
 [From endpoint forces to string oscillators and finite-length energy](outputs/2025-where-the-flux-lives/force-oscillators.md) · [PDF](outputs/2025-where-the-flux-lives/force-oscillators.pdf) · [TeX source](outputs/2025-where-the-flux-lives/force-oscillators.tex)
 
 For two transverse directions, the stationary force hypotheses of Part I predict at least $2,5,10$ independent states at scaled excitation energies $R\omega=\pi,2\pi,3\pi$ in the discrete limit. Spatial reflection positivity and the pair-response bound of Part II give $\liminf R^2[V'(R)-\sigma]\ge\pi/12$. To test equality independently, measure the connected opposite-end longitudinal force correlation at Euclidean time $R\operatorname{arcosh}(2)/\pi$, with both displacement axes positive along the string. Under the additional longitudinal propagation, growth and infrared hypotheses of Part V, $R^4\operatorname{Re}G^\parallel_{LR}\to-\pi^2/36$ would give $V(R)=\sigma R+\mu-\pi/(12R)+o(R^{-1})$. The oscillator count alone leaves this coefficient open.
+
+## Common transverse displacement, issue 19, 28 December 2026
+
+[What does a common transverse displacement measure?](outputs/2025-where-the-flux-lives/common-displacement.md) · [PDF](outputs/2025-where-the-flux-lives/common-displacement.pdf) · [TeX source](outputs/2025-where-the-flux-lives/common-displacement.tex)
+
+Let $C_R(k)$ be the common transverse Hessian of the Wilson-loop logarithm per unit time. At each length use $k=x/R$ with the same $x>0$. Put $J_R(x)=R[V(R)+C_R(k)/k^2]$ and $f(x)=2\tanh(x/2)/x$. With the causal response and compact-pulse assumptions, $J_R/(R^2V'(R))\to1-f(x)$. The matched quartic area action adds the distinct prediction
+$$
+ \frac{-4J_R(x)+5J_{2R}(x)-J_{4R}(x)}{3 f(x)x^2}
+ \longrightarrow \frac{\log2}{\pi}.
+$$
+The two tests require a common line renormalization and a stationary unscreened string. A vacuum mass gap alone fixes neither reading.
+
+A second test uses four static Polyakov pairs $P(r,T)$ at separations $r=R,2R$ and periods $T=2R,4R$. With the scaled oscillator algebra, lower trace limits at aspects one and four and no excess at aspect two, the [thermal inequality](outputs/2025-where-the-flux-lives/common-displacement.md#8-four-static-pair-measurements-and-a-thermal-inequality) predicts
+$$
+ \liminf_{R\to\infty}
+ \frac{P(2R,2R)^2P(R,4R)}{P(R,2R)^2P(2R,4R)}
+ \ \ge\ 2^{1/4}
+$$
+for two transverse translations. The ground energy cancels at each separation. In the exact trace limit any excess bounds the thermal spread of the additional states. This test does not use a moving-line susceptibility.

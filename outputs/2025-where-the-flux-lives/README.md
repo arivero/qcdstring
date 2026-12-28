@@ -123,3 +123,9 @@ Which excitations must transmit the force between two static sources? Under a fi
 [Read the paper](force-oscillators.md) · [PDF](force-oscillators.pdf) · [TeX source](force-oscillators.tex)
 
 How many independent states account for a peak in the endpoint response? Under the stationary force assumptions, two transverse directions supply at least two, five and ten states at the first three harmonics. The paper gives separate tests for the force correction, the energy of a winding string and the contribution of additional modes.
+
+### What does a common transverse displacement measure?
+
+[Read the paper](common-displacement.md) · [PDF](common-displacement.pdf) · [TeX source](common-displacement.tex)
+
+Move both ends of a Wilson pair in the same direction. The leading frequency response tests the causal force spectrum. A comparison across three lengths isolates a logarithm in the matched area model, while adding the opposite-end response probes the stress carried by soft modes.
