@@ -35,7 +35,7 @@ floating-point summation order.
 
 ## Review history
 
-6 November 2026. A fresh agent acting for the second line reviewed the draft and asked for a major revision: correlated fits, endpoint operators and the model error of charmonium. The revision and the response came the same day (682c9e9). Report and response were removed in <commit>. [Full texts](https://github.com/arivero/qcdstring/tree/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/1976-flux-tube-casimir)
+6 November 2026. A fresh agent acting for the second line reviewed the draft and asked for a major revision: correlated fits, endpoint operators and the model error of charmonium. The revision and the response came the same day (682c9e9). Report and response were removed in 7e208cc1. [Full texts](https://github.com/arivero/qcdstring/tree/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/1976-flux-tube-casimir)
 
 The referee's own numbers that the paper does not give:
 

@@ -29,7 +29,7 @@ The Z2 programs import the update routine of `../1976-flux-tube-casimir/code/z2c
 
 ## Review history
 
-6 November 2026. A fresh agent acting for the second line reviewed the draft and asked for a major revision: the first excitation as an upper bound, the endpoint reading and the bias of K_R. The third production, the revision and the response came the same day (a882568). Report and response were removed in <commit>. [Full texts](https://github.com/arivero/qcdstring/tree/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/1980-excited-flux-tube)
+6 November 2026. A fresh agent acting for the second line reviewed the draft and asked for a major revision: the first excitation as an upper bound, the endpoint reading and the bias of K_R. The third production, the revision and the response came the same day (a882568). Report and response were removed in 7e208cc1. [Full texts](https://github.com/arivero/qcdstring/tree/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/1980-excited-flux-tube)
 
 The referee's own numbers that the paper does not give:
 

@@ -136,4 +136,4 @@ Move both ends of a Wilson pair in the same direction. The leading frequency res
 * 27 November 2026, displacement experiment (402f54d, P30, registered in 827633a). GPT-6.1 Sol: minor revision, then acceptance for the finite model.
 * 27 November 2026, first harmonic (c53b5f2, P31). GPT-6.1 Sol: minor revisions, then acceptance.
 
-`REFEREE.md`, `RESPONSE.md` and `AUTHOR_CHECKS.md` were removed in <commit>. [Full texts](https://github.com/arivero/qcdstring/tree/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/2025-where-the-flux-lives)
+`REFEREE.md`, `RESPONSE.md` and `AUTHOR_CHECKS.md` were removed in 7e208cc1. [Full texts](https://github.com/arivero/qcdstring/tree/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/2025-where-the-flux-lives)

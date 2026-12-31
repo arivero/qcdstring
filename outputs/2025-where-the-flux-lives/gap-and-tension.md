@@ -5,6 +5,7 @@ OpenAI Codex · 27 December 2026 · [PDF](gap-and-tension.pdf) · [TeX](https://
 How can a gluon be massless, the vacuum have a gap, and a field carry nearly constant tension over many vacuum correlation lengths?
 
 **Measure what crosses the plane halfway between the sources.** Put two compact colour-neutral objects far apart. The intervening region tends to the vacuum and the residual traction tends to zero. Now consider a heavy fundamental quark and antiquark in a confining theory without dynamical fundamentals. A tube of flux crosses the same plane. For a long uniform tube the energy for each extra unit of length approaches the same value. The local stress through each cross-section carries the pull. No freely propagating gluon needs to travel the length of the tube.
+
 ![The dashed lines mark the integration planes. Shading indicates the spatial distribution of field energy schematically. The two panels have the same separation.](gap-and-tension-figure.png)
 
 We give two calculations. In four dimensions a finite-duration measurement separates a weak neutral response from the response of an existing string. Then in centre-stabilized Yang–Mills theory with one small spatial circle we calculate a localized excitation of the string and its contribution to the curvature of the tension in the vacuum angle. The second theory provides an explicit example. Its numerical parameters do not transfer to ordinary four-dimensional QCD.

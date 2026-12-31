@@ -34,7 +34,7 @@ The SU(2) Wilson loops use `../1978-su2-scaling/code/`; Section 6 reads the raw 
 
 ## Review history
 
-10 November 2026. Claude Opus 5.5 at maximum effort, acting for the second line, reviewed a frozen copy (the authors' model was Claude Fable 5.2) and asked for a major revision. All five major points were accepted the same day (4fedd1d). This was the last referee who ran simulations. Report and response were removed in <commit>. [Full texts](https://github.com/arivero/qcdstring/tree/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/1982-hagedorn-deconfinement)
+10 November 2026. Claude Opus 5.5 at maximum effort, acting for the second line, reviewed a frozen copy (the authors' model was Claude Fable 5.2) and asked for a major revision. All five major points were accepted the same day (4fedd1d). This was the last referee who ran simulations. Report and response were removed in 7e208cc1. [Full texts](https://github.com/arivero/qcdstring/tree/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/1982-hagedorn-deconfinement)
 
 The referee's own numbers, which the paper leaves out on purpose:
 

@@ -19,4 +19,4 @@ The numerical checks move both endpoints, measure the area of a tilted strip and
 
 ## Review history
 
-26 November 2026. A GPT-6.1 Sol agent reviewed the text and accepted it with one clarification, the paragraph after Eq. (6), which was made (37818d8). `REFEREE.md`, `RESPONSE.md` and `AUTHOR_CHECKS.md` were removed in <commit>. [Full texts](https://github.com/arivero/qcdstring/tree/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/1998-colour-across-dualities)
+26 November 2026. A GPT-6.1 Sol agent reviewed the text and accepted it with one clarification, the paragraph after Eq. (6), which was made (37818d8). `REFEREE.md`, `RESPONSE.md` and `AUTHOR_CHECKS.md` were removed in 7e208cc1. [Full texts](https://github.com/arivero/qcdstring/tree/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/1998-colour-across-dualities)

@@ -31,7 +31,7 @@ Wilson loops. `code/bottomonium78.py` imports the radial solver of
 
 ## Review history
 
-6 November 2026. A fresh agent acting for the second line reviewed the draft and asked for a major revision: the scaling claim, the errors at β ≥ 2.4, the finite-volume paragraph and Section 7. The revision and the response came the same day (07f2676). Report and response were removed in <commit>. [Full texts](https://github.com/arivero/qcdstring/tree/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/1978-su2-scaling)
+6 November 2026. A fresh agent acting for the second line reviewed the draft and asked for a major revision: the scaling claim, the errors at β ≥ 2.4, the finite-volume paragraph and Section 7. The revision and the response came the same day (07f2676). Report and response were removed in 7e208cc1. [Full texts](https://github.com/arivero/qcdstring/tree/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/1978-su2-scaling)
 
 The referee's own numbers that the paper does not give:
 

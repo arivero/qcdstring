@@ -38,6 +38,6 @@ The waiver records the status of the 1986 edition at publication. On 20 November
 
 ## Review history
 
-13 November 2026. The user waived the independent referee and asked for author checks and publication without it (9688388). There is no independent report. Section 8.4 was added on resumption at the user's request. The records `REFEREE.md`, `RESPONSE.md` and `AUTHOR_CHECKS.md`, which the paper names, were removed in <commit>. [Full texts](https://github.com/arivero/qcdstring/tree/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/1986-fermionic-flux-tube)
+13 November 2026. The user waived the independent referee and asked for author checks and publication without it (9688388). There is no independent report. Section 8.4 was added on resumption at the user's request. The records `REFEREE.md`, `RESPONSE.md` and `AUTHOR_CHECKS.md`, which the paper names, were removed in 7e208cc1. [Full texts](https://github.com/arivero/qcdstring/tree/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/1986-fermionic-flux-tube)
 
 What the 174 author checks compare: the Bessel sum with the momentum–logarithm integral in both spin structures; the roots of the gap equation with direct minimization; a cutoff mode sum with the renormalized curvature; and, for the pinned coordinate, the momentum-shell integral, the Gaussian average of the cosine and a finite-difference Hessian. They cover the homogeneous large-flavour saddle only, and give no quantum mass at arbitrary rigidity.

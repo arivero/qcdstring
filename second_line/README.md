@@ -10,7 +10,7 @@ pass, m_tensor/M_KK = 1.5669021099, and the printed outputs are identical
 apart from the environment line. The complete original is at
 [101bf13](https://github.com/arivero/qcdstring/tree/101bf136c872e67c2b13fd76fe6d09b868eb3b77/second_line/astra-6.0).
 In `astra-6.0/` the fourteen briefs, the decision log and the printed
-outputs were condensed or removed in <commit>; the briefs are now in the
+outputs were condensed or removed in 7e208cc1; the briefs are now in the
 files of `ideas/`, in the section "Briefs of the second line". This
 file records how the two lines fit together and what each changes in the
 other. Where the main repository was edited as a result, the edit points

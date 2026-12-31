@@ -18,4 +18,4 @@ The JSON contains the complex-period error norms, variations of step and contour
 
 ## Review history
 
-26 November 2026. A GPT-6.1 Sol agent reviewed the text and recommended publication after four minor clarifications, all made (d18711f). `REFEREE.md`, `RESPONSE.md` and `AUTHOR_CHECKS.md` were removed in <commit>. [Full texts](https://github.com/arivero/qcdstring/tree/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/1996-center-flux-response)
+26 November 2026. A GPT-6.1 Sol agent reviewed the text and recommended publication after four minor clarifications, all made (d18711f). `REFEREE.md`, `RESPONSE.md` and `AUTHOR_CHECKS.md` were removed in 7e208cc1. [Full texts](https://github.com/arivero/qcdstring/tree/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/1996-center-flux-response)

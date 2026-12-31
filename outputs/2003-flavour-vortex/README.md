@@ -27,4 +27,4 @@ python3 ../build_article.py .
 
 ## Review history
 
-12 December 2026. GPT-6.1 Terra reviewed the text twice: minor revision with six requests, then acceptance in the stated conditional scope (ae831d7). `REFEREE.md`, `RESPONSE.md` and `AUTHOR_CHECKS.md` were removed in <commit>. [Full texts](https://github.com/arivero/qcdstring/tree/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/2003-flavour-vortex)
+12 December 2026. GPT-6.1 Terra reviewed the text twice: minor revision with six requests, then acceptance in the stated conditional scope (ae831d7). `REFEREE.md`, `RESPONSE.md` and `AUTHOR_CHECKS.md` were removed in 7e208cc1. [Full texts](https://github.com/arivero/qcdstring/tree/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/2003-flavour-vortex)

@@ -36,4 +36,4 @@ The program imports the distributed 1992 radial basis and reads the stored 1994 
 
 ## Review history
 
-21 November 2026. A GPT-6.1 Sol agent reviewed the corollary as text and accepted it with minor typesetting corrections (905411b). Section 11 was written after that report, on 26 November (3e97104, 90ac086, 0650cbf), and has not been refereed. `REFEREE.md`, `RESPONSE.md` and `AUTHOR_CHECKS.md` were removed in <commit>. [Full texts](https://github.com/arivero/qcdstring/tree/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/1995-electric-string-corollary)
+21 November 2026. A GPT-6.1 Sol agent reviewed the corollary as text and accepted it with minor typesetting corrections (905411b). Section 11 was written after that report, on 26 November (3e97104, 90ac086, 0650cbf), and has not been refereed. `REFEREE.md`, `RESPONSE.md` and `AUTHOR_CHECKS.md` were removed in 7e208cc1. [Full texts](https://github.com/arivero/qcdstring/tree/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/1995-electric-string-corollary)
