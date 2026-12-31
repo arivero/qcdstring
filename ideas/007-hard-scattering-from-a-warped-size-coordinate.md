@@ -37,12 +37,7 @@ the counting rule.
   corrections at large x and a Pomeron-dominated small-x region.
 
 ## Test
-1. `[pencil]` Take the metric of 002 with an infrared wall. Write the
-   amplitude as an integral over r of the flat-space Veneziano amplitude
-   with s replaced by s (L/r)^2, weighted by hadron wavefunctions that
-   behave as (r_0/r)^Delta near the wall... and as r^Delta toward small
-   size. Do the integral by saddle point. Target: s^{2 - n/2} with
-   n = sum of Delta_i.
+1. [QCDS-06/1, §§9–11](../outputs/2006-tensor-and-hard-scattering/paper.md#9-the-large-angle-experiment) derives the pion power with the same wave used in the spin-two measurement. For the metric of idea 002 the ultraviolet region is large $r$, with a normalizable tail proportional to $r^{-\Delta}$. The open task is to propagate the intermediate string levels and recover both limits from one amplitude.
 2. `[pheno]` Compare with the 1974 fixed-angle pp data and the SLAC
    proton form factor.
 3. `[pencil]` Form factors: a current inserted on the string, same

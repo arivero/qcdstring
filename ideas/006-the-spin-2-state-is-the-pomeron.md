@@ -4,19 +4,11 @@
 **Predictions:** P05, P08
 
 ## Claim
-The leading closed-string trajectory, which in flat space passes through
-a massless spin-2 state at intercept 2, is the Pomeron. In the warped
-geometry of the size coordinate its intercept is lowered to
-
-    alpha_P(0) = 2 - 2/sqrt(lambda) + O(1/lambda),   lambda = g^2 N,
-
-and its slope is reduced below the flat-space value alpha'/2. The
-observed numbers, intercept 1.08 and slope 0.25 GeV^-2, are measurements
-of that geometry. The same mechanism moves the open-string vector from
-intercept 1 to the rho's 0.5. The coupling of the state is hadronic: it
-goes with the number of constituent quarks (sigma(pi p)/sigma(p p) ~ 2/3)
-and carries form factors, whereas a graviton couples to energy-momentum
-universally.
+The Pomeron may belong to a spin continuation containing a massive tensor.
+In the [reflecting slice](../outputs/2006-tensor-and-hard-scattering/paper.md#8-from-the-edge-to-a-massive-particle)
+the discrete branch ends at positive transfer. Forward scattering sees the end
+of a cut. Its exponent and the tensor mass in tension units are correlated.
+The soft phenomenological intercept and slope remain targets.
 
 ## Known in 1974
 * ISR total cross-sections rise with s (1973); the effective Pomeron
@@ -42,15 +34,13 @@ universally.
 1. `[pheno]` Fit pp, pbar p, pi p, K p total cross-sections from
    Serpukhov, the ISR and Fermilab with X s^eps + Y s^-eta. Report eps
    with its error. Extract alpha'_P from the t-slope's shrinkage.
-2. `[pencil]` Regge trajectory of the spin-2 state in the warped metric:
-   a diffusion problem in the size coordinate whose lowest eigenvalue
-   gives the intercept shift. From eps = 0.08, infer sqrt(lambda) ~ 2.2.
+2. [Issue 31](https://github.com/arivero/qcdstring/issues/31) requires a radial spin continuation in the D4 geometry itself. The leading conformal cut and the D4 tensor mass use different operators. Test the first correction and the range of radial validity before extracting a D4 coupling.
 3. `[consistency]` The Pomeron trajectory at J = 2 should cross the
    2^{++} glueball: m^2 ~ (2 - 1.08)/0.25 ~ 3.7 GeV^2, m ~ 1.9 GeV, to
    be compared with the lattice 2^{++} of 2.2-2.4 GeV. Rough agreement is
    the most one should expect from a linear extrapolation.
 4. `[pheno]` Check that the Pomeron coupling scales with quark number,
-   against universal coupling to energy.
+   against universal coupling to energy. The original rough target was a ratio near two thirds for total pion–proton to proton–proton cross sections.
 
 ## Expected outcome, and what would refute it
 Intercept between 1.05 and 1.12; slope near 0.25; quark-counting

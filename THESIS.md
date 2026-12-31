@@ -106,37 +106,28 @@ confining background, and there the tensor sector has a mass gap. In
 Witten's D4 model the transverse-traceless equation has no normalizable
 zero mode, by tip regularity and UV normalizability alone, and its lowest
 state is a massive 2++ at 1.5669 M_KK (computed by the second line,
-confirmed by `numerics/d4_tensor.py`). The Pomeron is the Regge trajectory
-through those massive tensor states. Its intercept is computed from the
-curvature of the background,
-
-    alpha_P(0) = 2 - 2/sqrt(lambda) + ...,   lambda = g^2 N   (Brower, Polchinski, Strassler, Tan 2006)
-
-and interpolates between 2 (free string) and 1 (perturbative two-gluon
-exchange). The observed 1.08 (Donnachie-Landshoff 1992) sits in between.
-The same curvature pushes the open-string vector down the rho trajectory
-to alpha_rho(0) ~ 0.5. What the flat-space theory calls the graviton
-becomes, in the confining background, the leading vacuum-exchange
-trajectory, whose states are massive and whose couplings carry form
-factors. `[TEST]` See `ideas/006`.
+confirmed by `numerics/d4_tensor.py`). A possible identification of the Pomeron needs the
+continuation of the tensor channel in spin. In the [2006 comparison](outputs/2006-tensor-and-hard-scattering/paper.md)
+the simple conformal intercept is the end of a cut. The pole which
+contains the tensor first appears at positive transfer. This calculation
+uses a reflecting slice. The continuation in the D4 background and the
+observed soft trajectory remain open. The earlier proposals to interpolate
+to perturbative two-gluon exchange and to predict the open vector intercept
+near one half still need their own calculations. See [idea 006](ideas/006-the-spin-2-state-is-the-pomeron.md).
 
 ### 2.4 Hard scattering
 
 **Objection.** Fixed-angle string amplitudes fall like exp(-alpha' s f(theta)).
-Exclusive hadron scattering at fixed angle falls like a power, s^{2-n},
-with n the number of elementary constituents (Brodsky-Farrar 1973,
-Matveev-Muradyan-Tavkhelidze 1973). This is the parton model's victory
-over the dual model, and it is the hardest objection on the list.
+The constituent rule for exclusive scattering gives a power $s^{2-n}$
+for the differential cross section and $s^{2-n/2}$ for the invariant
+amplitude, with $n$ elementary constituents in all external hadrons.
 
-**Answer.** `[MEMORY]` Polchinski and Strassler (2001): if the string
-propagates in a fifth, warped direction r that plays the role of energy
-scale, the amplitude at fixed angle is the flat-space exponential
-convolved with the hadron wavefunctions in r. Small-r (ultraviolet)
-contributions dominate and the result is the power law with exactly the
-counting-rule exponent. In 1974 language: the hadronic string carries an
-extra coordinate, its size, with a metric that red-shifts energies
-proportionally to that size. This is the single most important idea to
-rederive, because it also fixes 2.1 and 2.3. `[TEST]` See `ideas/007`.
+**Answer.** The warped convolution of Polchinski and Strassler (2001)
+samples large $r$ in the metric with warp factor $(r/L)^2$. Equivalently
+it samples small $z=L^2/r$. The tail and polarization of the external
+particle fix the power if its angular integral converges and is nonzero.
+The [pion calculation](outputs/2006-tensor-and-hard-scattering/paper.md#11-where-the-collision-takes-place)
+verifies these conditions for specified disk channels. See [idea 007](ideas/007-hard-scattering-from-a-warped-size-coordinate.md).
 
 ### 2.5 Quarks, flavour, chiral symmetry
 

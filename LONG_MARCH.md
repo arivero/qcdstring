@@ -351,3 +351,9 @@ A geometric gauge vertex, a compensated topological transition and a localized m
 ### After the 2002 boundary calculation
 
 [QCDS-02/1](outputs/2002-boundary-strain/paper.md) reaches the finite-radius target. A common tensor source transmits both fast groups and a signed source removes just the lower group. The classical charge double ratio is $1/3$. The reduced angular disk gives a different value at finite level while retaining the static zero at one third charge. The uncalculated inputs are the physical string vertex including the coupled radial theory, the fast fermion representation and the operator at the four-dimensional boundary. The 2004 flavour comparison can instead begin with a current of the ordinary fields. It should test both the action of the charge and the normalization of a specific state.
+
+### After the 2004 and 2006 calculations
+
+[QCDS-04/1](outputs/2004-pion-transmission/paper.md) fixes a pion residue and three probes on a joined brane. The two scale-invariant arms in Section 9 provide a second gauge interval with a different high-momentum response. [QCDS-06/1](outputs/2006-tensor-and-hard-scattering/paper.md) uses precisely that second pion for the stress, tensor diffusion and fixed-angle experiments. The leading wall comparison resolves the emergence of the pole and the hard power in its model. It leaves the continuation on a smooth cap and a single microscopic amplitude open. In particular the conformal intercept cannot be used to set the D4 coupling in [issue 31](https://github.com/arivero/qcdstring/issues/31).
+
+The next even-year question returns to the wrapped flux sphere of [QCDS-02/1](outputs/2002-boundary-strain/paper.md). Derive the fermionic vacuum representation and determine how it changes a polarized transition, keeping the charge sector and normalization fixed. The proposed date and comparison geometry are in [the calendar](OUTPUTS_PLAN.md#possible-calendar-after-2000).
