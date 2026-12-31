@@ -1,7 +1,7 @@
 # 020. Two walls, two chiralities: the heterotic string as the flavoured flux tube
 **Status:** open (speculative)
 **Depends on:** 008
-**Predictions:** none registered
+**Predictions:** [P49](../PREDICTIONS.md#p49--three-measurements-of-a-joined-flavour-brane)
 
 ## Claim
 In the Sakai-Sugimoto model the left- and right-handed flavour
@@ -14,8 +14,7 @@ The hadronic reading: the two walls are the two chiralities of the
 quark flavour symmetry, the interval is the direction along which the
 flux tube connects a left-handed quark to a right-handed one, and the
 heterotic string's internal current algebra is the internal sector
-that a flavoured flux tube carries along its length. The SO(32) and
-E8xE8 groups are the largest flavour symmetries such a tube can carry.
+that a flavoured flux tube carries along its length. The critical heterotic gauge groups constrain particular internal theories. A bound on the number of flavours of a hadronic tube would require a map of the light matter and its currents.
 
 ## Known in 1974
 * Chan-Paton factors give U(N) or SO(N) or Sp(N) at the ends (Chan-Paton
@@ -38,9 +37,7 @@ E8xE8 groups are the largest flavour symmetries such a tube can carry.
    with N_f flavours at each end, treating the ends as Chan-Paton
    stacks; find the symmetry of the open string in the orientifolded
    theory.
-2. `[pencil]` Reproduce the Sakai-Sugimoto pion from the Wilson line of
-   the flavour gauge field across the joined branes; relate f_pi to the
-   string tension and the 't Hooft coupling.
+2. [QCDS-04/1](../outputs/2004-pion-transmission/paper.md) derives the pion constant in classical tension units. The next comparison needs two microscopic walls, a charged link with its kinetic coefficient, and a matched anomaly amplitude.
 3. `[pheno]` The number sixteen: is there a hadronic sense in which
    sixteen is the maximal number of flavours a chirality can carry? The
    memory offers only the conformal window (N_f < 16.5 for SU(3)), which

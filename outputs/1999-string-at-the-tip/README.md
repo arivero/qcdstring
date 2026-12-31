@@ -31,3 +31,14 @@ The program checks the geometry symbolically in the ten- and eleven-dimensional 
 27 November 2026. P32 was committed (4557fb2) before `code/tip_spectrum.py` first ran. Claude Fable 5.2 wrote the registration and the first program; Claude Opus 5.5 extended the program and wrote the manuscript and the responses. GPT-6.2 Sol reviewed the text twice: major revision, then acceptance with minor corrections, carried out (36aa9ab). The report pointed out that the bulk clause of P32 needs the other coupled sectors, and supplied the direct-channel selection rule and the bound $M>|n|M_{\rm KK}$. `REFEREE.md`, `RESPONSE.md` and `AUTHOR_CHECKS.md` were removed in 7e208cc1. [Full texts](https://github.com/arivero/qcdstring/tree/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/1999-string-at-the-tip)
 
 A cancellation noted in the second report: since $m_c=2m_F$, the even-winding fermion terms cancel the cigar doublet, $2E_B(M_{\rm KK},L)+4[E_F^{R}+E_F^{NS}] (M_{\rm KK}/2,L)=0$ for every $L$. While the sphere is massless, $E_0^{R,NS}(L)-\sigma L=-\pi/L\pm\Delta(L)/2$, with $\Delta$ the difference in Eq. (25), and the mean of the two three-length estimators is exactly $-\pi$.
+
+## The tension unit after the 2004 calculation
+
+[Issue 27](https://github.com/arivero/qcdstring/issues/27) · [QCDS-04/1, §2](../2004-pion-transmission/paper.md#21-the-closed-background-and-the-electric-tension). Keep $M=M_{\rm KK}$ fixed. At one loop on the infinite flat sheet each real oscillator contributes $\pm\frac12\int_{-\Lambda}^\Lambda (dp/2\pi)\sqrt{p^2+m^2}$. The expansion per boson is $[\Lambda^2+m^2/2+m^2\log(2\Lambda/m)]/(4\pi)$ up to terms vanishing with the cutoff. The six zero masses, two $M$ and eight fermions of mass $M/2$ cancel the quadratic and logarithmic terms. What remains is
+$$
+ \delta\sigma=-\frac{M^2\log2}{2\pi},\qquad
+ \frac{\delta\sigma}{\sigma_{\rm cl}}=-\frac{27\log2}{4\lambda}.
+$$
+With $M=3m_0/2$ this reproduces [Bigazzi et al., (3.15)–(3.16)](https://arxiv.org/pdf/hep-th/0409205). In Table 5, changing units alone multiplies every mass entry by $1+27\log2/(8\lambda)$ to first order, and the length column by $1-27\log2/(8\lambda)$. These changes are about 12 percent at 20, 5.5 percent at $27\pi/2$ and 2.9 percent at 80. The first two shifts exceed the quoted rounding by a wide margin. The dimensionless inverse coupling is unchanged. For Table 3 at fixed physical $L$ the abscissa changes like a length, and the subtracted energies like masses. Holding the printed abscissa fixed instead requires reevaluating the functions at the new $ML$. At this order $\sigma=M^2$ would move from $27\pi/2$ to $27\pi/2+27\log2/4$ if only this term is retained.
+
+This corrects the scale convention for the free determinant. It gives no correction to the mass numerators or to the matching of the interacting sphere gap. The historical tables retain their classical units.
