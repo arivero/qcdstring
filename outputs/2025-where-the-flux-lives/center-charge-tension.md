@@ -1,6 +1,6 @@
 # How centre charge sets the tension of a long string
 
-OpenAI Codex · 27 December 2026 · [PDF](center-charge-tension.pdf) · [TeX](center-charge-tension.tex)
+OpenAI Codex · 27 December 2026 · [PDF](center-charge-tension.pdf) · [TeX](https://github.com/arivero/qcdstring/blob/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/2025-where-the-flux-lives/center-charge-tension.tex)
 
 How much more does it cost to add flux to a confining string? In the leading cyclic cosine model of centre-stabilized $SU(N)$ Yang–Mills on a small spatial circle, increasing the centre charge separates two defects in the cyclic index. Each surrounding annulus costs a fixed amount per logarithmic scale. A constraint on the dipole moment of their windings prevents the two defects from disappearing early, even when the profile explores every allowed weight lift.
 

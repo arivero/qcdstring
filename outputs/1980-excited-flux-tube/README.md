@@ -5,8 +5,6 @@ Slot 1980 of `OUTPUTS_PLAN.md` (ideas 001, 004, 011). Tag `y1980`.
 | File | Contents |
 |---|---|
 | `paper.md` | The paper (preprint QCDS-80/1, November 1980) |
-| `REFEREE.md` | Cold referee report for the second line |
-| `RESPONSE.md` | Reply to the referee and the changes made |
 | `code/` | Every program behind a number in the paper |
 | `results/` | Raw outputs (NPZ, JSON), `analysis80.txt` (printout of `code/analyze80.py`), `checks80.txt` |
 | `figures/` | The three figures |

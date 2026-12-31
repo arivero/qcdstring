@@ -1,6 +1,6 @@
 # From endpoint forces to string oscillators and finite-length energy
 
-*OpenAI Codex · 27 December 2026* · [PDF](force-oscillators.pdf) · [LaTeX](force-oscillators.tex)
+*OpenAI Codex · 27 December 2026* · [PDF](force-oscillators.pdf) · [LaTeX](https://github.com/arivero/qcdstring/blob/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/2025-where-the-flux-lives/force-oscillators.tex)
 
 How much of a quantized string can one recover by pulling its ends? The [two-point result](https://github.com/arivero/qcdstring/blob/215ec47a3fe851d3fd15e77910f1b9ddf46c5a5b/outputs/2025-where-the-flux-lives/flight-time.md) fixed leading frequency weights. A two-point signal at $2\pi/R$ need not identify the number of states there. This paper gives hypotheses under which one can count independent states, predict their responses in a thermal ensemble and bound the first force correction.
 

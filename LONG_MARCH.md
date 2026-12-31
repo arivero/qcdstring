@@ -59,7 +59,7 @@ to rederive.
   which a magnetic description explains confinement. This realizes the
   dual-superconductor idea of 't Hooft and Mandelstam. Identifying a
   four-dimensional flux sector with an IIB $(p,q)$ string would require
-  a map of charges in a specified background. [Seiberg and Witten (1994)](https://arxiv.org/abs/hep-th/9407087) · [Idea 019](ideas/019-k-strings-are-pq-strings.md)
+  a map of charges in a specified background. [Seiberg and Witten (1994)](https://arxiv.org/abs/hep-th/9407087) · [Idea 019](ideas/README.md#ideas-without-a-file)
 * **T-duality.** A circle of radius $R$ is dual to one of radius
   $\alpha'/R$. In the four-dimensional D4 construction the spatial
   compactification circle fixes a Kaluza–Klein scale. The circumference
@@ -70,7 +70,7 @@ to rederive.
   an M2 ending on a fivebrane. Its center charge follows from the allowed
   membrane boundaries. Interpreting the circle radius as a tube width
   would require a calculation of the transverse flux profile.
-  [Witten (1997), §3.1](https://arxiv.org/pdf/hep-th/9706109#page=14) · [Idea 018](ideas/018-the-flux-tube-as-a-membrane.md)
+  [Witten (1997), §3.1](https://arxiv.org/pdf/hep-th/9706109#page=14) · [Idea 018](ideas/README.md#ideas-without-a-file)
 * **Heterotic-Type I.** Open-string flavour at the ends versus internal
   current algebra on a closed string. For the flux tube: quarks at the
   ends versus an internal sector carried along the tube. `ideas/020`.

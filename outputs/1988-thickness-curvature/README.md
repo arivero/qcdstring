@@ -17,13 +17,10 @@ code. The 91 author checks are not independent replications.
 | File | Purpose |
 |---|---|
 | `paper.md`, `paper.pdf` | Article, derivations, scope, references and memory account |
-| `PLAN.md` | Bounded task and completion criteria |
 | `code/thickness88.py` | Independent checks, numerical tables and scientific figures |
 | `code/check_document.py`, `code/build.py` | Publication consistency and PDF build |
 | `results/`, `figures/` | Stored calculations, environment, tables and generated figures |
 | `SOURCES.md`, `sources.tsv` | Bibliography and actual reading coverage |
-| `AUTHOR_CHECKS.md` | Validation and unresolved physical limitations |
-| `REFEREE.md`, `RESPONSE.md` | Independent report, its scope and the four author revisions |
 
 From this directory, with Python 3, NumPy, SciPy, SymPy, mpmath, Matplotlib,
 Pandoc and XeLaTeX:
@@ -38,7 +35,7 @@ The programs also work from another current directory. No earlier simulation
 or second-line file is changed. The downloaded historical scan is kept in
 the ignored source library and is not redistributed.
 
-The 20 November 2026 second referee also hand-checked the scalar-curvature vacuum shift and table entries. The subsequent revision identifies the 1988 finite-width calculations of Maeda–Turok and Gregory in the period bibliography. [Source record](SOURCES.md) · [Joint review response](../1991-vortex-pseudoscalar/RESPONSE.md#response-to-the-joint-review-of-20-november-2026)
+The 20 November 2026 second referee also hand-checked the scalar-curvature vacuum shift and table entries. The subsequent revision identifies the 1988 finite-width calculations of Maeda–Turok and Gregory in the period bibliography. [Source record](SOURCES.md) · [Joint review response](../1991-vortex-pseudoscalar/README.md#review-history)
 
 ## Review history
 

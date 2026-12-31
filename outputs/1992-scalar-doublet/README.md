@@ -1,6 +1,6 @@
 # QCDS-92/1 · Two scalar poles from a single vortex shape resonance
 
-November 1992, regular biennial article. A relaxed neutral field mixes with the charged shape vibration of a critical Abelian vortex. Their masses split by $w m_\gamma+O(w^2m_\gamma)$, and each takes half of the original two-phonon trace residue as $w\downarrow0$. The Seiberg–Witten electric-string interpretation belongs to 1994. [Manuscript](paper.md) · [PDF](paper.pdf) · [Independent referee](REFEREE.md) · [Response](RESPONSE.md)
+November 1992, regular biennial article. A relaxed neutral field mixes with the charged shape vibration of a critical Abelian vortex. Their masses split by $w m_\gamma+O(w^2m_\gamma)$, and each takes half of the original two-phonon trace residue as $w\downarrow0$. The Seiberg–Witten electric-string interpretation belongs to 1994. [Manuscript](paper.md) · [PDF](paper.pdf)
 
 | Result | Novelty judgment |
 |---|---|
@@ -18,7 +18,7 @@ python3 code/check_article.py
 python3 code/build.py
 ~~~
 
-The solver includes the reflected deformation, radial mesh and outer-radius comparisons, fixed and joint neutral detuning, and windings two and three. [Numerical printout](results/trace-spectrum.json) · [Checks](AUTHOR_CHECKS.md)
+The solver includes the reflected deformation, radial mesh and outer-radius comparisons, fixed and joint neutral detuning, and windings two and three. [Numerical printout](results/trace-spectrum.json)
 
 ## Review history
 

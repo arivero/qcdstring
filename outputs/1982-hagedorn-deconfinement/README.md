@@ -5,8 +5,6 @@ Slot 1982 of `OUTPUTS_PLAN.md` (ideas 005, 009; also 001). Tag `y1982`.
 | File | Contents |
 |---|---|
 | `paper.md` | The paper (preprint QCDS-82/1, November 1982) |
-| `REFEREE.md` | Cold referee report for the second line |
-| `RESPONSE.md` | Reply to the referee and the changes made |
 | `code/` | Every program behind a number in the paper |
 | `results/` | Raw outputs (NPZ, JSON), `analysis82.txt` (printout of `code/analyze82.py`), `hagedorn.txt`, `gauge_check.txt`, `checks82.txt`, `pilots/` |
 | `figures/` | The three figures |

@@ -5,8 +5,6 @@ Slot 1976 of `OUTPUTS_PLAN.md` (ideas 001, 004, 009). Tag `y1976`.
 | File | Contents |
 |---|---|
 | `paper.md` | The paper (preprint QCDS-76/1, November 1976) |
-| `REFEREE.md` | Cold referee report for the second line |
-| `RESPONSE.md` | Reply to the referee and the changes made |
 | `code/` | Every program behind a number in the paper |
 | `results/` | Raw outputs (JSON, NPZ) and `analysis.txt`, the printout of `code/analyze.py` |
 | `figures/` | The three figures |

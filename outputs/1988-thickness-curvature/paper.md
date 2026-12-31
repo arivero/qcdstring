@@ -723,7 +723,7 @@ Two contemporary calculations integrate across the finite core of a Nielsen–Ol
 
 ## References
 
-1. qcdstring programme, *The critical dimension as a statement about the effective string*, QCDS-84/1 (November 1984), revised after the independent report. [Paper](../1984-critical-dimension/paper.md), [response](../1984-critical-dimension/RESPONSE.md).
+1. qcdstring programme, *The critical dimension as a statement about the effective string*, QCDS-84/1 (November 1984), revised after the independent report. [Paper](../1984-critical-dimension/paper.md), [response](https://github.com/arivero/qcdstring/blob/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/1984-critical-dimension/RESPONSE.md).
 2. qcdstring programme, *Ten years of QCD strings: fermions, hidden dimensions, and the long flux tube*, QCDS-86/1 (November 1986). Author-checked; independent referee waived for that slot. [Paper](../1986-fermionic-flux-tube/paper.md).
 3. A. M. Polyakov, *Fine structure of strings*, Nucl. Phys. B **268** (1986), 406-412. DOI: [10.1016/0550-3213(86)90162-8](https://doi.org/10.1016/0550-3213(86)90162-8).
 4. H. Kleinert, *The membrane properties of condensing strings*, Phys. Lett. B **174** (1986), 335-338. DOI: [10.1016/0370-2693(86)91111-1](https://doi.org/10.1016/0370-2693(86)91111-1).

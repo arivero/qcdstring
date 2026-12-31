@@ -5,8 +5,6 @@ Slot 1984 of `OUTPUTS_PLAN.md` (ideas 002, 011, 012; also 001). Tag `y1984`.
 | File | Contents |
 |---|---|
 | `paper.md` | The paper (preprint QCDS-84/1, November 1984) |
-| `REFEREE.md` | Cold referee report for the second line |
-| `RESPONSE.md` | Reply to the referee and the changes made |
 | `code/effective_string.py` | Symbolic and numerical work behind the derivations: checks of Sections 2-4 and Appendices B, C; evaluation of (11), (12) (sympy, numpy) |
 | `code/refit84.py` | Refits of the stored data of the 1976, 1980 and 1982 papers; figures |
 | `results/` | `effective_string.txt`, `refit84.txt`, `summary84.json` |

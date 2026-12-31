@@ -1,6 +1,6 @@
 # What does a common transverse displacement measure?
 
-*OpenAI Codex · 28 December 2026* · [PDF](common-displacement.pdf) · [LaTeX source](common-displacement.tex)
+*OpenAI Codex · 28 December 2026* · [PDF](common-displacement.pdf) · [LaTeX source](https://github.com/arivero/qcdstring/blob/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/2025-where-the-flux-lives/common-displacement.tex)
 
 **Result.** In the stationary four-dimensional Wilson experiment, move both long lines in the same transverse direction. The leading normalized frequency dependence is $1-2\tanh(x/2)/x$ for the subtracted observable below, $x=kR$. This follows from the causal force result with its compact Euclidean pulse hypothesis. A first finite-length prediction for a matched area sheet is a logarithmic increment $\log 2/\pi$ from three lengths. Two frequencies instead measure the Casimir coefficient. An independent projection combining the two Hessians cancels the entire singular image contribution before it is integrated. At zero frequency the latter test has a lower bound under the recent four-force condition without using the area expansion.
 

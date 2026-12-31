@@ -11,7 +11,7 @@ October 1999, odd-year supplement to QCDS-98/1. In the compactified D4 construct
 | Spin difference $(8M_{\rm KK}/\pi)\sum_{w\,{\rm odd}}K_1(wM_{\rm KK}L/2)/w$, the saddle condition $L>2\pi/M_{\rm KK}$, the three-length estimator and the realization of P21 | Derived here for free massive fields at quadratic order on the common $\tau$-cigar branch. The saddle comparison uses the published entropy law of near-extremal fivebranes. Significant inside the programme: it realizes the massive case of the 1986 diagnostic. |
 | Bound $M>|n|M_{\rm KK}$ and the charged tensor glueball at $2.1775\,M_{\rm KK}$; no charged bulk emission in that tower | Derived here for the transverse-traceless polarization only; the bound was supplied by the referee. The neutral levels agree with the later tables of Brower, Mathur and Tan (2000). The registered clause about the lightest charge-one scalar needs the other coupled bulk sectors and remains open. |
 
-All results are unreviewed by humans. The independent referee is a language model reading the paper as text. [Referee](REFEREE.md) · [Response](RESPONSE.md) · [Author checks](AUTHOR_CHECKS.md) · [Sources](SOURCES.md)
+All results are unreviewed by humans. The independent referee is a language model reading the paper as text. [Sources](SOURCES.md)
 
 ## Reproduction
 

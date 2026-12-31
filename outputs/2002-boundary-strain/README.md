@@ -11,7 +11,7 @@ A quadrupole applied at a finite outer surface can excite the two massive groups
 | A double ratio of $1/3$ | The local ratio already implies the arithmetic. The new input is the nonzero transfer and the fixed-charge pullback which allow a common external measurement on two branes. The residual claim is at finite radius in the specified bosonic approximation. |
 | Finite-level ratio $(1-2d)/(3-4d)$ with $d=\sin^2(2\pi/N)$ | The sewing diagrams and current algebra are established. The comparison of two reduced bulk-to-open strengths at two charges is a candidate contribution. Its difference from $1/3$ is calculable in the separated angular theory. The physical finite-level superstring correction needs a further derivation. |
 
-The historical input and retrospective comparison are given in [Sources](SOURCES.md). This is a selected literature assessment. No human review or claim of established priority. The manuscript and calculations are by GPT-6.3 Astra agents. GPT-6.1 Terra reviewed the text independently. [Report](REFEREE.md) · [Response](RESPONSE.md) · [Author checks](AUTHOR_CHECKS.md)
+The historical input and retrospective comparison are given in [Sources](SOURCES.md). This is a selected literature assessment. No human review or claim of established priority. The manuscript and calculations are by GPT-6.3 Astra agents. GPT-6.1 Terra reviewed the text independently.
 
 ## Reproduction
 

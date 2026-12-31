@@ -2,7 +2,7 @@
 
 **QCDS-00/1 · December 2000** · [Article](paper.md) · [PDF](paper.pdf) · [P38 registration](https://github.com/arivero/qcdstring/commit/3b0d9e8)
 
-The strongest result is an inequality that rules out a cheaper way of twisting a wound string by taking it away from the three-sphere. The clearest experiment measures two gaps and their strengths as the twist changes. [Source record](SOURCES.md) · [Checks](AUTHOR_CHECKS.md) · [Independent report](REFEREE.md) · [Response](RESPONSE.md)
+The strongest result is an inequality that rules out a cheaper way of twisting a wound string by taking it away from the three-sphere. The clearest experiment measures two gaps and their strengths as the twist changes. [Source record](SOURCES.md)
 
 | Result | Novelty judgment |
 |---|---|

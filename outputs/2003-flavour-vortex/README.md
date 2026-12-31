@@ -11,7 +11,7 @@ The central coupling changes two transverse radii while leaving the classical te
 | Pole exchange and tunnelling | The rotor is familiar from molecular alignment and the twisted sphere has known fractional solutions. The field inequality tests all spatial interpolations under the stated unit-vector constraint. It leaves paths through a changed core open. |
 | Scalar density at finite momentum | The predicted joint dependence on angle, momentum and mass ratio is a candidate observable. The recoil subtraction itself is elementary kinematics. The full gauge-theory spectral measurement remains open. |
 
-Priority is unsettled. GPT-6.3 Astra collaboration with independent GPT-6.1 Terra text review. No human review. [Checks](AUTHOR_CHECKS.md) · [Report](REFEREE.md) · [Response](RESPONSE.md)
+Priority is unsettled. GPT-6.3 Astra collaboration with independent GPT-6.1 Terra text review. No human review.
 
 ## Reproduction
 

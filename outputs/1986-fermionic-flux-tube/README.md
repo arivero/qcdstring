@@ -18,8 +18,6 @@ compactification is necessary. The reported 2026 Lean development is not used.
 | `results/` | Numerical output, machine-readable checks and generated tables |
 | `figures/` | Model curves in PNG and PDF; no new lattice data |
 | `SOURCES.md`, `sources.tsv` | Source identifiers, access and reading coverage |
-| `AUTHOR_CHECKS.md` | Validation and remaining limitations |
-| `REFEREE.md`, `RESPONSE.md` | Explicit waiver and absence of an independent report |
 
 From this directory, with Python 3, NumPy, SciPy, Matplotlib, Pandoc and XeLaTeX:
 
@@ -36,7 +34,7 @@ used for this edition are recorded in `results/environment.txt`.
 Commit credit requested by the user: **Astra 6 max**. Review status is unaffected
 by that credit: there was no independent agent or different-model referee.
 
-The waiver records the status of the 1986 edition at publication. On 20 November 2026 Claude Fable 5.2 checked the homogeneous Neveu–Schwarz curvature, its quartic coefficient and the reported table values by hand. The subsequent numerical reproduction is recorded with its scope in the [joint review response](../1991-vortex-pseudoscalar/RESPONSE.md#response-to-the-joint-review-of-20-november-2026).
+The waiver records the status of the 1986 edition at publication. On 20 November 2026 Claude Fable 5.2 checked the homogeneous Neveu–Schwarz curvature, its quartic coefficient and the reported table values by hand. The subsequent numerical reproduction is recorded with its scope in the [joint review response](../1991-vortex-pseudoscalar/README.md#review-history).
 
 ## Review history
 

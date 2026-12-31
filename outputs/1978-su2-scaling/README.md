@@ -5,8 +5,6 @@ Slot 1978 of `OUTPUTS_PLAN.md` (idea 004, with the hadron checks of 009). Tag `y
 | File | Contents |
 |---|---|
 | `paper.md` | The paper (preprint QCDS-78/1, November 1978) |
-| `REFEREE.md` | Cold referee report for the second line |
-| `RESPONSE.md` | Reply to the referee and the changes made |
 | `code/` | Every program behind a number in the paper |
 | `results/` | Raw outputs (JSON), `analysis78.txt` (printout of `code/analyze78.py`), `checks78.txt` |
 | `figures/` | The three figures |

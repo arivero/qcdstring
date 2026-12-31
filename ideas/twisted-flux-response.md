@@ -6,7 +6,7 @@ $$
 $$
 This compares three measurements in the same box. Neither the jump density nor the string tension enters. We also give the inverse test with all fluxes, and a positive transfer model that evades the bound while preserving the charge quantization and the entire zero-angle spectrum.
 
-The motivation is the [RTN calculation of half-charge tunnelling](https://arxiv.org/abs/hep-lat/9302007) and the [volume dependence of twisted electric flux](https://arxiv.org/abs/hep-lat/9507001), both in $SU(2)$. The criterion connects this mechanism to the [question about several units of flux](014-casimir-scaling-and-k-strings.md). The [softly broken supersymmetric example](../outputs/1996-center-flux-response/paper.md) has different dynamics. Here the twist is magnetic centre flux, the angle is the Yang–Mills vacuum angle, and dynamical fundamental matter is absent.
+The motivation is the [RTN calculation of half-charge tunnelling](https://arxiv.org/abs/hep-lat/9302007) and the [volume dependence of twisted electric flux](https://arxiv.org/abs/hep-lat/9507001), both in $SU(2)$. The criterion connects this mechanism to the [question about several units of flux](README.md#ideas-without-a-file). The [softly broken supersymmetric example](../outputs/1996-center-flux-response/paper.md) has different dynamics. Here the twist is magnetic centre flux, the angle is the Yang–Mills vacuum angle, and dynamical fundamental matter is absent.
 
 ## A jump model with testable assumptions
 

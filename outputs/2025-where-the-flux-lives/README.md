@@ -102,31 +102,31 @@ For a sheet with two transverse modes the first fluctuation correction cancels t
 
 ### Short-range forces, long strings and a localized mode in SU(3)
 
-[Read the paper](gap-and-tension.md) · [PDF](gap-and-tension.pdf) · [TeX source](gap-and-tension.tex)
+[Read the paper](gap-and-tension.md) · [PDF](gap-and-tension.pdf) · [TeX source](https://github.com/arivero/qcdstring/blob/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/2025-where-the-flux-lives/gap-and-tension.tex)
 
 Why can a string pull with constant force while two neutral probes hardly interact at large distances? The paper compares how the two four-dimensional sources respond to a brief transverse displacement. A separate calculation on a small circle finds a mode bound to the fundamental string and odd under reflection of the compact direction.
 
 ### How centre charge sets the tension of a long string
 
-[Read the paper](center-charge-tension.md) · [PDF](center-charge-tension.pdf) · [TeX source](center-charge-tension.tex)
+[Read the paper](center-charge-tension.md) · [PDF](center-charge-tension.pdf) · [TeX source](https://github.com/arivero/qcdstring/blob/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/2025-where-the-flux-lives/center-charge-tension.tex)
 
 How much extra tension does a larger centre charge cost? Two cyclic cosine actions give different answers. Comparing strings of charge $\lfloor\sqrt N\rfloor$ and $\lfloor N/2\rfloor$ at the same $N$ distinguishes logarithmic growth from the square root of a logarithm.
 
 ### String excitations from causality and transverse inertia
 
-[Read the paper](flight-time.md) · [PDF](flight-time.pdf) · [TeX source](flight-time.tex)
+[Read the paper](flight-time.md) · [PDF](flight-time.pdf) · [TeX source](https://github.com/arivero/qcdstring/blob/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/2025-where-the-flux-lives/flight-time.tex)
 
 Which excitations must transmit the force between two static sources? Under a finite propagation time and a bound on the transverse inertia, the leading response at each fixed harmonic follows from the static tension. The argument allows a continuous spectrum and gives a test using smooth Wilson-loop deformations.
 
 ### From endpoint forces to string oscillators and finite-length energy
 
-[Read the paper](force-oscillators.md) · [PDF](force-oscillators.pdf) · [TeX source](force-oscillators.tex)
+[Read the paper](force-oscillators.md) · [PDF](force-oscillators.pdf) · [TeX source](https://github.com/arivero/qcdstring/blob/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/2025-where-the-flux-lives/force-oscillators.tex)
 
 How many independent states account for a peak in the endpoint response? Under the stationary force assumptions, two transverse directions supply at least two, five and ten states at the first three harmonics. The paper gives separate tests for the force correction, the energy of a winding string and the contribution of additional modes.
 
 ### What does a common transverse displacement measure?
 
-[Read the paper](common-displacement.md) · [PDF](common-displacement.pdf) · [TeX source](common-displacement.tex)
+[Read the paper](common-displacement.md) · [PDF](common-displacement.pdf) · [TeX source](https://github.com/arivero/qcdstring/blob/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/2025-where-the-flux-lives/common-displacement.tex)
 
 Move both ends of a Wilson pair in the same direction. The leading frequency response tests the causal force spectrum. A comparison across three lengths isolates a logarithm in the matched area model, while adding the opposite-end response probes the stress carried by soft modes.
 

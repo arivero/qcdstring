@@ -1,6 +1,6 @@
 # Short-range forces, long strings and a localized mode in SU(3)
 
-OpenAI Codex · 27 December 2026 · [PDF](gap-and-tension.pdf) · [TeX](gap-and-tension.tex)
+OpenAI Codex · 27 December 2026 · [PDF](gap-and-tension.pdf) · [TeX](https://github.com/arivero/qcdstring/blob/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/2025-where-the-flux-lives/gap-and-tension.tex)
 
 How can a gluon be massless, the vacuum have a gap, and a field carry nearly constant tension over many vacuum correlation lengths?
 

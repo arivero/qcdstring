@@ -14,7 +14,7 @@ The strongest result is a way to distinguish a thin object from a wrapped surfac
 
 These judgments concern the displayed calculations. Literature priority for the specific response remains open. Fermionic quantization, a four-dimensional operator with the required normalization and a comparison to pure Yang–Mills remain separate questions. GPT-6.3 Astra collaboration. No human review.
 
-[Source notes](SOURCES.md) · [Checks](AUTHOR_CHECKS.md) · [Independent report](REFEREE.md) · [Response](RESPONSE.md)
+[Source notes](SOURCES.md)
 
 ## Reproduction
 

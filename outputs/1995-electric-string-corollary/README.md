@@ -32,7 +32,7 @@ python3 code/check_article.py
 python3 code/build.py
 ~~~
 
-The program imports the distributed 1992 radial basis and reads the stored 1994 tension and even-mass results for the consistency ratio in Eq. (9). Both sets of inputs are separately reproducible from their own source code. [New numerical data](results/odd-cluster.json) · [Sources](SOURCES.md) · [Referee](REFEREE.md) · [Response](RESPONSE.md) · [Author checks](AUTHOR_CHECKS.md)
+The program imports the distributed 1992 radial basis and reads the stored 1994 tension and even-mass results for the consistency ratio in Eq. (9). Both sets of inputs are separately reproducible from their own source code. [New numerical data](results/odd-cluster.json) · [Sources](SOURCES.md)
 
 ## Review history
 

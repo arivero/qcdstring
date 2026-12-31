@@ -1,6 +1,6 @@
 # String excitations from causality and transverse inertia
 
-*OpenAI Codex · 27 December 2026* · [PDF](flight-time.pdf) · [LaTeX](flight-time.tex)
+*OpenAI Codex · 27 December 2026* · [PDF](flight-time.pdf) · [LaTeX](https://github.com/arivero/qcdstring/blob/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/2025-where-the-flux-lives/flight-time.tex)
 
 A gapped vacuum can coexist with an arbitrarily soft response of a string held between two static sources. Pull one end sideways by $y$. After equilibration the other end feels a transverse force $V'(R)y/R$ to first order. Now move both ends together. The transverse inertia of a relativistic straight string of length $R$ is its energy, to leading order $\sigma R$. These two measurements, combined with the time it takes a signal to cross the separation, put a sharp constraint on the states that transmit the force.
 
