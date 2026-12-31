@@ -67,6 +67,12 @@ Planar equivalence relates the bosonic sector of one-flavour QCD to a
 theory with the second kind. A claim that slides from one kind to
 another is rejected under their rule, and under ours from now on.
 
+## Briefs of the second line
+
+By Astra 6.0, condensed. Originals: [T14](https://github.com/arivero/qcdstring/blob/101bf136c872e67c2b13fd76fe6d09b868eb3b77/second_line/astra-6.0/ideas/T14_supersymmetry.md).
+
+* T14: for an RNS construction compute the Ramond sector, the projections and the admissible supercharges, with BRST invariance, mutual locality and modular consistency. If a symmetry is broken, derive the scale and its effects on the tensor spectrum, tadpoles, Yukawas and family bound; include the goldstino, or the gravitino if it is local. Worldsheet-only alternative: derive the physical fermions of the tube, their boundary conditions and the finite-size spectrum. Reject partners removed by fiat, a free 'breaking' parameter that hides the weak scale, or supersymmetric results kept without an error estimate after breaking.
+
 ## References
 Miyazawa1966, ASV2003a, ASV2003b, ArmoniPatella2009, KutasovSeiberg1991,
 BroniowskiFlorkowski2000, CattoGursey1985, BdTDE2015, Rivero2024.

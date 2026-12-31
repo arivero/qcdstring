@@ -23,16 +23,12 @@ There is also an independent existence question: can finite-tension, interacting
 | [ASSUMPTIONS.md](ASSUMPTIONS.md) | Meaning of “not gravity,” historical rules and standards of evidence |
 | [IDEA_REGISTER.md](IDEA_REGISTER.md) | Fourteen tests, dependencies and stopping conditions |
 | [notes/SPIN2_AND_SUPERSYMMETRY.md](notes/SPIN2_AND_SUPERSYMMETRY.md) | Tensor origin, worldsheet/spacetime supercharges and a smooth confining benchmark |
-| [calculations/SPIN_SUSY_RESULTS.md](calculations/SPIN_SUSY_RESULTS.md) | Reproduced D4 tensor eigenvalue, Rayleigh check and worldsheet finite-size controls |
 | [notes/FLAVOUR_AND_SCALES.md](notes/FLAVOUR_AND_SCALES.md) | Rank-one Yukawas, conditional 3–8 family interval, flux bounds and threshold derivations |
-| [calculations/FLAVOUR_RESULTS.md](calculations/FLAVOUR_RESULTS.md) | Twenty-two executed flavour and scale checks |
 | [notes/TENSOR_TOY_MODEL.md](notes/TENSOR_TOY_MODEL.md) | Worked example: a bulk tensor equation with a gapped four-dimensional spectrum |
 | [notes/DERIVATIONS.md](notes/DERIVATIONS.md) | Short calculations underlying the programme |
-| [calculations/RESULTS.md](calculations/RESULTS.md) | Executed numerical and algebraic sanity checks |
 | [REFERENCES.md](REFERENCES.md) | Sources separated into pre-1975 foundations and theoretical imports |
-| [DECISION_LOG.md](DECISION_LOG.md) | Current decisions, unresolved questions and the next work session |
 
-Each file in the ideas directory is an executable research brief: a question, calculation, deliverable, and condition for abandoning that route. “Executable” here means specific enough to work on; most calculations remain proposed.
+The fourteen research briefs T01 to T14 (question, calculation, deliverable and condition for abandoning the route) are condensed in the files of `ideas/` at the root of the repository; [IDEA_REGISTER.md](IDEA_REGISTER.md) links each one. Most of their calculations remain proposed.
 
 ## What has actually been done
 

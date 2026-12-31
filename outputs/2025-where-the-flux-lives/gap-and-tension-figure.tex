@@ -1,0 +1,38 @@
+\documentclass[border=4pt]{standalone}
+\usepackage{amsmath,amssymb,tikz}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm, font=\small\sffamily]
+\definecolor{ink}{HTML}{172F4D}
+\definecolor{flux}{HTML}{B74518}
+\definecolor{cut}{HTML}{007669}
+\foreach \offset in {0,7.6}{
+ \begin{scope}[xshift=\offset cm]
+ \fill[ink!3,rounded corners=3pt] (0,0) rectangle (7.2,3.8);
+ \ifdim\offset pt=0pt
+ \node[ink,anchor=west,font=\small\sffamily\bfseries] at (.23,3.42){Two compact colour singlets};
+ \foreach \x in {1.15,6.05}{
+  \foreach \r/\o in {1.15/6,.93/12,.71/23,.50/45}{
+   \fill[flux!\o] (\x,2) circle (\r);
+  }
+  \fill[ink] (\x-.2,2) circle (.106);
+  \fill[white,draw=ink,line width=.9pt] (\x+.2,2) circle (.106);
+ }
+ \node[ink,align=center] at (3.6,.41){Residual force falls with separation.};
+ \node[cut,align=center,font=\footnotesize\sffamily] at (4.3,2.38){small\\stress};
+ \else
+ \node[ink,anchor=west,font=\small\sffamily\bfseries] at (.23,3.42){One unscreened pair};
+ \foreach \r/\o in {.83/6,.65/12,.50/24,.36/38,.23/58,.12/82}{
+  \draw[flux!\o,line width=2*\r cm,line cap=round] (1.15,2)--(6.05,2);
+ }
+ \fill[ink] (1.15,2) circle (.13);
+ \fill[white,draw=ink,line width=1.1pt] (6.05,2) circle (.13);
+ \draw[ink,very thick,->] (1.5,2)--(2.4,2);
+ \draw[ink,very thick,->] (5.7,2)--(4.8,2);
+ \node[ink] at (3.6,.41){Integrated stress approaches $\sigma$.};
+ \node[cut,anchor=west,font=\footnotesize\sffamily] at (3.67,2.76){flux tube};
+ \fi
+ \draw[cut,thick,dashed] (3.6,.88)--(3.6,3.08);
+ \end{scope}
+}
+\end{tikzpicture}
+\end{document}

@@ -158,4 +158,4 @@ This does not compute fπ in many-flavour QCD, where the phase can change. It ru
 
 Choose one candidate with a computable leading Yukawa and discrete chiral spectrum. Evaluate its kinetic terms, flux budget and gauge coupling along the nongravitational limit. Then calculate its symmetry-breaking vacuum and thresholds. The point is to see whether the same restricted data determine family number, Yukawa hierarchy and scale ratio. The arithmetic above identifies several false shortcuts and a conditional link worth pursuing; it does not establish that the required construction exists.
 
-Run `python3 calculations/flavour_checks.py` from the project root. Numerical output is in [FLAVOUR_RESULTS.md](../calculations/FLAVOUR_RESULTS.md) and [flavour_results.json](../calculations/flavour_results.json).
+Run `python3 calculations/flavour_checks.py` from the project root. Numerical output is in [flavour_results.json](../calculations/flavour_results.json).

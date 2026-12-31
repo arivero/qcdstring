@@ -34,3 +34,14 @@ floating-point summation order.
 
 98 of 100 CDC 7600 hours with the referee checks and the pilot runs
 (Appendix A of the paper; pilot scripts in `code/pilots/`).
+
+## Review history
+
+6 November 2026. A fresh agent acting for the second line reviewed the draft and asked for a major revision: correlated fits, endpoint operators and the model error of charmonium. The revision and the response came the same day (682c9e9). Report and response were removed in <commit>. [Full texts](https://github.com/arivero/qcdstring/tree/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/1976-flux-tube-casimir)
+
+The referee's own numbers that the paper does not give:
+
+* Z2 heat bath with a site-parity checkerboard and a direct correlator, sharing no code with ours, 8 chains of 10⁴ sweeps. At β = 0.73, V(1–4) = 0.12810(19), 0.20535(48), 0.26660(95), 0.32258(182), with pulls +0.8, +0.5, +0.3, +0.6 against Table 5. At β = 0.70 and R ≤ 3 the pulls are +0.7, −0.6, −0.2. In the cost model of the paper this takes 7 hours and, per hour, beats two-level averaging for R ≤ 4.
+* Jackknife errors are steady for blocks of 1 to 10 configurations. Whole-chain blocks give up to 35% more at R ≥ 6.
+* The local coefficient at R√σ ≈ 0.65 is 0.0740(21) at β = 0.73 and 0.0634(9) at β = 0.70 in the first draft, a scaling violation of 4.6σ.
+* Numerov shooting reproduces both charmonium fits to 0.1 MeV.

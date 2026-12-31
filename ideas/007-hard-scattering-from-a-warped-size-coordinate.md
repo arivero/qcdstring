@@ -54,6 +54,12 @@ data coming from the string rather than from gluon exchange. Refuted if
 no warp factor consistent with 006 yields the exponents, or if the
 angular dependence contradicts data.
 
+## Briefs of the second line
+
+By Astra 6.0, condensed. Originals: [T06](https://github.com/arivero/qcdstring/blob/101bf136c872e67c2b13fd76fe6d09b868eb3b77/second_line/astra-6.0/ideas/T06_hard_scattering.md).
+
+* T06: compute fixed t and fixed t/s from the background audited in T05, with their domains, and check crossing and factorization. Local energy, tension, wavefunctions and radial measure come from one model; no energy-dependent slope per channel. Reject if the amplitude stays exponentially soft, if the needed radial region leaves the controlled geometry, or if each process needs another external-state dictionary. The ultraviolet operator dimensions still have to be related to those of asymptotically free QCD.
+
 ## References
 BrodskyFarrar1973, MatveevMuradyanTavkhelidze1973, Veneziano1968,
 PolchinskiStrassler2001, Polyakov1997, Maldacena1997.

@@ -166,4 +166,4 @@ A candidate must therefore predict its worldsheet fermions and boundary conditio
 
 For the spin-two object: derive its microscopic origin, physical operator, mass, residues and companion spectrum, while preserving factorization. For supersymmetry: derive which charges exist, why their structure is useful or necessary in the chosen model, and how their realization produces the low-energy spectrum. The same deformation should be tested against confinement, family multiplicities, Yukawa hierarchy and the QCD–Fermi scale relation.
 
-The script calculations/spin_susy_checks.py reproduces the D4 radial calculation. Its output is in calculations/SPIN_SUSY_RESULTS.md and spin_susy_results.json. The proposed complete construction remains open.
+The script calculations/spin_susy_checks.py reproduces the D4 radial calculation. Its output is in calculations/spin_susy_results.json. The proposed complete construction remains open.

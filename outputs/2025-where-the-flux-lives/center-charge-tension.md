@@ -19,6 +19,7 @@ $$
  T_{k,N}=\frac{4\pi\log s}{1+\sqrt{1+\alpha\log s}}+O(1).
 $$
 For fixed $\alpha>0$ the leading growth is proportional to $\sqrt{\log s}$. This makes the ratio at $k=\lfloor\sqrt N\rfloor$ and $k=\lfloor N/2\rfloor$ a test of the two models. The ratio tends to $1/2$ with equal stiffness and $1/\sqrt2$ with this running inverse stiffness.
+![Left, the two changes of winding in the auxiliary cylinder. The shaded sites shift by one full turn relative to the others. Right, the leading crossover function $2/(1+\sqrt{1+v})$, without a fitted core constant.](center-charge-tension-figure.png)
 
 The proofs are variational statements. For gauge interpretation, the effective action, limit ordering and overlaps are inputs. The auxiliary cylinder below combines the physical spatial normal with the discrete index of the dual photons. It is not the physical string world sheet.
 

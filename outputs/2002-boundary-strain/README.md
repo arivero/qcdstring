@@ -25,3 +25,9 @@ python3 code/disk.py > results/disk.txt
 python3 code/ward.py > results/ward.txt
 python3 ../build_article.py .
 ~~~
+
+## Review history
+
+12 December 2026. GPT-6.1 Terra reviewed the text twice: major revision with five requests, then acceptance after one clarification below (8.1b) (bbafd7d). `REFEREE.md`, `RESPONSE.md` and `AUTHOR_CHECKS.md` were removed in <commit>. [Full texts](https://github.com/arivero/qcdstring/tree/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/2002-boundary-strain)
+
+A follow-up the referee asked for and nobody has done: with explicit conventions, compute the normalized one-bulk/one-boundary coefficients and the descendant norms for both modules ($J=1,2$) at two boundary labels, as a test of (8.5).

@@ -98,24 +98,7 @@ For a fibre-constant harmonic $Y_{\ell m}$ of the base two-sphere, the equation 
 
 The real transformation of Gürsoy and Núñez consists of a T-duality, a shift and a second T-duality on the azimuths $(\varphi,\widetilde\varphi)$. The string-frame metric on ordinary spacetime and the radial term $e^\Phi b^2d\rho^2$ stay fixed as the internal metric, dilaton and antisymmetric two-form change. A static F-string therefore still has tension $\sigma$ at every point of the deformed tip three-sphere. The radial proper distance to this locus is $b\int_0^\rho e^{\Phi(s)/2}\,ds$, with the original $\Phi$, as before. Smoothness and the dependence of the tension on squared normal distance give the same three normal masses. The internal two-form gives no static potential. The deformed angular metric can change the rotor and its degeneracies; the polar energies given above refer to the round, undeformed tip. [Deformed metric, Eqs. (5.78) and (5.86)–(5.88)](https://arxiv.org/pdf/hep-th/0505100#page=26)
 
-Let $g$ be the original string metric with vanishing NS two-form, and take $\Gamma^{\varphi\widetilde\varphi}=-\Gamma^{\widetilde\varphi\varphi}=\gamma$ as the only nonzero components of the deformation bivector, in consistent string units. The transformed fields obey $g_\gamma+B_\gamma=(g^{-1}+\Gamma)^{-1}$ and
-
-$$
-g_\gamma^{-1}=g^{-1}-\Gamma g\Gamma,\qquad
-e^{-2\Phi_\gamma}\sqrt{|g_\gamma|}=e^{-2\Phi}\sqrt{|g|}.
-$$
-
-For any $f$ independent of both azimuths, $\Gamma\,df=0$. Hence the complete Einstein-frame flux density $e^{-2\Phi}\sqrt{|g|}\,g^{-1}df$, the external mass term and the norm are invariant, with the off-diagonal twist connections included. In particular $f=u(\rho)\cos\theta$ is neutral under the deformed torus, internally varying and orthogonal to the angular constant. Its full two-derivative spectrum retains the undeformed edge $M_*=1/b$, and $m_B/M_*=2\sqrt2/3$. The published charged mass shifts and changes in cycle volume are compatible with this neutral channel. [Torus transformation, §2](https://arxiv.org/pdf/hep-th/0502086#page=4) · [Dipole deformation and selected Kaluza–Klein observables, §5.3](https://arxiv.org/pdf/hep-th/0505100#page=31)
-
-One can avoid assuming the supergravity description up the full ultraviolet throat. Take a normalized angular profile $Y_{10}$ and set $u=\chi/\sqrt p$, where $\chi=\sqrt{2/3}\sin[\pi(\rho-1)/3]$ on $1\leq\rho\leq4$ and zero elsewhere. This continuous trial function is in the form domain. Its exact dimensionless mean squared mass is
-
-$$
-C=b^2\langle M^2\rangle
-=\int_1^4\left[\left(\chi'-\frac{p'}{2p}\chi\right)^2+
-\frac{2}{H}\chi^2\right]d\rho \simeq 3.2384429600 .
-$$
-
-For any nonnegative self-adjoint spin-two completion preserving the local quadratic form and measure on the interval and admitting this trial function, its spectral measure satisfies $\Pr(b^2M^2>2C)\leq1/2$. At least half the spectral weight of this prepared bulk probe lies below $2.545/b$, also when the completion mixes angular modes outside the interval. This bounds the response of the specified bulk wave packet; measuring a Wilson-loop residue would require its separate coupling. The argument applies wherever the indicated finite region has a controlled description. For example, take $g_0$ small and $\lambda_t$ large with $\gamma g_0b^2$ fixed and finite. At fixed cap tension normalization the bound is $2.545\sqrt{2\pi/\lambda_t}$ in units of $\sqrt\sigma$. A different fixed interval of nonzero width gives another finite bound.
+A real dipole deformation leaves every profile independent of both azimuths untouched: $\Gamma\,df=0$, and with $g_\gamma^{-1}=g^{-1}-\Gamma g\Gamma$ and $e^{-2\Phi_\gamma}\sqrt{|g_\gamma|}=e^{-2\Phi}\sqrt{|g|}$ the flux density, the external mass term and the norm are unchanged. The channel $u(\rho)\cos\theta$ keeps the edge $1/b$, with $m_B/M_*=2\sqrt2/3$. For the $Y_{10}$ packet $u=\chi/\sqrt p$, $\chi=\sqrt{2/3}\sin[\pi(\rho-1)/3]$ on $1\le\rho\le4$, one finds $C=b^2\langle M^2\rangle\simeq3.2384429600$, and any nonnegative self-adjoint completion preserving the local form and measure there leaves at least half its spectral weight below $2.545/b$. The deformation cannot raise all the internal excitations (closed route). [Calculation](https://github.com/arivero/qcdstring/blob/101bf136c872e67c2b13fd76fe6d09b868eb3b77/ideas/wrapped-fivebrane-spectrum.md?plain=1#L101-L118) · [Torus transformation, §2](https://arxiv.org/pdf/hep-th/0502086#page=4)
 
 ## Checks and scope
 

@@ -68,46 +68,20 @@ change -pi/(12R) to -pi/(8R), and two R Majoranas to zero. The 1/R
 coefficient therefore also measures the worldsheet's fermion content
 (P18).
 
-## 1976 paper
-`outputs/1976-flux-tube-casimir/` (QCDS-76/1). Test 1 done again with three
-regulators and a harmonic chain. Test 4 done in 3d Z2: a 1/R term of Casimir
-sign is required; its fitted coefficient is 0.070-0.10 depending on the
-shortest separation, pi/24 fits from R sqrt(sigma) ~ 0.9, and pi/24 plus an
-R^-2 endpoint term fits everything. The endpoint term is new to this file:
-the claim above that the first correction is O(1/R^3) holds for the
-worldsheet interior only.
+## Papers of the series on this idea
 
-## 1980 paper
-`outputs/1980-excited-flux-tube/` (QCDS-80/1). Test 2 done in the 1973 way
-(Appendix A there). The first excitation in 3d Z2 lies far below pi/R and
-approaches the square root from above, within errors from R sqrt(sigma) ~ 1.7.
-The ground state, refitted with the 1976 data, still admits both a single 1/R
-coefficient and pi/24 with an endpoint term.
+* QCDS-76/1: tests 1 and 4. A 1/R term of Casimir sign is required; the endpoint term is discussed there.
+* QCDS-80/1: test 2. The first excitation lies far below pi/R.
+* QCDS-82/1: the closed tube. c = 2 is excluded.
+* QCDS-84/1: the L^-3 term is derived, so c = 0.99(3)(9). An R^-2 endpoint term is forbidden for a rotation-invariant source. Test 3 is answered by a proposal. The endpoint question stays open: the first gap to 1% at R sqrt(sigma) = 2.5 would decide.
 
-## 1982 paper
-`outputs/1982-hagedorn-deconfinement/` (QCDS-82/1). The closed tube (wound
-around the time circle) in 3d Z2, through the dual Ising model. A term 1/L
-with the same coefficient 0.58(3) at two lattice spacings (pi/6 = 0.52). The
-number of modes depends on the L^-3 term: c = 0.97(4)(10) and 1.04(6)(10) with
-the square root's, 0.6(3) to 1.0(1) with that term free; c = 2 is excluded. On
-lattices with L >= 6 the square root holds within 3% for L sqrt(sigma) >= 1.5.
-No endpoint term exists for a closed tube, so the tension has no such
-ambiguity (0.04566(11)(22) at beta = 0.73); with it the open tube's 1/R
-coefficient fitted alone is 0.116(5) from R = 4.
+The numbers, with their errors, are in P01 to P03 of `PREDICTIONS.md` and in each paper.
 
-## 1984 paper
-`outputs/1984-critical-dimension/` (QCDS-84/1). The L^-3 term is derived: the
-quartic term of the area action shifts every closed-string level by
--2 E+ E-/(sigma L), so the 1982 count becomes c = 0.99(3)(9) without the
-assumption. The R^-2 endpoint term of the 1976 section above is forbidden for
-a rotation-invariant source; the first end term gives e/R^4 in the ground
-state and +240 e/R^4 in the first gap, against -24 d/R^2 for an R^-2 term.
-The stored data cannot apply that test: with one baseline for both levels
-they admit the square root with e/R^4 and equally the free string with d/R^2.
-The endpoint question stays open; the first gap to 1% at R sqrt(sigma) = 2.5
-would decide. Test 3 (where d = 26 enters) is answered by a proposal:
-Polyakov's anomaly on the induced metric, a four-phonon vertex with
-coefficient (26-d)/384 pi, a total derivative in d = 3.
+## Briefs of the second line
+
+By Astra 6.0, condensed. Originals: [T03](https://github.com/arivero/qcdstring/blob/101bf136c872e67c2b13fd76fe6d09b868eb3b77/second_line/astra-6.0/ideas/T03_flux_tube.md).
+
+* T03 reaches the same coefficients independently and adds two rules: compare the two-transverse-mode theory with candidates carrying extra light internal modes, and narrow the claim if a coefficient called universal rests on unexplained gapless fields or if an infrared fit is used to claim a short-string theory. The imaginary square root at short length does not establish a physical tachyon.
 
 ## References
 GGRT1973, BrinkNielsen1973, Luscher1981, Alvarez1981, Arvis1983,

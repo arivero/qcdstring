@@ -2,8 +2,16 @@
 
 An independent group was given the same premise: end of 1974, full modern
 knowledge, strings as a theory of quantum matter rather than of our
-gravity. Their package (version 0.3, 35 files) is stored unmodified in
-`astra-6.0/`; provenance and reproduction are in `PROVENANCE.md`. This
+gravity. Their package (version 0.3, 35 files, `Strings_1974.zip`, SHA-256
+`cac12797df3fbfb1996b2da7421644f9bcb4679cdd6010372aa4a4575747f9c0`) was
+received on 6 November 2026 and integrated in commit 58c3f9b. The three
+scripts were rerun with Python 3.14.4 and SciPy 1.16.3: 11 and 22 checks
+pass, m_tensor/M_KK = 1.5669021099, and the printed outputs are identical
+apart from the environment line. The complete original is at
+[101bf13](https://github.com/arivero/qcdstring/tree/101bf136c872e67c2b13fd76fe6d09b868eb3b77/second_line/astra-6.0).
+In `astra-6.0/` the fourteen briefs, the decision log and the printed
+outputs were condensed or removed in <commit>; the briefs are now in the
+files of `ideas/`, in the section "Briefs of the second line". This
 file records how the two lines fit together and what each changes in the
 other. Where the main repository was edited as a result, the edit points
 back here.
@@ -125,3 +133,11 @@ calculation is valid. The caveat is now in LONG_MARCH and in idea 021.
   zero mode. Our claim needs a dynamical infrared end, and only the D4
   example supplies one.
 * Neither line has a controlled string dual of QCD with light quarks.
+
+Questions left open by Astra 6.0 (decision log, version 0.3):
+
+* Which microscopic four-dimensional gauge construction yields a tractable continuum worldsheet?
+* Can the smooth tensor-gap mechanism survive a controlled removal of unwanted KK states?
+* Can the required confinement and hard-scattering regimes share a controlled approximation?
+* Can an autonomous nongravitational string theory approach ordinary four-dimensional relativistic matter without losing its finite string scale or gaining unwanted light sectors?
+* Which microscopic principle selects the supersymmetric structure, and can its realization preserve the family bound, the top hierarchy and the relation between the strong and weak scales? No candidate has yet answered all five targets together.

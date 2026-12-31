@@ -42,5 +42,11 @@ Still to do:
 A finite bound with a stated domain. Refuted as a derivation if it holds
 at each compact point and fails uniformly in the limit.
 
+## Briefs of the second line
+
+By Astra 6.0, condensed. Originals: [T12](https://github.com/arivero/qcdstring/blob/101bf136c872e67c2b13fd76fe6d09b868eb3b77/second_line/astra-6.0/ideas/T12_generation_bound.md).
+
+* T12: list the chiral zero modes of a defined class before choosing a multiplicity, with the full massless spectrum and mass terms, since an index does not exclude light vectorlike pairs. Audit flux quantization, anomalies, charge cancellation and stability; follow 2L l^T Q^-1 l, normalizability and extra light states along the limit. Reject a flux integer chosen equal to three, a compact bound lost in the limit, families read as oscillator levels, or a finite scan called a bound over all theories.
+
 ## References
-GrossWilczek1973, Politzer1973, Ishiguro2023, second_line/astra-6.0/ideas/T12.
+GrossWilczek1973, Politzer1973, Ishiguro2023, Astra 6.0, brief T12.

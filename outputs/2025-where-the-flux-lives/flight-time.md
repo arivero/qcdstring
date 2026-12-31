@@ -77,6 +77,7 @@ $$
  \delta=Q-\kappa/2=\frac{I_g-T^2\chi_R}{2T}\ \longrightarrow\ 0.
 $$
 At $u=1$ the first integrand of (3) vanishes only at odd multiples of $\pi$, and the second only at even multiples. A possible concentration at zero in the difference channel requires care because the observable there is $2x^2dn$. The next argument handles that endpoint and determines every weight. An upper estimate on $\delta$ can replace the actual value throughout.
+![The two nonnegative weights in (3) at $u=1$. Each channel must concentrate where its own weight vanishes. The difference channel at zero is controlled separately.](flight-time-figure.png)
 
 ## 3. How much weight must appear at each frequency?
 

@@ -10,7 +10,7 @@ The article follows a static colour source and antisource while the QCD flux tub
 
 Section 9 performs a displacement experiment in a confining two-row SU(3) Hamiltonian with scalar screening matter. Moving the sources off the cheaper row leaves the raw ground-state tube signal there at 0.99925 for three bonds. At five bonds the signal is 0.00040 on the screened ground state and 0.99925 on the excitation. The row costs are imposed, and the six-hop gap is calculated in an ordered-line variational space. [Displacement calculation](paper.md#9-moving-the-sources-through-a-confining-su3-strip) · [Results](results/strip.json)
 
-The first edition has 21 pages, and the displacement edition has 26. Each has its own archived tag. [First edition](https://github.com/arivero/qcdstring/tree/y2025/outputs/2025-where-the-flux-lives) · [Displacement edition](https://github.com/arivero/qcdstring/tree/y2025-v2/outputs/2025-where-the-flux-lives) · [Author checks](AUTHOR_CHECKS.md) · [Referee reports](REFEREE.md) · [Responses](RESPONSE.md)
+The first edition has 21 pages, and the displacement edition has 26. Each has its own archived tag. [First edition](https://github.com/arivero/qcdstring/tree/y2025/outputs/2025-where-the-flux-lives) · [Displacement edition](https://github.com/arivero/qcdstring/tree/y2025-v2/outputs/2025-where-the-flux-lives)
 
 ## Reproduction
 
@@ -43,8 +43,6 @@ A note on the strange partners of a tensor meson bounds what one endpoint curren
 
 The two-colour Wilson test reconstructs the flavour-singlet screened pair that can mix with a bare string from two diagonal correlators. Direct light-fermion contractions with distinguishable static lines test the identity at equal and unequal masses. [P34 working note](two-colour-screened-pair.md) · [PDF](two-colour-screened-pair.pdf)
 
-A separate three-colour calculation derives the leading splitting between a static string and two screened hadrons for every fixed odd separation on a finite staggered-fermion chain. The physical Wilson-line spectral weights and the source-free gap are computed in their respective Hilbert spaces. [P35 working note](staggered-string-mixing.md) · [PDF](staggered-string-mixing.pdf)
-
 The November 2026 working note derives the finite-cutoff light–strange scalar response of the full static-source matrix, follows the two line self-energies through subtraction, and gives a one-third slope check at equal quark masses. [Static-source mass derivative](static-source-mass-derivative.md)
 
 ### Finite transport across the two crossings
@@ -70,7 +68,7 @@ An independent test needs the matrix element of a **specified displacement of th
 
 The 2025 date belongs to the counterfactual series. The present-day choice of polar geometry in Section 10 comes from the companion project at revision 6ac5bfa. Its static-force calculation used the squared overlap of an even right-handed source. Its monopole sections, holomorphic mass map and transverse colour propagator supply the wavefunctions and pole block assumed in the article. The signed light overlaps, the matching of the two separately defined probes and the strange-loop response are derived in this edition. The published QCD comparison uses only material available by December 2025. [Static-colour force and its two poles](https://github.com/arivero/conneskk/blob/6ac5bfa16f927c44c500509a6a3849e83704d84e/results/issues/29_static_colour.md) · [Polar sections](https://github.com/arivero/conneskk/blob/6ac5bfa16f927c44c500509a6a3849e83704d84e/results/63_vortex_roots_and_diagonal_photon.md) · [Fermion operator](https://github.com/arivero/conneskk/blob/6ac5bfa16f927c44c500509a6a3849e83704d84e/results/67_fermion_masses_on_the_long_neck.md)
 
-At the contemporary benchmark with meridian length $d=0.00049673$ GeV$^{-1}$, $d/a=18.63957$ and $B^{-1}=4.70474$ TeV, one has $B/a\simeq7.976$. The dimensionless pole masses $B\sqrt{\mu_o}$ and $B\sqrt{\mu_e}$ are 1.49046 and 2.96294. The corresponding values of $K_n/B^2$ are 0.50504 and 0.15426. An independent full-meridian spline calculation using the companion implementation checks both signed light overlaps. This dimensional example is editorial context. Neither the QCD string tension nor a localization probability is used to set it. [Parent mass and radius calibration](https://github.com/arivero/conneskk/blob/6ac5bfa16f927c44c500509a6a3849e83704d84e/results/99_nonround_hopf_colour_gap_and_level_crossing.md) · [Full-meridian basis](https://github.com/arivero/conneskk/blob/6ac5bfa16f927c44c500509a6a3849e83704d84e/paper/weak_current_spectrum.py) · [Verification](AUTHOR_CHECKS.md)
+At the contemporary benchmark with meridian length $d=0.00049673$ GeV$^{-1}$, $d/a=18.63957$ and $B^{-1}=4.70474$ TeV, one has $B/a\simeq7.976$. The dimensionless pole masses $B\sqrt{\mu_o}$ and $B\sqrt{\mu_e}$ are 1.49046 and 2.96294. The corresponding values of $K_n/B^2$ are 0.50504 and 0.15426. An independent full-meridian spline calculation, with no parity imposed, checks both signed light overlaps. In conneskk at 6ac5bfa, `paper/weak_current_spectrum.py`, call `grid, _, F, dF = spline_grid_basis(.001, .125, 25.)` and diagonalize `dF.T @ (w[:,None]*dF)` against `F.T @ ((w*f2)[:,None]*F)`, with grid weights `w` and metric `f2`. The two lowest nonconstant modes, normalized to unit area mean square, have right overlaps $-3.5\times10^{-10}$ and $+0.09423715$ and positive-partner overlaps $+1.28211457$ and $-0.97685389$. This dimensional example is editorial context. Neither the QCD string tension nor a localization probability is used to set it. [Parent mass and radius calibration](https://github.com/arivero/conneskk/blob/6ac5bfa16f927c44c500509a6a3849e83704d84e/results/99_nonround_hopf_colour_gap_and_level_crossing.md) · [Full-meridian basis](https://github.com/arivero/conneskk/blob/6ac5bfa16f927c44c500509a6a3849e83704d84e/paper/weak_current_spectrum.py)
 
 The contemporary [standalone P35 paper](../contemporary-staggered-string-breaking/paper.md) derives the quadratic resonance displacement at every fixed odd separation and treats nonuniform electric energies. [PDF](../contemporary-staggered-string-breaking/paper.pdf)
 
@@ -131,3 +129,11 @@ How many independent states account for a peak in the endpoint response? Under t
 [Read the paper](common-displacement.md) · [PDF](common-displacement.pdf) · [TeX source](common-displacement.tex)
 
 Move both ends of a Wilson pair in the same direction. The leading frequency response tests the causal force spectrum. A comparison across three lengths isolates a logarithm in the matched area model, while adding the opposite-end response probes the stress carried by soft modes.
+
+## Review history
+
+* 26 November 2026, first edition (e5e5103). GPT-6.1 Terra: major revision, then acceptance within the finite-model scope (P28, P29). The thresholds were registered in 5a558ca before the two tests ran.
+* 27 November 2026, displacement experiment (402f54d, P30, registered in 827633a). GPT-6.1 Sol: minor revision, then acceptance for the finite model.
+* 27 November 2026, first harmonic (c53b5f2, P31). GPT-6.1 Sol: minor revisions, then acceptance.
+
+`REFEREE.md`, `RESPONSE.md` and `AUTHOR_CHECKS.md` were removed in <commit>. [Full texts](https://github.com/arivero/qcdstring/tree/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/2025-where-the-flux-lives)

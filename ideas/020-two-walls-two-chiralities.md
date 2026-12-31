@@ -52,6 +52,12 @@ string's extra direction. Refuted if the pion cannot be obtained from
 the junction or if the Horava-Witten lift of the flavour-brane system
 fails to exist.
 
+## Briefs of the second line
+
+By Astra 6.0, condensed. Originals: [T10](https://github.com/arivero/qcdstring/blob/101bf136c872e67c2b13fd76fe6d09b868eb3b77/second_line/astra-6.0/ideas/T10_internal_structure.md).
+
+* T10: choose a candidate, state its physical spacetime, internal Hilbert space, operators, boundary conditions and projections, and give an explicit table of the massless and first massive states with charges, conformal weights and multiplicities, plus one nontrivial coupling, marking which parameters were chosen. Check modular or open–closed consistency; decoupling gravity does not excuse a gauge anomaly. Reject a generation number read from a dimension count, an algebra without matter representations, or an unavoidable coupled massless spin-2 state.
+
 ## References
 ChanPaton1969, Schwarz1971, GHMR1985, PolchinskiWitten1995,
 HoravaWitten1996, SakaiSugimoto2004, Sen1998.

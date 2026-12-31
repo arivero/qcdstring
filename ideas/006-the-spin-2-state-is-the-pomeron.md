@@ -67,6 +67,15 @@ equation has no normalizable zero mode, and the lowest 2++ sits at
 4.252 M_KK for the next levels. The claim of this idea is now stated as:
 the Pomeron is the Regge trajectory through those massive tensor states.
 
+## Briefs of the second line
+
+By Astra 6.0, condensed. Originals: [T01](https://github.com/arivero/qcdstring/blob/101bf136c872e67c2b13fd76fe6d09b868eb3b77/second_line/astra-6.0/ideas/T01_spin2.md), [T05](https://github.com/arivero/qcdstring/blob/101bf136c872e67c2b13fd76fe6d09b868eb3b77/second_line/astra-6.0/ideas/T05_tensor_spectrum.md).
+
+* T01 asks for one explicit string amplitude, its soft limit and gauge variation, and a table of which assumption each alternative changes: a mass gap, decoupling, no asymptotic particle, or a different physical spacetime dictionary. Reject any route that keeps the state and its coupling and renames it, or drops Lorentz invariance silently. Weinberg–Witten is a separate check: it does not exclude massive tensor bound states, and its hypotheses must be audited for an emergent description.
+* T05, still to do: normalized tensor-operator residues, and the tensor, scalar, two-form and fermionic companions followed through a deformation that improves the Kaluza–Klein separation. Quote m_1/sqrt(sigma) only when both come from the same model. Narrow the claim if the gap depends on an arbitrary boundary parameter (a Robin wall restores the zero mode z^4), if a coupled zero mode remains, or if unwanted light towers cannot be separated.
+
+The soft-coupling identity is derived in [the second line's notes](../second_line/astra-6.0/notes/DERIVATIONS.md).
+
 ## References
 Lovelace1971, GoddardThorn1972, DonnachieLandshoff1992, BPST2006,
 Maldacena1997, Witten1998b, LTW2004b.

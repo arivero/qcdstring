@@ -4,7 +4,7 @@ Agreed 6 November 2026 (machine date).
 
 * **Cadence.** One paper per even year from 1976 to 2026, in
   `outputs/<year>-<slug>/`: the paper, the code behind every number in
-  it, a ledger update, and a referee report. Each paper is tagged
+  it, a ledger update, and the history of its review. Each paper is tagged
   `y<year>`. Commit dates stay real; the fictional year lives in the
   tag and the folder name.
   QCDS-91/S1 is a separately numbered 1991 side paper. The biennial
@@ -21,11 +21,15 @@ Agreed 6 November 2026 (machine date).
   computing budget of its year: roughly a hundred hours of the best
   machine available to a university group.
 * **Referee.** The second line (Astra 6.0) receives each draft without
-  our notes and writes a report, stored beside the paper. In practice the
+  our notes and writes a report. In practice the
   report is written by a fresh agent instructed to act for the second line,
   given only the paper folder (and earlier papers of this line) and the
-  second line's own package; Astra 6.0 itself is not consulted. Each paper
-  folder also holds our response and the changes it caused. From the 1986
+  second line's own package; Astra 6.0 itself is not consulted. The agent
+  reads that package at commit 101bf13, before its briefs were condensed into
+  `ideas/`. The report and our response are committed with the draft. Once the
+  paper has absorbed them they are removed, and the folder README keeps a
+  "Review history": dates, referee, verdict, any calculation of the referee
+  that the paper does not hold, and the commit with the full texts. From the 1986
   report on, the referee reads and does not compute: it judges the paper, the
   stored printouts and the programs as text, and turns a check it would have
   liked to run into a requested change, which the authors then carry out in
@@ -34,7 +38,7 @@ Agreed 6 November 2026 (machine date).
   a different model from the author.
   **1986 exception:** the user explicitly waived the independent referee on
   13 November 2026 and requested author checks and publication without it.
-  The 1986 package records the waiver at publication. A later AI hand check on the homogeneous saddle and printed values is dated separately in the [November joint review](outputs/1991-vortex-pseudoscalar/JOINT_REVIEW_2026-11-20.md).
+  The 1986 package records the waiver at publication. A later AI hand check on the homogeneous saddle and printed values is dated separately in the [November joint review](outputs/1991-vortex-pseudoscalar/README.md#review-history).
 * **Evidence.** Remembered numbers choose the work and sit in the ledger
   as predictions. A paper closes a ledger entry only by computing it.
 * **Only the next slots are fixed.** Later slots are rewritten as results

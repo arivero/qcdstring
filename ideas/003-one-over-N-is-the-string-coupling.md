@@ -54,6 +54,12 @@ equations and the retracing identity (a path followed by its inverse
 cancels exactly on the lattice), following Polyakov's 1997 zigzag
 programme. Add to Test as step 4.
 
+## Briefs of the second line
+
+By Astra 6.0, condensed. Originals: [T04](https://github.com/arivero/qcdstring/blob/101bf136c872e67c2b13fd76fe6d09b868eb3b77/second_line/astra-6.0/ideas/T04_large_N.md).
+
+* T04: use cyclic single-trace words as a closed-string basis in a regulated matrix or gauge Hamiltonian that is specified, compute the leading terms acting within one trace and the subleading splitting and joining, and test for a tension and a local spectrum of long traces. Canonically normalized amplitudes scale as N^(2-k) for k glueballs and N^(1-k/2) for k mesons at fixed flavour number. Check the regulated Schwinger–Dyson loop identities and the insertion of a retraced path before removing the regulator. Narrow the claim if only genus counting works or if the limit exists only at N = infinity.
+
 ## References
 tHooftPlanar1974, tHooft2d1974, Veneziano1976 (Nucl. Phys. B117, 519),
 Witten1979, LuciniTeper2001, AT2021, Maldacena1997.

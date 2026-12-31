@@ -130,4 +130,6 @@ Along the small-$|\mu|/|\Lambda|$ trajectory, the Higgs and photon masses are pa
 
 In particular $m_{\rm odd}/\sqrt\sigma$ scales as $g$ toward the weak monopole limit. The finite limiting product $\mathcal C(0)$ coexists with a pole light in tension units. The scalar doublet separation scales as $w m_\gamma$ whereas the two-phonon partial width scales as $g^2 m_\gamma$. On the microscopic trajectory $w/g^2$ tends to zero with $|\mu/\Lambda|$. The classical splitting and $w^2$ derivatives are predictions of the stated action; resolving or extracting these subleading effects in the microscopic quantum theory requires control of loops and other operators at the same accuracy.
 
-[Independent hand review and clean numerical reproduction](REFEREE.md)
+## Review history
+
+20 November 2026. A GPT-6.2 Sol agent, acting for the second line, checked by hand the equations of the two 1994 notes and read the program and the stored results. It asked for revisions to the microscopic scope, the light-field content and the source comparison, which were made (a3c3303). From commit 99d4a3c, with Python 3.14.4, NumPy 2.3.5 and SciPy 1.16.3, `soft_vortex.py` reproduced `results/spectrum.json` byte for byte (SHA-256 77546d2e2af2b201c54f8135fb67c601a11db8fbd30e6300586bf8f6978561f9). The report was removed in <commit>. [Full text](https://github.com/arivero/qcdstring/blob/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/1994-monopole-string/REFEREE.md)

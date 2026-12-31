@@ -75,8 +75,8 @@ The [possible calendar for 2002–2014](OUTPUTS_PLAN.md#possible-calendar-after-
 | `THESIS.md` | The position: the string is the hadronic flux tube. Arguments, counter-arguments, what would change my mind. |
 | `RESEARCH_PLAN.md` | Phased plan, milestones, falsifiable predictions, resource needs. |
 | `LONG_MARCH.md` | How the programme absorbs the five superstring theories and M-theory as charts on the confining vacuum; the admission that it is geometry, and the hadronic reading of that geometry. |
-| `outputs/` | One paper every two years from 1976 (plan and rules in `OUTPUTS_PLAN.md`). Each folder holds the paper, every program behind its numbers, raw results, figures, a cold referee report for the second line and our response. Tagged `y1976`, `y1978`, ... |
-| `second_line/` | The independent package of Astra 6.0 on the same premise, unmodified, with provenance and a memo on how it was integrated. |
+| `outputs/` | One paper every two years from 1976 (plan and rules in `OUTPUTS_PLAN.md`). Each folder holds the paper, every program behind its numbers, raw results, figures and, in its README, the history of its review. Reports and responses that the paper has absorbed are removed; the README gives the commit that holds them. Tagged `y1976`, `y1978`, ... |
+| `second_line/` | The independent package of Astra 6.0 on the same premise, condensed (the original is at commit 101bf13), with a memo on how it was integrated. |
 | `TIMELINE.md` | What the memory says happens next (1974 to 2026), and where to intervene. |
 | `PREDICTIONS.md` | Registered predictions with dates. The honesty ledger. |
 | `LATE_1976-1984.md` | Topics the slots 1976-1984 passed over, each with the dated later publication from a primary source, or marked unresolved (issue #1). |

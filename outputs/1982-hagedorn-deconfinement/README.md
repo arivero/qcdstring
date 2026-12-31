@@ -33,3 +33,15 @@ The SU(2) Wilson loops use `../1978-su2-scaling/code/`; Section 6 reads the raw 
 ## Budget
 
 88 of 100 Cray-1 hours, pilots included (Appendix C of the paper; `code/pilots/README.md`).
+
+## Review history
+
+10 November 2026. Claude Opus 5.5 at maximum effort, acting for the second line, reviewed a frozen copy (the authors' model was Claude Fable 5.2) and asked for a major revision. All five major points were accepted the same day (4fedd1d). This was the last referee who ran simulations. Report and response were removed in <commit>. [Full texts](https://github.com/arivero/qcdstring/tree/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/1982-hagedorn-deconfinement)
+
+The referee's own numbers, which the paper leaves out on purpose:
+
+* New runs with the paper's programs, fresh seeds, K = 0.15–0.24, for the tube of length 6 at β = 0.73: E0 = 0.1732(36) on 32×20 and 0.1710(48) on 32×28 (E0·L_y = 4.8), against 0.1745(33) in the paper. The three together lie 5.0(1.3)% above the square root.
+* Replicas. Pulls of ⟨S⟩_P − ⟨S⟩_A: q16/q16r rms 0.84 (χ² = 18.9/27), q12/q12r 0.87 (20.7/27), c2d/c2dr 1.09 (24.8/21). E0 from each replica: 0.6910(45) and 0.6954(41) at L = 16; 0.5082(38) and 0.5003(39) at L = 12.
+* Thermalization, first fifth against the rest in all 1140 runs: rms pull 0.89, 3.3% beyond 2σ, 0.2% beyond 3σ. Cold and hot film chains agree within 1.8σ.
+* Integration grid: dropping every other coupling above K = 0.20 changes F only within noise (χ² = 14.2/22). The Euler–Maclaurin term at β = 0.73 is at most 0.013 in F.
+* Error of formula (4), ratio of three to two dimensions on the four N_t = 8 lattices: 1.34(21), 0.88(29), 0.64(38) at K = 0.2325, 0.235, 0.2366.

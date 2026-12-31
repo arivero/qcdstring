@@ -17,3 +17,7 @@ numerics/out/
 !numerics/twisted_su4/data/*.npz
 # local chart of paper lengths (not tracked)
 outputs/paper-lengths.png
+
+# printed copies of results that the programs write again
+outputs/1986-fermionic-flux-tube/results/*_table.md
+second_line/astra-6.0/calculations/*RESULTS.md

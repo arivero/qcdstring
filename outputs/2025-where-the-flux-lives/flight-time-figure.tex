@@ -1,0 +1,21 @@
+\documentclass[border=4pt]{standalone}
+\usepackage{amsmath,amssymb,tikz}
+\begin{document}
+\begin{tikzpicture}[x=1.58cm,y=0.93cm,>=stealth,font=\small]
+\definecolor{sumchannel}{HTML}{096759}
+\definecolor{diffchannel}{HTML}{9B4124}
+\draw[->,black!55] (-.15,0)--(7.7,0) node[anchor=west,text=black] {$T\omega$};
+\draw[->,black!55] (0,-.04)--(0,2.38);
+\node[left] at (0,2) {2};
+\foreach \x in {1,...,7}{
+ \draw[black!14] (\x,0)--(\x,2.08);
+ \node[below=4pt] at (\x,0) {\ifnum\x=1 $\pi$\else $\x\pi$\fi};
+}
+\draw[sumchannel,very thick,domain=0:7.38,samples=170] plot (\x,{1+cos(180*\x)});
+\draw[diffchannel,thick,dashed,domain=0:7.38,samples=170] plot (\x,{1-cos(180*\x)});
+\foreach \x in {1,3,5,7}{\fill[sumchannel] (\x,0) circle[radius=2.7pt];}
+\foreach \x in {2,4,6}{\fill[diffchannel] (\x,0) rectangle ++(.045,.07); \draw[diffchannel,fill=diffchannel] (\x-.045,-.07) rectangle (\x+.045,.07);}
+\node[anchor=west,text=sumchannel] at (0,2.69) {$1+\cos x$ \quad sum of forces};
+\node[anchor=west,text=diffchannel] at (3.8,2.69) {$1-\cos x$ \quad difference of forces};
+\end{tikzpicture}
+\end{document}

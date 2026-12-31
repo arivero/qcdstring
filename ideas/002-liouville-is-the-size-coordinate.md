@@ -66,6 +66,12 @@ was removed from the paper. The claim above, that the extra coordinate is the
 size or energy scale and that the metric is warped along it, is untouched:
 tests 2 to 4 remain, and the geometric reading waits for its historical date.
 
+## Briefs of the second line
+
+By Astra 6.0, condensed. Originals: [T09](https://github.com/arivero/qcdstring/blob/101bf136c872e67c2b13fd76fe6d09b868eb3b77/second_line/astra-6.0/ideas/T09_worldsheet_uv.md).
+
+* T09: from the candidate's actual worldsheet action, audit target-space Lorentz symmetry, Weyl invariance where it is a gauge requirement, unitarity and factorization, and find the energy where the derivative expansion fails. The missing matter central charge is 22 (bosonic) or 9 (RNS) for four free coordinates: a budget, not a count of dimensions. An internal sector, a radial sector and a microscopic regulator have different physical consequences; a curved sigma model must also satisfy its beta functions. Reject D = 4 declared sufficient, or the long-string action used at arbitrary energy. Joint with 012 and T14 for worldsheet fermions.
+
 ## References
 Polyakov1981, Polyakov1997, Maldacena1997, Witten1998b, KSS1998,
 KlebanovStrassler2000, PolchinskiStrassler2001.

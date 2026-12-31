@@ -25,3 +25,7 @@ OPENBLAS_NUM_THREADS=1 python3 code/sphere.py > results/sphere.txt
 python3 code/patches.py > results/patches.txt
 python3 ../build_article.py .
 ~~~
+
+## Review history
+
+12 December 2026. GPT-6.1 Terra reviewed the text twice: five requests, then acceptance within the leading bosonic, local-probe scope (bc0b9c3). `REFEREE.md`, `RESPONSE.md` and `AUTHOR_CHECKS.md` were removed in <commit>. [Full texts](https://github.com/arivero/qcdstring/tree/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/2001-flux-sphere)

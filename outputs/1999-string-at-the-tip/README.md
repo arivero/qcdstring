@@ -25,3 +25,9 @@ python3 code/build.py
 ~~~
 
 The program checks the geometry symbolically in the ten- and eleven-dimensional forms, builds the membrane mass operator from explicit $32\times32$ gamma matrices, counts the invariant couplings behind the selection rule, evaluates the Casimir sums, the three-length estimator and the $O(5)$ gap, and solves the radial equation of the bulk tensor mode with and without Kaluza–Klein charge, with node counts and end-point sensitivity. The same shooting code is tested on the radial equation printed in the 1998 glueball paper. [Stored printout](results/tip-spectrum.json) · [Figure](figures/tip-string.png)
+
+## Review history
+
+27 November 2026. P32 was committed (4557fb2) before `code/tip_spectrum.py` first ran. Claude Fable 5.2 wrote the registration and the first program; Claude Opus 5.5 extended the program and wrote the manuscript and the responses. GPT-6.2 Sol reviewed the text twice: major revision, then acceptance with minor corrections, carried out (36aa9ab). The report pointed out that the bulk clause of P32 needs the other coupled sectors, and supplied the direct-channel selection rule and the bound $M>|n|M_{\rm KK}$. `REFEREE.md`, `RESPONSE.md` and `AUTHOR_CHECKS.md` were removed in <commit>. [Full texts](https://github.com/arivero/qcdstring/tree/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/1999-string-at-the-tip)
+
+A cancellation noted in the second report: since $m_c=2m_F$, the even-winding fermion terms cancel the cigar doublet, $2E_B(M_{\rm KK},L)+4[E_F^{R}+E_F^{NS}](M_{\rm KK}/2,L)=0$ for every $L$. While the sphere is massless, $E_0^{R,NS}(L)-\sigma L=-\pi/L\pm\Delta(L)/2$, with $\Delta$ the difference in Eq. (25), and the mean of the two three-length estimators is exactly $-\pi$.

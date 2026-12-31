@@ -44,7 +44,7 @@ assert [row["doi"] for row in sources] == dois
 assert [int(row["ref"]) for row in sources] == list(range(6, 37))
 assert all(int(row["year"]) <= 1986 for row in sources)
 assert all(row["title"] != "UNRESOLVED" and row["record"] for row in sources)
-assert "No independent referee report exists" in (ROOT / "REFEREE.md").read_text()
+assert "independent referee was waived" in " ".join(paper.split())
 report = (
     f"PASS: {len(results['checks'])} numerical author checks; "
     f"{len(results['fixed_mass']) + len(results['gross_neveu'])} printed numerical rows; "

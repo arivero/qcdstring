@@ -30,7 +30,7 @@ normalisation of both.
 
 ## Test
 Results already executed by the second line, reproduced here
-(`second_line/astra-6.0/calculations/FLAVOUR_RESULTS.md`):
+(`second_line/astra-6.0/notes/FLAVOUR_AND_SCALES.md`):
 * A rank-one matrix plus a perturbation of norm 1e-3 gives one singular
   value near 1 and the rest below 1e-3 for 2, 3 and 4 families. The
   mechanism selects one heavy state and no family number.
@@ -51,6 +51,12 @@ A derived up/down asymmetry and a largest Yukawa of order one. Refuted
 as an explanation if the large entry, the bottom suppression or the
 perturbation is fitted.
 
+## Briefs of the second line
+
+By Astra 6.0, condensed. Originals: [T11](https://github.com/arivero/qcdstring/blob/101bf136c872e67c2b13fd76fe6d09b868eb3b77/second_line/astra-6.0/ideas/T11_top_yukawa.md).
+
+* T11: compute the full kinetic matrices, the normalized singular values of Y_u and Y_d, the leading rank-lifting term and its small parameter; worldvolume gauge flux alone does not lift the holomorphic rank. Keep an input/output ledger and vary the moduli. Reject if y_t, the bottom suppression or the deformation is fitted, or if complete renormalization-group attraction is assumed. After supersymmetry breaking, recompute the hierarchy. Alternative branch: a top-composite Higgs, deriving its binding interaction and scale and recording any near-critical tuning.
+
 ## References
 HeckmanVafa2008, CCHV2009, PendletonRoss1981, BHL1990, GrossWilczek1973,
-Politzer1973, second_line/astra-6.0/ideas/T11.
+Politzer1973, Astra 6.0, brief T11.

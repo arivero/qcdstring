@@ -24,3 +24,7 @@ OPENBLAS_NUM_THREADS=1 python3 code/lines.py > results/lines.txt
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 code/chain.py > results/chain.txt
 python3 ../build_article.py .
 ~~~
+
+## Review history
+
+12 December 2026. GPT-6.1 Terra reviewed the text twice: major revision, then acceptance as a conditional probe-string calculation (7352a42). It ran no code. `REFEREE.md`, `RESPONSE.md` and `AUTHOR_CHECKS.md` were removed in <commit>. [Full texts](https://github.com/arivero/qcdstring/tree/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/2000-twisted-electric-string)

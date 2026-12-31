@@ -19,3 +19,9 @@ python3 code/build.py
 ~~~
 
 The solver includes the reflected deformation, radial mesh and outer-radius comparisons, fixed and joint neutral detuning, and windings two and three. [Numerical printout](results/trace-spectrum.json) · [Checks](AUTHOR_CHECKS.md)
+
+## Review history
+
+21 November 2026. A GPT-6.2 Sol agent confirmed by hand the slopes, the half-residues, the detuning control and the finite-volume factors, and recommended acceptance with four minor corrections, all made. The dilation test of Section 11.1 comes from its report (e12df59). `REFEREE.md`, `RESPONSE.md` and `AUTHOR_CHECKS.md` were removed in <commit>. No human review. [Full texts](https://github.com/arivero/qcdstring/tree/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/1992-scalar-doublet)
+
+`results/trace-spectrum.json` was made with Python 3.14.4, NumPy 2.3.5, SciPy 1.16.3 and one OpenBLAS thread.

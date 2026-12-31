@@ -43,6 +43,14 @@ graviton pole in the limit. Refuted for a given limit if g_s to 0 removes
 every retained interaction, or if wound closed strings survive after
 compactification.
 
+## Briefs of the second line
+
+By Astra 6.0, condensed. Originals: [T02](https://github.com/arivero/qcdstring/blob/101bf136c872e67c2b13fd76fe6d09b868eb3b77/second_line/astra-6.0/ideas/T02_open_closed.md), [T07](https://github.com/arivero/qcdstring/blob/101bf136c872e67c2b13fd76fe6d09b868eb3b77/second_line/astra-6.0/ideas/T07_little_strings.md), [T08](https://github.com/arivero/qcdstring/blob/101bf136c872e67c2b13fd76fe6d09b868eb3b77/second_line/astra-6.0/ideas/T08_ncos.md).
+
+* T02: take one tachyon-free open-string setup with stated boundary conditions and Chan–Paton factors, factorize the four-point annulus in the closed channel (singularities need not be isolated poles), keep tadpole cancellation apart from removing propagation, and include orientifold surfaces if used. Repeat in the NCOS limit of T08 and say whether the limit was taken before the integral. The bosonic annulus is a warm-up only: it has a tachyon. Reject if unitarity or factorization fails, if g_s -> 0 kills every interaction, or if compact winding states are missed.
+* T07: fix the number of branes, the energy units and the retained excitations; follow a finite-tension excitation, an interacting observable and bulk emission separately; in IIB use the low-energy gauge dynamics as a check. Compare with the empty background at g_s -> 0, where the interactions vanish. Then compactify two directions and audit the four-dimensional spectrum, supersymmetry and light fields. A failed reduction would not invalidate the existence benchmark. The script checks only the power of the bulk Newton coupling.
+* T08: with delta = 1 - e^2, alpha' = delta alpha'_eff and G_o^2 = g_s sqrt(delta), start with a noncompact electric direction, derive the open spectrum, its physical metric and the one-loop nonplanar amplitude, and keep every momentum and metric factor in the limit. Newton-constant scaling alone is bookkeeping. Spacetime is noncommutative at the string scale, so this is no Lorentz-invariant hadronic vacuum. Restrict the claim if wound closed strings survive on a compact electric direction.
+
 ## References
 Lovelace1971, Seiberg1997, Aharony1999, SST2000, GMMS2000,
-second_line/astra-6.0/ideas/T02, T07, T08.
+Astra 6.0, briefs T02, T07, T08.

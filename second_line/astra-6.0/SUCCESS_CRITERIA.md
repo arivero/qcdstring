@@ -87,6 +87,6 @@ Supersymmetry needs its own physical dictionary. Distinguish two-dimensional wor
 
 We now have a joint benchmark: the smooth Witten D4 geometry, with antiperiodic fermions on a spatial circle. Its tensor spectrum is gapped, its inherited spacetime supersymmetry is broken, and its long-string tension follows from the same geometry. Our radial calculation reproduces m_tensor/M_KK=1.5669021. The unwanted KK scale remains too close to the tensor scale for a controlled pure-QCD identification. The choice of microscopic background and the origin of its supersymmetric parent are not derived. This is a mechanism to develop, not completion of either explanatory target.
 
-The detailed derivations and the supersymmetry research brief are [notes/SPIN2_AND_SUPERSYMMETRY.md](notes/SPIN2_AND_SUPERSYMMETRY.md) and [ideas/T14_supersymmetry.md](ideas/T14_supersymmetry.md).
+The detailed derivations are in [notes/SPIN2_AND_SUPERSYMMETRY.md](notes/SPIN2_AND_SUPERSYMMETRY.md); the supersymmetry brief, T14, is in [idea 022](../../ideas/022-supersymmetry-from-the-hadron-side.md#briefs-of-the-second-line).
 
 The runnable controls and the conditional 3–8 result are in [notes/FLAVOUR_AND_SCALES.md](notes/FLAVOUR_AND_SCALES.md). The revised work schedule is in [RESEARCH_PLAN.md](RESEARCH_PLAN.md), and sources are in [REFERENCES.md](REFERENCES.md).

@@ -64,7 +64,7 @@ In string units R_N = H_N/sqrt(sigma) and R_EW = H_EW/sqrt(sigma).
   the error scaled by the residual scatter. No baryon enters. Variants:
   each trajectory alone, rho5(2350) added, and the static-potential
   tensions of QCDS-78/1 (0.168 GeV^2) and of the 1975 Cornell fit (0.183
-  GeV^2, from memory). The tension is recorded in idea 009.
+  GeV^2, from memory). The tension is recorded in `numerics/nucleon_scale_026.txt`.
 * **Baryon masses.** Physical (QCD + QED) PDG summary masses, Breit-Wigner
   masses for resonances. The benchmark is the physical average
   (m_p + m_n)/2. An isospin-symmetric QCD mass would differ from it by an
@@ -178,5 +178,11 @@ A formula for v/sqrt(sigma) with one stated residual parameter. Refuted
 as an explanation if the two scales come from two independently placed
 walls or condensates.
 
+## Briefs of the second line
+
+By Astra 6.0, condensed. Originals: [T13](https://github.com/arivero/qcdstring/blob/101bf136c872e67c2b13fd76fe6d09b868eb3b77/second_line/astra-6.0/ideas/T13_scale_relation.md).
+
+* T13: a common sector should fix both a gauge coupling and the weak vacuum, with thresholds matched for the complete spectrum. Alternative: two dynamical scales Lambda_i = M exp[-2 pi/(b_i alpha_i(M))] from related couplings, where the relation between the alpha_i and the coupling of quarks to the second condensate must be derived. Deliver v/Lambda or v/sqrt(sigma) with an allowed range and its logarithmic sensitivities. Reject fitted walls or condensates, M renamed v, a microscopic tension taken for the QCD one, or a silent Planck scale.
+
 ## References
-QuiggShrock2009, Quigg1997, BHL1990, second_line/astra-6.0/ideas/T13.
+QuiggShrock2009, Quigg1997, BHL1990, Astra 6.0, brief T13.

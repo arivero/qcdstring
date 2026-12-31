@@ -28,3 +28,15 @@ The Z2 programs import the update routine of `../1976-flux-tube-casimir/code/z2c
 ## Budget
 
 99 of 100 Cray-1 hours (Appendix B of the paper). Runs beyond the budget are in `results/over_budget/` and enter no number.
+
+## Review history
+
+6 November 2026. A fresh agent acting for the second line reviewed the draft and asked for a major revision: the first excitation as an upper bound, the endpoint reading and the bias of K_R. The third production, the revision and the response came the same day (a882568). Report and response were removed in <commit>. [Full texts](https://github.com/arivero/qcdstring/tree/101bf136c872e67c2b13fd76fe6d09b868eb3b77/outputs/1980-excited-flux-tube)
+
+The referee's own numbers that the paper does not give:
+
+* Second production at β = 0.73. The two (−,+) operators are correlated at 0.986–0.990 at T = 4, and at most 41–44% of their norm sits in the lowest state, against 81–91% for the ground-state operator. A three-phonon contaminant would need 1.5–2.5 times the weight of the target state, and a single state at the Nambu–Goto n = 3 spacing cannot produce the drop between the first two windows (χ² = 4.1, 11.8, 27.4 for one degree of freedom at R = 4, 5, 6). A two-state description of R = 5 admits E1 from 0.47 to 0.77.
+* In the window T = 8–12, `nanvar` in `code/analyze80.py` silently drops 48 of 480 jackknife samples at R = 5.
+* BCSOS heat bath at the exact roughening point, L = 16, 32, 64, 4 chains of 3×10⁴ sweeps: slope 0.1142(12), 13% above 1/π² (0.116 for L = 16–32, 0.111 for 32–64), and 0.1037(13) at 1.04 K_R. The Ising slope reaches 0.114 at K ≈ 0.4107.
+* Ground state, E(4→8) − E(8→12): 0.0018(9) at R = 5 and 0.0066(95) at R = 9.
+* The Ising interface stays at least 5 layers (6 widths) from the fixed layers for K ≥ 0.40 and L ≥ 16.
