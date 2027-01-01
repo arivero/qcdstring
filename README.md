@@ -120,3 +120,13 @@ The [possible calendar for 2002–2014](OUTPUTS_PLAN.md#possible-calendar-after-
     python3 numerics/z2_lattice.py       # area law in Z2 lattice gauge theory (small, slow, honest)
     python3 numerics/d4_tensor.py        # D4 tensor glueball levels, independent check of the second line
     python3 papers/fetch.py --dry-run    # see which papers can be fetched today
+
+## License
+
+Text, figures, PDFs and data: CC BY 4.0 (LICENSE). Code, including
+scripts, Lean and code blocks: MIT (LICENSE-CODE). Third-party material
+keeps its own terms and is not covered. Please credit Alejandro Rivero
+and link the commit used.
+
+For CC BY 4.0, citing this repository alone is sufficient attribution to
+Alejandro Rivero. A separate name credit and commit link are optional.
