@@ -6,7 +6,7 @@
 
 Take two photons on one flat D3-brane with opposite incident helicities. Sum over pairs in the massless open multiplet, or detect emission of a single graviton into the six transverse dimensions. At low energy the two cross sections agree in absolute units, $s^3/(128\pi T_3^2)$, where $T_3$ is the tension of the brane. The two cuts carry the same spin-two tensor even for distinct orientations of the incident pair. The equality uses the complete multiplet, the continuum of transverse momenta and a definite normalization of the mixed vertex.
 
-Keeping the disk factors at finite string energy separates the two answers. Below the first oscillator pole their ratio increases strictly. Yet the angular contrast within the open channel reaches a unique maximum at $\alpha' s=2/3$ and returns to unity in the formal approach to the pole. We derive the maximum by two reductions of the ordered amplitudes. We also obtain a positive difference between two reduced off-forward discontinuities which first appears at fourth order in $\alpha's$. The measurements distinguish equality of spectral densities from equality of states. We discuss what can be carried from this ten-dimensional example to a proposed description of a hadronic tensor.
+Keeping the disk factors at finite string energy separates the two answers. Below the first oscillator pole their ratio increases strictly. Yet the angular contrast within the open channel reaches a unique maximum at $\alpha' s=2/3$ and returns to unity in the formal approach to the pole. We derive the maximum by two reductions of the ordered amplitudes. The reduced diagonal discontinuity exceeds the interference reading for perpendicular incident axes. The difference $R(x)-{\cal B}_x(0)$ first appears at fourth order in $x=\alpha's$. The fixed-direction spin sum in (15) controls the phases before the angular integral. The measurements distinguish equality of spectral densities from equality of states. We discuss what can be carried from this ten-dimensional example to a proposed description of a hadronic tensor.
 
 ## 1. The question posed by the closed channel
 
@@ -444,7 +444,7 @@ Its log derivative is
 $$
  \psi(1+x)-\psi(1+x/2)+\frac1x-\frac{\pi}{2\sin(\pi x/2)} .
 $$
-At $2/3$ the digamma difference is $\pi/\sqrt3-3/2$ by reflection at one third and the shift by one. The remaining terms cancel it exactly. Evaluating (33) gives the height (32), independently of the angular ordering argument used for uniqueness. Both reductions use the same disk integral. Their agreement tests the treatment of the three orders and the low-energy normalization. A direct measurement of the maximum would test the model.
+At $2/3$ the digamma difference is $\pi/\sqrt3-3/2$ by reflection at one third and the shift by one. The remaining terms cancel it exactly. Evaluating (33) gives the height (32), independently of the angular ordering argument used for uniqueness. Both reductions use the same disk integral. Their agreement checks the relative ordering weights, the angular dependence and the forward cancellation. Equation (33) confirms stationarity and height, while Section 8.1 supplies uniqueness. The common open normalization cancels in $A$, which needs no mixed disk. Section 5 tests the absolute normalization. A direct measurement of the maximum would test the model.
 
 ### 8.3 What finite apertures do to the maximum
 
@@ -595,7 +595,7 @@ The open and closed rates agree when the photon stress is contracted with the co
 
 The strongest diagnostic of this return is the unique maximum at two thirds of the first squared oscillator energy. Its position and height follow also from the forward cancellation and the two equal orders at right angles. The second angular test measures the variance through a nonforward interference. Its leading normalized coefficient is $1/30$. A compact spectrum or a second brane introduces further information which the original equality cannot fix.
 
-The test is reached for the specified weak-coupling amplitudes. Both classes of particles remain present. A microscopic account of a hadronic spin-two channel requires a change of background and a derivation of the state and its couplings there.
+P52 is reached for the specified weak-coupling amplitudes. Equations (12)–(18) reproduce the equal rates and the species fractions. Equations (31)–(33) locate and check the angular maximum. The separate prediction (38) agrees with the direct fourth-moment calculation. Independent measurements remain open. Both classes of particles remain present. The mass and residue of a colour-singlet tensor in a confining theory require a physical operator and dynamics in that theory.
 
 ## Appendix. Memory and historical record
 
